@@ -16,7 +16,7 @@ Architecture: [enterprise architecture](https://cesarcastrocuba.github.io/docfor
 Security: [security architecture](https://cesarcastrocuba.github.io/docforge-security-architecture/), [secure software delivery](https://cesarcastrocuba.github.io/docforge-secure-software-delivery/) and [detection and response](https://cesarcastrocuba.github.io/docforge-detection-response/).
 AI: [AI governance](https://cesarcastrocuba.github.io/docforge-enterprise-ai-governance/), [AI systems architecture](https://cesarcastrocuba.github.io/docforge-ai-systems-architecture/) and [AI software engineering](https://cesarcastrocuba.github.io/docforge-ai-software-engineering/).
 Data: [data governance](https://cesarcastrocuba.github.io/docforge-data-governance/), [data architecture](https://cesarcastrocuba.github.io/docforge-data-architecture/) and [data engineering](https://cesarcastrocuba.github.io/docforge-data-engineering/).
-Cloud and infrastructure: enterprise cloud strategy (this site).
+Cloud and infrastructure: enterprise cloud strategy (this site) and [cloud and network architecture](https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/).
 The [library](https://cesarcastrocuba.github.io/handbooks-hub/) lists the handbooks and their cases.
 
 ## Cases
