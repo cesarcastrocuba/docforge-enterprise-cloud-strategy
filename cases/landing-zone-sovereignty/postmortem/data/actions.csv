@@ -1,0 +1,6 @@
+id,action,type,priority,owner,due,status,ticket
+LZ-01,"Releases are staged: sandbox and non-production first, production a week later; verified by release 2027.3",prevent,p0,Cloud foundation lead,2027-06-30,done,CF-311
+LZ-02,"Every new preventive policy runs in detective mode first, and its findings are sent to the account owners before it prevents; verified by the release checklist",prevent,p0,Deputy chief information security officer,2027-06-30,done,SEC-902
+LZ-03,"Release notes go to account owners two weeks before production with the findings of detective mode for their accounts; verified by the next two releases",process,p1,Cloud foundation lead,2027-08-31,open,CF-314
+LZ-04,"The 14 accounts' batch jobs move to a current storage client; verified by detective findings at zero",mitigate,p1,Supply chain platform lead,2027-06-04,done,SCP-77
+LZ-05,"An alert when a scheduled job's output is late, for the jobs behind replenishment; verified in a test",detect,p2,Supply chain platform lead,2027-07-31,open,SCP-80

@@ -1,0 +1,5 @@
+summary: "Counsel's note on the first key design: keys the provider operates are keys it can be compelled to use. The five most sensitive workloads take an external key manager held by the retailer; the other fourteen level 1 workloads keep customer-managed keys in the provider's service."
+section: "17.6, 17.1, 17.4"
+shows:
+  - "Key control graded by what the key must protect against"
+  - "A design changed by legal review before it was built"

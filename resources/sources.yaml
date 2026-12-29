@@ -432,3 +432,57 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-29"
     url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch13-addressing-naming-and-network-standards.qmd"
+  - id: lzs-handbook-3-6
+    title: "Enterprise Cloud Strategy Handbook, Section 3.6: Worked Example — Choosing the Primary Provider Again after Five Years"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: lzs-handbook-17-1
+    title: "Enterprise Cloud Strategy Handbook, Section 17.1: Sovereignty: Data, Operations and Technology"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch17-sovereignty-regulation-and-data-residency.qmd"
+  - id: lzs-handbook-17-2
+    title: "Enterprise Cloud Strategy Handbook, Section 17.2: European Rules: Data Act, NIS2 and DORA"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch17-sovereignty-regulation-and-data-residency.qmd"
+  - id: lzs-handbook-17-4
+    title: "Enterprise Cloud Strategy Handbook, Section 17.4: Sovereign Offerings and Their Limits"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch17-sovereignty-regulation-and-data-residency.qmd"
+  - id: lzs-handbook-17-5
+    title: "Enterprise Cloud Strategy Handbook, Section 17.5: Assessing a Sovereignty Requirement"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch17-sovereignty-regulation-and-data-residency.qmd"
+  - id: lzs-handbook-17-6
+    title: "Enterprise Cloud Strategy Handbook, Section 17.6: Worked Example — Answering the Board's Sovereignty Question"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch17-sovereignty-regulation-and-data-residency.qmd"
+  - id: lzs-handbook-18-6
+    title: "Enterprise Cloud Strategy Handbook, Section 18.6: Worked Example — An Exit Plan the Auditors Accepted"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: lzs-assumptions
+    title: "A landing zone that grows from 42 to 120 accounts, and a two-page answer on sovereignty: illustrative assumptions (cases/landing-zone-sovereignty/assumptions.yaml)"
+    publisher: "DocForge enterprise cloud strategy examples"
+    date: "2026-12-29"
+  - id: lzs-handbook-16-4
+    title: "Enterprise Cloud Strategy Handbook, Section 16.4: Guardrails and Policies at Scale"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch16-landing-zones-identity-and-guardrails.qmd"
+  - id: lzs-handbook-16-5
+    title: "Enterprise Cloud Strategy Handbook, Section 16.5: Account Vending and Lifecycle"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch16-landing-zones-identity-and-guardrails.qmd"
+  - id: lzs-handbook-16-6
+    title: "Enterprise Cloud Strategy Handbook, Section 16.6: Worked Example — A Landing Zone for 42 Accounts Becomes One for 120"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch16-landing-zones-identity-and-guardrails.qmd"
