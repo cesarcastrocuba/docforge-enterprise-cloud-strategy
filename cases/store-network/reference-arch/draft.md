@@ -36,7 +36,7 @@ document_control:
     - version: "1.2.0"
       date: "2028-01-28"
       author: "Network lead"
-      changes: "After the rollout to all 220 stores and the second hub: results; the old circuits and the VPN concentrators marked retired"
+      changes: "After the rollout to all 220 stores and the second hub: results; the old circuits marked retired; the VPN concentrators in containment until month 28"
 ---
 
 # Purpose and Scope {#sec-purpose_and_scope}

@@ -71,7 +71,7 @@ Entries move from trial to active, and from active to deprecated and obsolete. A
 | Finding in 2025 | Rule | State at the end of 2027 |
 | :--- | :--- | :--- |
 | 40 acquired stores on one 192.168.x range | NET-03 | Each on its own /22, set during its WAN move |
-| 19 of 31 cloud accounts on the default range | NET-05 | All 42 accounts from the cloud block; 19 readdressed or rebuilt |
+| 19 of 31 cloud accounts on the default range | NET-05 | Every account from the cloud block, the first 42 included; 19 readdressed or rebuilt |
 | Two country store ranges overlapping cloud | NET-01 | Cloud networks moved; store ranges kept |
 | Allocation in spreadsheets | NET-07 | Address tool, automated through the landing zone |
 | 38 stores off the site template | NET-14 | Store devices 98 % matching their intended state |

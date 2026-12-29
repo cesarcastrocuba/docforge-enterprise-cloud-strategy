@@ -16,5 +16,5 @@ SBB-05,Two 10 Gbit/s links per hub,sbb,technology,ABB-05,Two links from each hub
 SBB-06,Store network equipment on UPS,sbb,technology,ABB-07,Router; switches and access points on battery for the two-hour offline design,,current,Store technology lead
 SBB-07,Open-source source of truth,sbb,technology,"ABB-06,ABB-09",Sites; devices; segments and addresses loaded from discovery and the template; feeds the address management tool and the SD-WAN policy,,current,Network architect
 SBB-08,Private circuits per country,sbb,technology,ABB-01,One 20 Mbit/s circuit per store without backup; nine carriers,,retired,Network lead
-SBB-09,VPN concentrators in the data centre,sbb,technology,ABB-08,VPN for remote users and partners; kept for 40 administrators until month 28,,retired,Network lead
+SBB-09,VPN concentrators in the data centre,sbb,technology,ABB-08,VPN for remote users and partners; kept for 40 administrators until month 28,,containment,Network lead
 SBB-10,Zero trust access through the central identity,sbb,technology,ABB-08,Per-application access for remote users and partners after sign-in to the central identity; administrators through privileged access,,current,Deputy chief information security officer
