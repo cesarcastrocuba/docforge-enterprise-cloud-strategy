@@ -486,3 +486,77 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-29"
     url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch16-landing-zones-identity-and-guardrails.qmd"
+  - id: xro-handbook-8-6
+    title: "Enterprise Cloud Strategy Handbook, Section 8.6: Worked Example — A Standard Kit for 220 Stores"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch08-edge-stores-and-workplace-infrastructure.qmd"
+  - id: xro-handbook-11-6
+    title: "Enterprise Cloud Strategy Handbook, Section 11.6: Worked Example — Replacing the Store MPLS Network"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch11-wide-area-networking.qmd"
+  - id: xro-handbook-18-1
+    title: "Enterprise Cloud Strategy Handbook, Section 18.1: Concentration Risk"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-18-2
+    title: "Enterprise Cloud Strategy Handbook, Section 18.2: Third-Party Risk for Infrastructure Providers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-18-3
+    title: "Enterprise Cloud Strategy Handbook, Section 18.3: Exit Strategies and Exit Plans"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-18-4
+    title: "Enterprise Cloud Strategy Handbook, Section 18.4: Portability in Practice"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-18-5
+    title: "Enterprise Cloud Strategy Handbook, Section 18.5: Testing an Exit"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-18-6
+    title: "Enterprise Cloud Strategy Handbook, Section 18.6: Worked Example — An Exit Plan the Auditors Accepted"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-19-1
+    title: "Enterprise Cloud Strategy Handbook, Section 19.1: Resilience Tiers for the Enterprise"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-handbook-19-2
+    title: "Enterprise Cloud Strategy Handbook, Section 19.2: Regions, Zones and Provider Outages"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-handbook-19-3
+    title: "Enterprise Cloud Strategy Handbook, Section 19.3: Ransomware and Isolated Recovery"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-handbook-19-4
+    title: "Enterprise Cloud Strategy Handbook, Section 19.4: Continuity of Sites and Networks"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-handbook-19-5
+    title: "Enterprise Cloud Strategy Handbook, Section 19.5: Proving Resilience"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-handbook-19-6
+    title: "Enterprise Cloud Strategy Handbook, Section 19.6: Worked Example — A Region Outage on a Saturday"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-assumptions
+    title: "An exit plan the auditors accepted, and a region outage on a Saturday: illustrative assumptions (cases/exit-region-outage/assumptions.yaml)"
+    publisher: "DocForge enterprise cloud strategy examples"
+    date: "2026-12-29"

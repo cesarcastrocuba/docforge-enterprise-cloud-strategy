@@ -21,7 +21,14 @@ The [library](https://cesarcastrocuba.github.io/handbooks-hub/) lists the handbo
 
 ## Cases
 
-The first cases are being written on the `content/cases-v1` branch.
+| Case | The question | Documents |
+| --- | --- | --- |
+| [An infrastructure strategy on four pages and a place for 150 applications](cases/infrastructure-strategy/case.md) | Where should each of 150 applications run, and which principles decide it when the strategy's authors are not in the room? | Principles, roadmap, decision record |
+| [Choosing the primary provider again and a three-year commitment without lock-in](cases/provider-commitment/case.md) | Which primary cloud provider, and how much should the retailer commit to it for three years without paying for capacity it will not use? | Technology evaluation, business case, decision record |
+| [Closing the primary data centre and leaving a virtualization contract](cases/datacentre-exit/case.md) | How do 150 applications and 34 shared services leave a data centre in thirty months while the virtualization licence nearly triples? | Total cost of ownership, migration plan, postmortem |
+| [A new WAN for 220 stores, two colocation hubs and addresses that no longer overlap](cases/store-network/case.md) | How do 220 stores move to a new network before the old contract ends, while every hub role leaves the data centre and every site gets an address of its own? | Reference architecture, technology standards, postmortem |
+| [A landing zone that grows from 42 to 120 accounts, and a two-page answer on sovereignty](cases/landing-zone-sovereignty/case.md) | How does one landing zone serve three times as many accounts without breaking workloads, and what does the board hear about foreign access and continuity? | Risk register, decision record, postmortem |
+| [An exit plan the auditors accepted, and a region outage on a Saturday](cases/exit-region-outage/case.md) | Could the retailer leave its primary provider or survive the loss of its region, when the first tests say it cannot yet? | Continuity plan, postmortem, quality scenarios |
 
 ## Building
 

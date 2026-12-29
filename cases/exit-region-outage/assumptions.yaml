@@ -1,0 +1,31 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: exit-region-outage
+assumptions:
+  - id: calendar
+    value: "year 2 = 2027 (auditors' question, exit plans, tests), year 3 = 2028 (region outage on Saturday 25 November 2028, the day after Black Friday); continuity plan 1.0 on 28 May 2027 and 1.1 on 10 December 2027; auditors accepted on 3 December 2027; postmortem 15 December 2028; scenarios 1.1 on 26 January 2029"
+    used_in: [case, bcdr, postmortem, quality-scenarios]
+    why: "The handbook counts years from wave 1 and says a November Saturday in year 3; the calendar agreed for the cloud cases puts it on 25 November 2028."
+    status: proposed
+  - id: tests
+    value: "order data restore at the regional provider: 31 hours in March 2027, 22 hours in October 2027; regional failover of the order platform: 5 hours 40 minutes in September 2027, tier 1 in 3 hours 35 minutes in November 2027; rebuild first attempt September 2027, second October 2027; click and collect partial because stores could not see collection orders until store systems reconnected"
+    used_in: [bcdr, quality-scenarios]
+    why: "The handbook gives the measured times and causes, not the months or the retest time."
+    status: proposed
+  - id: tiers-and-objectives
+    value: "rows of the impact analysis with tolerance as maximum tolerable period, RTO and RPO per service; tier 0 multi-site with one hour; store replenishment 24-hour tolerance with a 12-hour RTO; the gap between the 2-hour offline design and the 4-hour regional objective accepted in version 1.1 on the reasoning that most outages end sooner"
+    used_in: [bcdr]
+    why: "The handbook gives tiers, tolerances, the 4-hour regional recovery and the 2-hour offline design, not each service's objectives."
+    status: proposed
+  - id: outage-clock
+    value: "first alert at 10:12 local time, so 0:18 is 10:30, 0:45 is 10:57, 1:10 is 11:22, 2:50 is 13:02, 3:20 is 13:32 and 7:05 is 17:17; tills offline from about 10:20; card limits raised at 12:15; replenishment complete at 18:20; failback from 23:00 on Tuesday 28 November to 02:30 on 29 November; the external key manager not affected; sev1"
+    used_in: [postmortem, quality-scenarios]
+    why: "The handbook gives the times from the first alert, not the clock times or the failback window."
+    status: proposed
+  - id: scenarios
+    value: "the ten scenarios, their ratings, measures and fitness checks; tier 0 confirmed 25 minutes after the decision"
+    used_in: [quality-scenarios]
+    why: "The handbook gives the targets and the outage, not a scenario catalogue."
+    status: proposed

@@ -1,0 +1,6 @@
+summary: "On the Saturday after Black Friday 2028 the primary region partly failed for about seven hours; online ordering ran in the second region in 2 hours 50 minutes, within its tolerance, while stores sold offline for 3 hours 20 minutes against a 2-hour design."
+section: "19.6, 19.2, 19.4"
+shows:
+  - "A tolerance kept and a design limit breached in the same incident"
+  - "A failover decision waiting for a provider estimate that never came"
+  - "Offline card limits raised under pressure, as a recorded risk decision"

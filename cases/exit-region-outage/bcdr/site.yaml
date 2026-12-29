@@ -1,0 +1,5 @@
+summary: "One plan for two ways of losing the primary cloud: a region that fails and a provider that must be left. Tiers and objectives from the six important business services, 19 exit plans, daily exports to a regional provider, and the tests of 2027 that missed before they passed."
+section: "18.3, 18.5, 18.6, 19.1, 19.2, 19.5"
+shows:
+  - "Recovery objectives in recovery order, tier 0 before tier 1"
+  - "Exit tests and regional tests in one plan, with the ones that failed"
