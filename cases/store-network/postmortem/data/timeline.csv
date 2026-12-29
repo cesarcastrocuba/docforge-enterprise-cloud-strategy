@@ -1,0 +1,12 @@
+time,event,source
+2026-09-21T10:00:00+02:00,Change approved: the first acquired store moves to the new WAN and from 192.168.x to its own /22 on the night of 5 October; the payment segment is in the test plan as the gateway and router addresses,Change record
+2026-10-05T22:00:00+02:00,Migration window opens after closing; the managed service provider swaps the router and readdresses the seven segments,Change record of the managed service provider
+2026-10-06T01:30:00+02:00,Window closes; the router reaches the hubs and the gateways; the store server and the store kit pass their checks,Change record of the managed service provider
+2026-10-06T08:00:00+02:00,The store opens; the first card payment is authorised offline because the terminal cannot reach the store payment gateway,Terminal log
+2026-10-06T08:10:00+02:00,The store manager calls the service desk: every terminal shows offline mode,Service desk
+2026-10-06T09:20:00+02:00,The network team finds that the terminals still use the old gateway address; the terminal vendor confirms the address is held in each terminal's configuration,Incident record
+2026-10-06T10:15:00+02:00,The payment card compliance lead approves a temporary second address on the payment gateway in the payment segment,Incident record
+2026-10-06T11:05:00+02:00,Terminals reconnect and authorise online; offline transactions are forwarded to the processor,Terminal log
+2026-10-07T09:00:00+02:00,Design authority pauses the readdressing of further stores until every terminal uses a name,Design authority minutes
+2026-10-20T17:00:00+02:00,The terminal vendor delivers a configuration that resolves the gateway by DNS name; tested on lab terminals,Vendor release note
+2026-11-02T18:00:00+01:00,The vendor has pushed the new configuration to the terminals of all 40 acquired stores; the temporary address is removed in the first store,Change record

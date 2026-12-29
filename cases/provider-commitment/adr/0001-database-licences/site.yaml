@@ -1,0 +1,6 @@
+summary: "How the licence review of the migration designs changed the commitment before signature: one large database cluster on dedicated hosts with the licences already owned, the other replatformed to a managed open-source database in wave 3."
+section: "4.4, 4.6"
+shows:
+  - "A licence review as part of every migration design"
+  - "A cheaper-looking move that would have doubled a licence bill"
+  - "Two clusters, two answers, one commitment model corrected"

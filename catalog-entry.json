@@ -2,7 +2,7 @@
   "name": "docforge-enterprise-cloud-strategy-examples",
   "title": "DocForge enterprise cloud strategy examples",
   "family": "architecture",
-  "summary": "Worked infrastructure and cloud strategy cases from the Enterprise Cloud Strategy Handbook, with the documents a strategy team writes for each, built with DocForge.",
+  "summary": "Worked cloud and infrastructure strategy cases from the Enterprise Cloud Strategy Handbook, with the documents a strategy team writes, built with DocForge.",
   "site_url": "https://cesarcastrocuba.github.io/docforge-enterprise-cloud-strategy/",
   "licence": "CC-BY-SA-4.0",
   "docforge": "0.15.1",

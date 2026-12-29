@@ -1,0 +1,31 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: infrastructure-strategy
+assumptions:
+  - id: calendar
+    value: "year 0 of the handbook is 2025; strategy requested 8 September 2025; seven principles drafted 14 November 2025; placement of the 150 applications from 13 October to 21 November 2025; design authority review Tuesday 25 November 2025; decision record 2 December 2025; data centre exit decision December 2025 (month 0); board approval 29 January 2026; label printing outage in a pilot store Thursday 18 June 2026; principles 1.1 on 14 July 2026; first commitment year February 2026 to January 2027; roadmap update 30 March 2027"
+    used_in: [case, principles, roadmap, adr]
+    why: "The handbook counts years and months from year 0 and gives the January board meeting; the dates follow the calendar agreed for the cloud cases, with wave 1 in April to October 2025 as in the enterprise and security architecture cases."
+    status: proposed
+  - id: principles-wording
+    value: "the wording, order and identifiers of the eight infrastructure principles IP-01 to IP-08; the review questions; the standards that make them testable; the precedence between IP-01 and IP-02 and between IP-08 and IP-05"
+    used_in: [principles]
+    why: "The handbook gives seven typical principles, the edge principle and the precedence of exit over convenience for important services, not the retailer's exact text."
+    status: proposed
+  - id: remaining-exceptions
+    value: "the five exceptions left after the edge principle: legacy ERP and two warehouse systems in colocation until the ERP is retired, the three pharmacy prescription workloads, the merchandising database cluster on dedicated hosts, the call centre virtual desktops; their owners and expiry dates"
+    used_in: [principles, adr]
+    why: "The handbook gives the count (14 exceptions, nine for store systems, five after the edge principle), not the list."
+    status: proposed
+  - id: work-packages
+    value: "the 16 work packages, their owners and quarters, the three plateau names and the temporary architecture table"
+    used_in: [roadmap]
+    why: "The handbook gives the programmes, the months of the data centre phases and waves, and the three anchors of the roadmap, not a work-package plan."
+    status: proposed
+  - id: label-outage
+    value: "the outage in one of the 12 pilot stores on a Thursday; the price-label application among the five store applications placed in the cloud; the other four re-tested per function without a change of place; the monthly two-hour disconnection test in pilot stores"
+    used_in: [adr, principles, case]
+    why: "The handbook gives the outage, its three hours and the change of the test, not the day or the re-test."
+    status: proposed

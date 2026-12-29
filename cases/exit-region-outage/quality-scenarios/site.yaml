@@ -1,0 +1,5 @@
+summary: "Resilience written as scenarios after the Saturday outage: a region lost, a provider left, stores offline for four hours, a failover decided at thirty minutes, each with the check that keeps it true."
+section: "19.5, 19.6, 18.5, 18.6"
+shows:
+  - "A utility tree, a scenario catalogue and fitness functions generated from one data file"
+  - "Incident results read against each scenario, including a design limit breached"

@@ -1,0 +1,11 @@
+time,event,source
+2027-04-26T10:00:00+02:00,Landing zone release 2027.2 approved: 11 changes including a preventive policy denying unencrypted connections to storage; tested in the foundation team's own sandbox accounts,Release record
+2027-05-11T19:00:00+02:00,Release 2027.2 applied to all 88 accounts by the pipeline in 40 minutes,Pipeline log
+2027-05-12T01:15:00+02:00,Nightly batch jobs in 14 accounts fail to write to storage; their old storage client opens unencrypted connections,Batch scheduler
+2027-05-12T03:30:00+02:00,Stock positions for replenishment not delivered at the usual time; the scheduler retries and fails again,Batch scheduler
+2027-05-12T05:10:00+02:00,The on-call engineer of the supply chain platform finds policy denials in the storage logs and calls the cloud foundation on-call,Incident record
+2027-05-12T05:45:00+02:00,The policy is switched to detective mode for the 14 accounts under an emergency change,Change record
+2027-05-12T06:20:00+02:00,Batch jobs rerun; stock positions delivered,Batch scheduler
+2027-05-12T08:30:00+02:00,Replenishment orders to suppliers sent two hours later than usual,Replenishment log
+2027-05-14T16:00:00+02:00,Design authority: releases staged from release 2027.3; new preventive policies start in detective mode,Design authority minutes
+2027-06-04T17:00:00+02:00,The 14 accounts' batch jobs on a current storage client; the policy back to preventive in all accounts,Change record

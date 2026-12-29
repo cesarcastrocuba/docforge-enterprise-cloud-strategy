@@ -1,0 +1,15 @@
+time,event,source
+2028-11-25T10:12:00+01:00,Alerts on order platform latency and storage errors in the primary region,Monitoring
+2028-11-25T10:12:00+01:00,Stores lose central systems; tills switch to offline mode,Store systems
+2028-11-25T10:30:00+01:00,Major incident declared by the on-call platform engineer; incident commander appointed,Incident record
+2028-11-25T10:41:00+01:00,Provider status page reports degraded storage and compute in the region with no recovery estimate,Provider status page
+2028-11-25T10:57:00+01:00,Incident commander decides to fail over tier 1 services to the second EU region,Incident record
+2028-11-25T11:22:00+01:00,Identity; DNS and transit confirmed healthy in the second region,Incident record
+2028-11-25T11:40:00+01:00,Stores told to stay in offline mode until central systems answer,Store operations message
+2028-11-25T12:15:00+01:00,Payment team raises offline card limits for the afternoon after a risk decision by the head of payments,Payment team log
+2028-11-25T13:02:00+01:00,Order platform; stock service and payment reconciliation running in the second region,Incident record
+2028-11-25T13:32:00+01:00,Click and collect running; stores back online with central systems,Store systems
+2028-11-25T17:17:00+01:00,Primary region recovered; failback planned for Tuesday night,Provider status page
+2028-11-25T18:20:00+01:00,Replenishment runs complete about six hours late,Replenishment log
+2028-11-28T23:00:00+01:00,Failback to the primary region starts in a planned window,Change record
+2028-11-29T02:30:00+01:00,Failback complete; all tier 1 services in the primary region,Change record

@@ -1,0 +1,5 @@
+summary: "The addressing, naming and site standards behind the new WAN: one address plan, a unique /22 per store, devices known by name, seven segments for every site, and what the first readdressed store added."
+section: "13.1, 13.3, 13.4, 13.5, 13.6"
+shows:
+  - "Standards with lifecycle status and replacements generated from a data file"
+  - "Findings, rules and results of a standard in one table"

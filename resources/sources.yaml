@@ -1,3 +1,567 @@
 # Sources the example documents cite with [@id]. One registry for the repository,
 # with ids prefixed by case.
-sources: []
+sources:
+  - id: is-handbook-1-1
+    title: "Enterprise Cloud Strategy Handbook, Section 1.1: What an Infrastructure Strategy Decides"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd"
+  - id: is-handbook-1-2
+    title: "Enterprise Cloud Strategy Handbook, Section 1.2: From Business Strategy to Infrastructure Strategy"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd"
+  - id: is-handbook-1-3
+    title: "Enterprise Cloud Strategy Handbook, Section 1.3: Principles for Cloud and Infrastructure"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd"
+  - id: is-handbook-1-4
+    title: "Enterprise Cloud Strategy Handbook, Section 1.4: The Strategy Document and Its Horizon"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd"
+  - id: is-handbook-1-5
+    title: "Enterprise Cloud Strategy Handbook, Section 1.5: Roles: Who Owns the Strategy"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd"
+  - id: is-handbook-1-6
+    title: "Enterprise Cloud Strategy Handbook, Section 1.6: Worked Example — Writing the Retailer's Infrastructure Strategy on Four Pages"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd"
+  - id: is-handbook-2-1
+    title: "Enterprise Cloud Strategy Handbook, Section 2.1: Inventory of Sites, Hosts and Services"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch02-knowing-the-infrastructure-estate.qmd"
+  - id: is-handbook-3-3
+    title: "Enterprise Cloud Strategy Handbook, Section 3.3: Primary Provider, Multi-Provider and Best of Breed"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: is-handbook-4-6
+    title: "Enterprise Cloud Strategy Handbook, Section 4.6: Worked Example — A Three-Year Commitment without Lock-In"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: is-handbook-5-2
+    title: "Enterprise Cloud Strategy Handbook, Section 5.2: Public, Private, Hybrid and Edge"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch05-workload-placement-strategy.qmd"
+  - id: is-handbook-5-5
+    title: "Enterprise Cloud Strategy Handbook, Section 5.5: A Placement Policy"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch05-workload-placement-strategy.qmd"
+  - id: is-handbook-5-6
+    title: "Enterprise Cloud Strategy Handbook, Section 5.6: Worked Example — Placing 150 Applications"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch05-workload-placement-strategy.qmd"
+  - id: is-handbook-6-3
+    title: "Enterprise Cloud Strategy Handbook, Section 6.3: Consolidation and Exit Programmes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch06-data-centre-strategy.qmd"
+  - id: is-handbook-6-5
+    title: "Enterprise Cloud Strategy Handbook, Section 6.5: Running the Last Years of a Data Centre"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch06-data-centre-strategy.qmd"
+  - id: is-handbook-6-6
+    title: "Enterprise Cloud Strategy Handbook, Section 6.6: Worked Example — Closing the Primary Data Centre"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch06-data-centre-strategy.qmd"
+  - id: is-handbook-7-4
+    title: "Enterprise Cloud Strategy Handbook, Section 7.4: Hybrid Stacks from Public Providers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: is-handbook-7-6
+    title: "Enterprise Cloud Strategy Handbook, Section 7.6: Worked Example — Leaving a Virtualization Contract"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: is-handbook-8-1
+    title: "Enterprise Cloud Strategy Handbook, Section 8.1: Edge as a Place to Run Workloads"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch08-edge-stores-and-workplace-infrastructure.qmd"
+  - id: is-handbook-8-2
+    title: "Enterprise Cloud Strategy Handbook, Section 8.2: Store and Warehouse Infrastructure"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch08-edge-stores-and-workplace-infrastructure.qmd"
+  - id: is-handbook-8-6
+    title: "Enterprise Cloud Strategy Handbook, Section 8.6: Worked Example — A Standard Kit for 220 Stores"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch08-edge-stores-and-workplace-infrastructure.qmd"
+  - id: is-handbook-9-1
+    title: "Enterprise Cloud Strategy Handbook, Section 9.1: Dispositions: the Seven Rs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: is-handbook-9-6
+    title: "Enterprise Cloud Strategy Handbook, Section 9.6: Worked Example — Planning Waves Two to Four"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: is-handbook-10-5
+    title: "Enterprise Cloud Strategy Handbook, Section 10.5: Network Roadmaps"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch10-enterprise-network-strategy.qmd"
+  - id: is-handbook-10-6
+    title: "Enterprise Cloud Strategy Handbook, Section 10.6: Worked Example — A Network Strategy for Nine Countries"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch10-enterprise-network-strategy.qmd"
+  - id: is-handbook-11-6
+    title: "Enterprise Cloud Strategy Handbook, Section 11.6: Worked Example — Replacing the Store MPLS Network"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch11-wide-area-networking.qmd"
+  - id: is-handbook-12-6
+    title: "Enterprise Cloud Strategy Handbook, Section 12.6: Worked Example — One Network Hub for Two Clouds and a Data Centre"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch12-connecting-sites-and-clouds.qmd"
+  - id: is-handbook-16-6
+    title: "Enterprise Cloud Strategy Handbook, Section 16.6: Worked Example — A Landing Zone for 42 Accounts Becomes One for 120"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch16-landing-zones-identity-and-guardrails.qmd"
+  - id: is-handbook-18-4
+    title: "Enterprise Cloud Strategy Handbook, Section 18.4: Portability in Practice"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: is-assumptions
+    title: "An infrastructure strategy on four pages and a place for 150 applications: illustrative assumptions (cases/infrastructure-strategy/assumptions.yaml)"
+    publisher: "DocForge enterprise cloud strategy examples"
+    date: "2026-12-29"
+  - id: pc-handbook-1-6
+    title: "Enterprise Cloud Strategy Handbook, Section 1.6: Worked Example — Writing the Retailer's Infrastructure Strategy on Four Pages"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd"
+  - id: pc-handbook-3-1
+    title: "Enterprise Cloud Strategy Handbook, Section 3.1: The Market: Hyperscalers, Regional and Sovereign Clouds"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-3-2
+    title: "Enterprise Cloud Strategy Handbook, Section 3.2: Private Cloud, Colocation and Managed Services"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-3-3
+    title: "Enterprise Cloud Strategy Handbook, Section 3.3: Primary Provider, Multi-Provider and Best of Breed"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-3-4
+    title: "Enterprise Cloud Strategy Handbook, Section 3.4: Selection Criteria and Due Diligence"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-3-5
+    title: "Enterprise Cloud Strategy Handbook, Section 3.5: Running a Provider Selection"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-3-6
+    title: "Enterprise Cloud Strategy Handbook, Section 3.6: Worked Example — Choosing the Primary Provider Again after Five Years"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-4-2
+    title: "Enterprise Cloud Strategy Handbook, Section 4.2: Commitments, Discounts and Marketplaces"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: pc-handbook-4-3
+    title: "Enterprise Cloud Strategy Handbook, Section 4.3: Contract Terms That Matter"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: pc-handbook-4-4
+    title: "Enterprise Cloud Strategy Handbook, Section 4.4: Software Licensing in the Cloud"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: pc-handbook-4-5
+    title: "Enterprise Cloud Strategy Handbook, Section 4.5: Contracts with AI Model Providers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: pc-handbook-4-6
+    title: "Enterprise Cloud Strategy Handbook, Section 4.6: Worked Example — A Three-Year Commitment without Lock-In"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: pc-handbook-9-1
+    title: "Enterprise Cloud Strategy Handbook, Section 9.1: Dispositions: the Seven Rs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: pc-handbook-9-6
+    title: "Enterprise Cloud Strategy Handbook, Section 9.6: Worked Example — Planning Waves Two to Four"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: pc-handbook-15-5
+    title: "Enterprise Cloud Strategy Handbook, Section 15.5: Decision Rights for Infrastructure"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch15-cloud-operating-model-and-organization.qmd"
+  - id: pc-handbook-18-1
+    title: "Enterprise Cloud Strategy Handbook, Section 18.1: Concentration Risk"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: pc-assumptions
+    title: "Choosing the primary provider again and a three-year commitment without lock-in: illustrative assumptions (cases/provider-commitment/assumptions.yaml)"
+    publisher: "DocForge enterprise cloud strategy examples"
+    date: "2026-12-29"
+  - id: pc-handbook-2-4
+    title: "Enterprise Cloud Strategy Handbook, Section 2.4: Age, Support and Technical Debt"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch02-knowing-the-infrastructure-estate.qmd"
+  - id: pc-handbook-5-1
+    title: "Enterprise Cloud Strategy Handbook, Section 5.1: Placement Criteria"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch05-workload-placement-strategy.qmd"
+  - id: pc-handbook-20-1
+    title: "Enterprise Cloud Strategy Handbook, Section 20.1: The Infrastructure Standards Catalogue"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch20-infrastructure-standards-and-lifecycle.qmd"
+  - id: dcx-handbook-6-6
+    title: "Enterprise Cloud Strategy Handbook, Section 6.6: Worked Example — Closing the Primary Data Centre"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch06-data-centre-strategy.qmd"
+  - id: dcx-handbook-7-1
+    title: "Enterprise Cloud Strategy Handbook, Section 7.1: Virtualization after the Market Changes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: dcx-handbook-7-2
+    title: "Enterprise Cloud Strategy Handbook, Section 7.2: Private Cloud Platforms"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: dcx-handbook-7-3
+    title: "Enterprise Cloud Strategy Handbook, Section 7.3: Hyperconverged and Converged Infrastructure"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: dcx-handbook-7-5
+    title: "Enterprise Cloud Strategy Handbook, Section 7.5: Operating One Estate across Places"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: dcx-handbook-7-6
+    title: "Enterprise Cloud Strategy Handbook, Section 7.6: Worked Example — Leaving a Virtualization Contract"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: dcx-assumptions
+    title: "Closing the primary data centre and leaving a virtualization contract: illustrative assumptions (cases/datacentre-exit/assumptions.yaml)"
+    publisher: "DocForge enterprise cloud strategy examples"
+    date: "2026-12-29"
+  - id: dcx-handbook-2-3
+    title: "Enterprise Cloud Strategy Handbook, Section 2.3: Dependencies and Data Flows"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch02-knowing-the-infrastructure-estate.qmd"
+  - id: dcx-handbook-4-4
+    title: "Enterprise Cloud Strategy Handbook, Section 4.4: Software Licensing in the Cloud"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: dcx-handbook-4-6
+    title: "Enterprise Cloud Strategy Handbook, Section 4.6: Worked Example — A Three-Year Commitment without Lock-In"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: dcx-handbook-5-6
+    title: "Enterprise Cloud Strategy Handbook, Section 5.6: Worked Example — Placing 150 Applications"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch05-workload-placement-strategy.qmd"
+  - id: dcx-handbook-6-3
+    title: "Enterprise Cloud Strategy Handbook, Section 6.3: Consolidation and Exit Programmes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch06-data-centre-strategy.qmd"
+  - id: dcx-handbook-6-5
+    title: "Enterprise Cloud Strategy Handbook, Section 6.5: Running the Last Years of a Data Centre"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch06-data-centre-strategy.qmd"
+  - id: dcx-handbook-9-1
+    title: "Enterprise Cloud Strategy Handbook, Section 9.1: Dispositions: the Seven Rs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-9-2
+    title: "Enterprise Cloud Strategy Handbook, Section 9.2: Waves and Sequencing"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-9-3
+    title: "Enterprise Cloud Strategy Handbook, Section 9.3: Mainframe and Large Legacy Platforms"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-9-4
+    title: "Enterprise Cloud Strategy Handbook, Section 9.4: Migration Factories and Partners"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-9-5
+    title: "Enterprise Cloud Strategy Handbook, Section 9.5: Measuring Migration Progress"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-9-6
+    title: "Enterprise Cloud Strategy Handbook, Section 9.6: Worked Example — Planning Waves Two to Four"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-19-3
+    title: "Enterprise Cloud Strategy Handbook, Section 19.3: Ransomware and Isolated Recovery"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: sn-handbook-10-1
+    title: "Enterprise Cloud Strategy Handbook, Section 10.1: The Network as a Capability"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch10-enterprise-network-strategy.qmd"
+  - id: sn-handbook-10-3
+    title: "Enterprise Cloud Strategy Handbook, Section 10.3: Principles and Target State"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch10-enterprise-network-strategy.qmd"
+  - id: sn-handbook-10-4
+    title: "Enterprise Cloud Strategy Handbook, Section 10.4: Network Architecture Governance"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch10-enterprise-network-strategy.qmd"
+  - id: sn-handbook-11-3
+    title: "Enterprise Cloud Strategy Handbook, Section 11.3: Local Internet Breakout"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch11-wide-area-networking.qmd"
+  - id: sn-handbook-11-4
+    title: "Enterprise Cloud Strategy Handbook, Section 11.4: SASE and Security Service Edge as Architecture Choices"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch11-wide-area-networking.qmd"
+  - id: sn-handbook-11-5
+    title: "Enterprise Cloud Strategy Handbook, Section 11.5: Branch Resilience and Offline Operation"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch11-wide-area-networking.qmd"
+  - id: sn-handbook-11-6
+    title: "Enterprise Cloud Strategy Handbook, Section 11.6: Worked Example — Replacing the Store MPLS Network"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch11-wide-area-networking.qmd"
+  - id: sn-handbook-12-3
+    title: "Enterprise Cloud Strategy Handbook, Section 12.3: Transit Hubs and Network Landing Zones"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch12-connecting-sites-and-clouds.qmd"
+  - id: sn-handbook-12-6
+    title: "Enterprise Cloud Strategy Handbook, Section 12.6: Worked Example — One Network Hub for Two Clouds and a Data Centre"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch12-connecting-sites-and-clouds.qmd"
+  - id: sn-handbook-13-4
+    title: "Enterprise Cloud Strategy Handbook, Section 13.4: Network Standards and Reference Designs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch13-addressing-naming-and-network-standards.qmd"
+  - id: sn-handbook-13-5
+    title: "Enterprise Cloud Strategy Handbook, Section 13.5: Source of Truth for the Network"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch13-addressing-naming-and-network-standards.qmd"
+  - id: sn-handbook-13-6
+    title: "Enterprise Cloud Strategy Handbook, Section 13.6: Worked Example — Untangling Overlapping Addresses after the Acquisition"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch13-addressing-naming-and-network-standards.qmd"
+  - id: sn-handbook-14-2
+    title: "Enterprise Cloud Strategy Handbook, Section 14.2: Managed Network Services and Network as a Service"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch14-network-sourcing-and-wireless.qmd"
+  - id: sn-handbook-14-4
+    title: "Enterprise Cloud Strategy Handbook, Section 14.4: Private Cellular Networks"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch14-network-sourcing-and-wireless.qmd"
+  - id: sn-handbook-14-5
+    title: "Enterprise Cloud Strategy Handbook, Section 14.5: Measuring Network Suppliers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch14-network-sourcing-and-wireless.qmd"
+  - id: sn-handbook-14-6
+    title: "Enterprise Cloud Strategy Handbook, Section 14.6: Worked Example — Choosing Carriers for 220 Stores"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch14-network-sourcing-and-wireless.qmd"
+  - id: sn-assumptions
+    title: "A new WAN for 220 stores, two colocation hubs and addresses that no longer overlap: illustrative assumptions (cases/store-network/assumptions.yaml)"
+    publisher: "DocForge enterprise cloud strategy examples"
+    date: "2026-12-29"
+  - id: sn-handbook-13-1
+    title: "Enterprise Cloud Strategy Handbook, Section 13.1: IP Address Planning and Management"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch13-addressing-naming-and-network-standards.qmd"
+  - id: lzs-handbook-3-6
+    title: "Enterprise Cloud Strategy Handbook, Section 3.6: Worked Example — Choosing the Primary Provider Again after Five Years"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: lzs-handbook-17-1
+    title: "Enterprise Cloud Strategy Handbook, Section 17.1: Sovereignty: Data, Operations and Technology"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch17-sovereignty-regulation-and-data-residency.qmd"
+  - id: lzs-handbook-17-2
+    title: "Enterprise Cloud Strategy Handbook, Section 17.2: European Rules: Data Act, NIS2 and DORA"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch17-sovereignty-regulation-and-data-residency.qmd"
+  - id: lzs-handbook-17-4
+    title: "Enterprise Cloud Strategy Handbook, Section 17.4: Sovereign Offerings and Their Limits"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch17-sovereignty-regulation-and-data-residency.qmd"
+  - id: lzs-handbook-17-5
+    title: "Enterprise Cloud Strategy Handbook, Section 17.5: Assessing a Sovereignty Requirement"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch17-sovereignty-regulation-and-data-residency.qmd"
+  - id: lzs-handbook-17-6
+    title: "Enterprise Cloud Strategy Handbook, Section 17.6: Worked Example — Answering the Board's Sovereignty Question"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch17-sovereignty-regulation-and-data-residency.qmd"
+  - id: lzs-handbook-18-6
+    title: "Enterprise Cloud Strategy Handbook, Section 18.6: Worked Example — An Exit Plan the Auditors Accepted"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: lzs-assumptions
+    title: "A landing zone that grows from 42 to 120 accounts, and a two-page answer on sovereignty: illustrative assumptions (cases/landing-zone-sovereignty/assumptions.yaml)"
+    publisher: "DocForge enterprise cloud strategy examples"
+    date: "2026-12-29"
+  - id: lzs-handbook-16-4
+    title: "Enterprise Cloud Strategy Handbook, Section 16.4: Guardrails and Policies at Scale"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch16-landing-zones-identity-and-guardrails.qmd"
+  - id: lzs-handbook-16-5
+    title: "Enterprise Cloud Strategy Handbook, Section 16.5: Account Vending and Lifecycle"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch16-landing-zones-identity-and-guardrails.qmd"
+  - id: lzs-handbook-16-6
+    title: "Enterprise Cloud Strategy Handbook, Section 16.6: Worked Example — A Landing Zone for 42 Accounts Becomes One for 120"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch16-landing-zones-identity-and-guardrails.qmd"
+  - id: xro-handbook-8-6
+    title: "Enterprise Cloud Strategy Handbook, Section 8.6: Worked Example — A Standard Kit for 220 Stores"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch08-edge-stores-and-workplace-infrastructure.qmd"
+  - id: xro-handbook-11-6
+    title: "Enterprise Cloud Strategy Handbook, Section 11.6: Worked Example — Replacing the Store MPLS Network"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch11-wide-area-networking.qmd"
+  - id: xro-handbook-18-1
+    title: "Enterprise Cloud Strategy Handbook, Section 18.1: Concentration Risk"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-18-2
+    title: "Enterprise Cloud Strategy Handbook, Section 18.2: Third-Party Risk for Infrastructure Providers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-18-3
+    title: "Enterprise Cloud Strategy Handbook, Section 18.3: Exit Strategies and Exit Plans"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-18-4
+    title: "Enterprise Cloud Strategy Handbook, Section 18.4: Portability in Practice"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-18-5
+    title: "Enterprise Cloud Strategy Handbook, Section 18.5: Testing an Exit"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-18-6
+    title: "Enterprise Cloud Strategy Handbook, Section 18.6: Worked Example — An Exit Plan the Auditors Accepted"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: xro-handbook-19-1
+    title: "Enterprise Cloud Strategy Handbook, Section 19.1: Resilience Tiers for the Enterprise"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-handbook-19-2
+    title: "Enterprise Cloud Strategy Handbook, Section 19.2: Regions, Zones and Provider Outages"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-handbook-19-3
+    title: "Enterprise Cloud Strategy Handbook, Section 19.3: Ransomware and Isolated Recovery"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-handbook-19-4
+    title: "Enterprise Cloud Strategy Handbook, Section 19.4: Continuity of Sites and Networks"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-handbook-19-5
+    title: "Enterprise Cloud Strategy Handbook, Section 19.5: Proving Resilience"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-handbook-19-6
+    title: "Enterprise Cloud Strategy Handbook, Section 19.6: Worked Example — A Region Outage on a Saturday"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: xro-assumptions
+    title: "An exit plan the auditors accepted, and a region outage on a Saturday: illustrative assumptions (cases/exit-region-outage/assumptions.yaml)"
+    publisher: "DocForge enterprise cloud strategy examples"
+    date: "2026-12-29"
+  - id: dcx-handbook-8-6
+    title: "Enterprise Cloud Strategy Handbook, Section 8.6: Worked Example — A Standard Kit for 220 Stores"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch08-edge-stores-and-workplace-infrastructure.qmd"

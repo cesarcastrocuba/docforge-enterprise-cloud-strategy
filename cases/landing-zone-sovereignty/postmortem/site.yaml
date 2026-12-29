@@ -1,0 +1,5 @@
+summary: "A landing zone release added a preventive policy that denied unencrypted connections to storage and went to every account at once; batch jobs in 14 accounts still used an old client, failed overnight, and replenishment ran two hours late."
+section: "16.6, 16.4, 16.5"
+shows:
+  - "A guardrail that was right and a rollout that was wrong"
+  - "Detective mode before prevention, and staged rings for every release"

@@ -1,0 +1,10 @@
+service,tier,mtpd,rto,rpo,strategy,depends_on,last_test,test_result
+Identity service,0,2h,1h,0m,multi-site,,2027-11-20,pass
+DNS and transit hubs,0,2h,1h,0m,multi-site,,2027-11-20,pass
+Key management,0,2h,1h,0m,multi-site,,2027-11-20,pass
+Order platform,1,4h,4h,5m,warm-standby,Identity service;DNS and transit hubs;Key management,2027-11-20,pass
+Stock service,1,4h,4h,5m,warm-standby,Identity service;DNS and transit hubs;Key management,2027-11-20,pass
+Payment reconciliation,1,24h,4h,15m,warm-standby,Identity service;Key management,2027-11-20,pass
+Click and collect,1,8h,4h,15m,warm-standby,Order platform;Stock service,2027-11-20,partial
+Store sales in offline mode,1,2h,15m,0m,multi-site,,2027-11-30,pass
+Store replenishment,1,24h,12h,24h,backup-restore,Stock service,2027-11-20,pass

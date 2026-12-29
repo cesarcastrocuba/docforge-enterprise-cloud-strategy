@@ -1,0 +1,6 @@
+id,action,type,priority,owner,due,status,ticket
+RO-01,"Store offline design extended from 2 to 4 hours: offline card limits, cached data and procedures sized for 4 hours; verified by a store isolation test of 4 hours",prevent,p1,Head of store operations,2029-06-30,open,ST-640
+RO-02,"Failover of tier 1 decided after 30 minutes without a provider recovery estimate; verified by the next regional failover exercise",process,p0,Head of cloud platform,2028-12-12,done,CP-512
+RO-03,"Offline card limits for long outages agreed in advance per country, with the fraud risk accepted before it is needed; verified by the payment team's yearly review",process,p1,Head of payments,2029-03-31,open,PAY-219
+RO-04,"Stores told the expected time back online at failover, not only to stay offline; verified in the next exercise",mitigate,p2,Head of store operations,2029-01-31,open,ST-641
+RO-05,"The board report records breaches of design limits as well as of tolerances; verified by the yearly resilience report",process,p2,Head of cloud platform,2029-01-31,done,CP-513

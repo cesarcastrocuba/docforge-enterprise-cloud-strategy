@@ -1,0 +1,6 @@
+summary: "Why the store functions that must work without the network run on a standard store kit and synchronize with the cloud, instead of nine exceptions to cloud by default, and the note that moved the autonomy test from applications to functions."
+section: "1.3, 1.6, 5.2, 5.6, 7.4"
+shows:
+  - "A principle chosen over a list of exceptions"
+  - "A provider's hybrid stack rejected on cost per store"
+  - "A pilot outage that changed what the test asks"

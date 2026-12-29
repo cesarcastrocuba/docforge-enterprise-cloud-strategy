@@ -1,0 +1,26 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: landing-zone-sovereignty
+assumptions:
+  - id: calendar
+    value: "year 0 = 2025 (wave 1 April to October 2025, 42 accounts at its end); year 1 = 2026 (landing zone rebuilt in code; board question in March 2026; assessment April to mid-May; decision record 6 May; board answer and register 1.0 on 2 June 2026); year 2 = 2027 (register 1.1 on 28 January 2027; release 2027.2 on 11 May 2027; postmortem on 11 June 2027; analytics move); year 3 = 2028 (120 accounts)"
+    used_in: [case, risk-register, adr, postmortem]
+    why: "The handbook counts years from wave 1; the calendar agreed for the cloud cases puts year 0 in 2025."
+    status: proposed
+  - id: five-workloads
+    value: "customer identity, the loyalty programme, customer service records, staff records and the customer zone of the data platform; the key manager in the colocation site and the owned data centre until the second colocation facility opens in December 2027, then in both colocation sites"
+    used_in: [adr, risk-register]
+    why: "The handbook says the five most sensitive workloads moved to an external key manager, not which five or where it runs."
+    status: proposed
+  - id: risk-scores
+    value: "the risks, issues, assumptions and dependency of the register, their likelihood and impact scores, owners and due dates; escalation rules; R-04 rescored from 4 to 3 likelihood in January 2027; R-07 added after supervisor guidance"
+    used_in: [risk-register]
+    why: "The handbook gives the findings, controls, levels and the accepted residual risk, not a scored register."
+    status: proposed
+  - id: release-incident
+    value: "release 2027.2 with 11 changes applied to 88 accounts on 11 May 2027 at 19:00 in 40 minutes; first failures at 01:15; found at 05:10 by the supply chain platform on-call; detective mode at 05:45; jobs rerun by 06:20; orders to suppliers sent at 08:30; staging decided on 14 May; clients upgraded and the policy preventive again on 4 June 2027; release notes sent to account contacts, not batch owners"
+    used_in: [postmortem]
+    why: "The handbook gives the policy, the 14 accounts, the two-hour delay and the staged releases with detective mode first, not the hours or the account count at the time."
+    status: proposed

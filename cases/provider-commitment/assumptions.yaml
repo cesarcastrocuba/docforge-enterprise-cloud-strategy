@@ -1,0 +1,26 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: provider-commitment
+assumptions:
+  - id: calendar
+    value: "old commitment ends 31 January 2026; selection from 1 September to 8 December 2025 (14 weeks); evaluation 1.0 on 31 October 2025; business case 1.0 on 28 November 2025; licence decision 25 November 2025; board acceptance 4 December 2025; signature 8 December 2025; commitment years February to January, 2026-2027 to 2028-2029; first-year review 26 February 2027; second provider's analytics contract to 2027"
+    used_in: [case, tech-eval, business-case, adr]
+    why: "The handbook gives year 0 for the selection, year 1 for the end of the old commitment and 14 weeks, not dates; the calendar follows the one agreed for the cloud cases."
+    status: proposed
+  - id: scores
+    value: "the ten sub-criteria and their weights within fit 30, commercial 30, risk 25 and exit 15; every score; the proof-of-concept results per workload; the second hyperscaler's two-week delay on network set-up"
+    used_in: [tech-eval]
+    why: "The handbook gives the group weights, the short list, the qualitative findings, three workloads per provider and one proof two weeks late, not a scored matrix."
+    status: proposed
+  - id: commitment-model
+    value: "forecast under the agreement 11.5, 16.5 and 19 million euros by commitment year; discount bands about 16% for the confident minimum, 18% for the full forecast and 8% for a one-year commitment; 60,000 euros a year of commitment management; a 40% chance of a six-month delay; register alert at 10% below the pro-rata minimum"
+    used_in: [business-case]
+    why: "The handbook gives the totals of 47 and 38 million, the minimums, the two-point difference, the 3.5 million unused after a six-month delay and the year-1 figures, not the bands or the probability."
+    status: proposed
+  - id: clusters
+    value: "the two largest clusters are the merchandising cluster (vendor supports only the commercial engine; dedicated hosts from October 2026, first part of wave 3) and the customer cluster (built in house; replatformed with the second part of wave 3, planned summer 2027); the review two weeks before signature"
+    used_in: [adr, business-case]
+    why: "The handbook says one cluster went to dedicated hosts with existing licences and the other was replatformed in wave 3, not which applications they serve."
+    status: proposed

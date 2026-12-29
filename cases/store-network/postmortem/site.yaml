@@ -1,0 +1,6 @@
+summary: "The first acquired store moved to the new WAN and its own address range on a Monday night; on Tuesday morning its payment terminals still looked for the old gateway address, and the store sold on offline card limits for three hours."
+section: "13.6, 11.5, 11.6"
+shows:
+  - "A device nobody designed, configured by address instead of by name"
+  - "Offline card limits that turned an outage into a degraded morning"
+  - "A rollout paused four weeks to fix every terminal before the next store"

@@ -1,0 +1,21 @@
+scenario,category,item,year,amount,kind
+Renew for three years,Licences,"Current platform, all 46 data centre hosts and the colocation hosts",1,1900000.00,opex
+Renew for three years,Licences,"Current platform, all 46 data centre hosts and the colocation hosts",2,1900000.00,opex
+Renew for three years,Licences,"Current platform, all 46 data centre hosts and the colocation hosts",3,1900000.00,opex
+Renew for three years,Hardware,Refresh of the colocation storage arrays at end of support,1,600000.00,capex
+"Renew one year, then move the remainder",Licences,"Current platform, all hosts, one year",1,1900000.00,opex
+"Renew one year, then move the remainder",Licences,Other hypervisor for the remaining estate,2,150000.00,opex
+"Renew one year, then move the remainder",Licences,Other hypervisor for the remaining estate,3,150000.00,opex
+"Renew one year, then move the remainder",Hardware,Hyperconverged cluster of six nodes in colocation,2,520000.00,capex
+"Renew one year, then move the remainder",Migration,Conversion of the remaining virtual machines and backup tooling,2,250000.00,opex
+"Move colocation estate now, data centre by exit",Licences,Other hypervisor for both estates,1,200000.00,opex
+"Move colocation estate now, data centre by exit",Licences,Other hypervisor for both estates,2,200000.00,opex
+"Move colocation estate now, data centre by exit",Licences,Other hypervisor for both estates,3,200000.00,opex
+"Move colocation estate now, data centre by exit",Hardware,Hyperconverged cluster of six nodes in colocation,1,520000.00,capex
+"Move colocation estate now, data centre by exit",Migration,Conversion of 140 colocation machines and the data centre machines still in place in July 2026,1,700000.00,opex
+One-year renewal for data centre hosts; colocation moved now,Licences,"Current platform, data centre hosts cut to the minimum, one year",1,1200000.00,opex
+One-year renewal for data centre hosts; colocation moved now,Licences,Other hypervisor for the colocation estate,1,200000.00,opex
+One-year renewal for data centre hosts; colocation moved now,Licences,Other hypervisor for the colocation estate,2,200000.00,opex
+One-year renewal for data centre hosts; colocation moved now,Licences,Other hypervisor for the colocation estate,3,200000.00,opex
+One-year renewal for data centre hosts; colocation moved now,Hardware,Hyperconverged cluster of six nodes in colocation,1,520000.00,capex
+One-year renewal for data centre hosts; colocation moved now,Migration,Conversion of the 140 colocation virtual machines,1,200000.00,opex

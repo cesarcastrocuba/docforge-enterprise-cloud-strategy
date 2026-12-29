@@ -1,0 +1,6 @@
+summary: "Eight infrastructure principles in the TOGAF template, the edge principle added after the design authority's first review, how the principles pull against each other and the exceptions they produced."
+section: "1.3, 1.6, 5.5"
+shows:
+  - "Principles that settle real choices, each with implications"
+  - "A principle added when nine store systems would have needed exceptions"
+  - "Precedence between principles set by tier of workload"
