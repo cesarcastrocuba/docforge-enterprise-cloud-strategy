@@ -40,7 +40,7 @@ The six important business services have impact tolerances from 2 to 24 hours, a
 
 # Utility Tree {#sec-utility_tree}
 
-Ten scenarios sit under four characteristics. Three are rated high in importance and difficulty: the loss of the primary region, stores without central systems for four hours, and a rebuild at the regional provider.
+Ten scenarios sit under four characteristics. Three are rated high in importance and difficulty: the loss of the primary region, stores without central systems for four hours, and a rebuild at the European provider.
 
 <!-- utility-tree -->
 

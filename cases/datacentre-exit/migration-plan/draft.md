@@ -41,7 +41,7 @@ document_control:
 
 # Context and Scope {#sec-context_and_scope}
 
-Quillmere Retail Group decided in December 2025 to leave its owned primary data centre. The strategy set the end date at month 30 from the decision, June 2028, so the lease notice of 18 months went out in month 12, December 2026 [@dcx-handbook-6-6] [@dcx-assumptions]. Wave 1, which moved seven applications from April to October 2025, is covered by the enterprise architecture cases [@dcx-handbook-9-1].
+Quillmere Retail Group confirmed in December 2025 that it would leave its owned primary data centre. Wave 1 had started under an exit plan of February 2025 [@dcx-handbook-6-6] [@dcx-assumptions]. The strategy set the end date at month 30 from the decision, June 2028, so the lease notice of 18 months went out in month 12, December 2026 [@dcx-handbook-6-6] [@dcx-assumptions]. Wave 1, which moved seven applications from April to October 2025, is covered by the enterprise architecture cases [@dcx-handbook-9-1].
 
 This plan covers the rest: waves 2 to 4, a parallel track for SaaS replacements and the exit of the three halls. The placement plan gives each application its target; this plan decides the order and the way [@dcx-handbook-5-6].
 
@@ -61,7 +61,7 @@ This plan covers the rest: waves 2 to 4, a parallel track for SaaS replacements 
 
 # Target {#sec-target}
 
-Of the 150 applications, 8 retire, 27 become SaaS, 7 run at the edge, 3 move to colocation and the rest run in the primary public cloud [@dcx-handbook-9-6]. After month 30 no owned data centre remains; about 12 racks in the existing colocation site hold the ERP and two warehouse systems until the ERP is retired, and the site becomes the first network hub [@dcx-handbook-6-6] [@dcx-handbook-5-6].
+Of the 150 applications, 8 retire, 27 become SaaS, 7 run at the edge, 3 move to colocation and the rest run in the primary public cloud [@dcx-handbook-9-6]. This plan holds 136 of them: 123 in waves 2 to 4 and 13 in the SaaS track. The 7 edge applications move to the store kit as it reaches each store, outside the waves; G-13 moves only their central parts. Of the 27 SaaS replacements, 19 are cut over here. The other 8 replace applications of wave 1 or of this plan later, through the ERP retirement programme [@dcx-assumptions]. After month 30 no owned data centre remains; about 12 racks in the existing colocation site hold the ERP and two warehouse systems until the ERP is retired, and the site becomes the first network hub [@dcx-handbook-6-6] [@dcx-handbook-5-6].
 
 # Strategy by Workload {#sec-strategy_by_workload}
 
@@ -75,18 +75,20 @@ Every rehosted application gets a modernization review date within 18 months, so
 
 # Waves and Schedule {#sec-waves_and_schedule}
 
-| Wave | Months | Dates | Applications | Content |
-| :--- | :--- | :--- | ---: | :--- |
-| 2 | 4-10 | April to October 2026 | 38 | Test and development systems, internal applications, first SaaS cut-overs; hall C closes |
-| 3 | 9-18 | September 2026 to June 2027 | 46 | Customer-facing services, data platform, replenishment and supplier payment group |
-| 4 | 16-26 | April 2027 to February 2028 | 39 | Remaining internal systems, store back ends, shared services, ERP to colocation |
-| SaaS track | 3-24 | March 2026 to December 2027 | 13 | Replacements not cut over in waves 2 to 4 |
+| Wave | Months | Dates | Actual months | Applications | Content |
+| :--- | :--- | :--- | :--- | ---: | :--- |
+| 2 | 4-10 | April to October 2026 | 4-10 | 38 | Test and development systems, internal applications, first SaaS cut-overs; hall C closes |
+| 3 | 9-18 | September 2026 to June 2027 | 9-23; second part after the new WAN | 46 | Customer-facing services, data platform, replenishment and supplier payment group |
+| 4 | 16-26 | April 2027 to February 2028 | 16-26 | 39 | Remaining internal systems, store back ends, shared services, ERP to colocation |
+| SaaS track | 3-24 | March 2026 to December 2027 | 3-24 | 13 | Replacements not cut over in waves 2 to 4 |
 
 : Waves [@dcx-handbook-9-6] [@dcx-assumptions] {#tbl-waves}
 
-Each wave holds one difficult group. Wave 3 holds the replenishment group, the hardest in dependencies, so that its problems show in the middle of the programme and not at its end [@dcx-handbook-9-6].
+Each wave holds one difficult group, marked high in the inventory: the hall C systems in wave 2, replenishment in wave 3 and the shared services of the building in wave 4. Wave 3 holds the replenishment group, the hardest in dependencies, so that its problems show in the middle of the programme and not at its end [@dcx-handbook-9-6].
 
 <!-- migration-waves -->
+
+In the generated tables the SaaS track appears as wave 5, so that its 13 replacements stay out of the wave totals. It runs in parallel, from month 3 to month 24.
 
 From wave 2 a migration factory ran with four teams: assessment, migration engineering, testing and cut-over. A partner provided half the engineering capacity, funded in part by the provider's migration credits [@dcx-handbook-9-4].
 
@@ -156,9 +158,13 @@ After wave 1 the dashboard showed seven applications migrated but only 31 of 64 
 | Applications of waves 2 to 4 moved | Month 26 | 123 by month 26 |
 | SaaS replacements | Month 24 | 13 by month 24 |
 | Last server in hall A switched off | Month 30 | Month 29, May 2028 |
+| Storage media destroyed by certified methods, certificates filed | Month 29 | Month 29, May 2028 |
+| Maintenance contracts and licences ended, inventory and configuration database updated | Month 30 | Month 30, June 2028 |
 | Building handed over | Month 30 | Month 30, June 2028 |
 
-: Decommissioning record [@dcx-handbook-6-6] [@dcx-handbook-9-6] {#tbl-decommissioning}
+: Decommissioning record [@dcx-handbook-6-3] [@dcx-handbook-6-6] [@dcx-handbook-9-6] {#tbl-decommissioning}
+
+Every storage device that left a hall was purged or destroyed under NIST SP 800-88 Rev. 2, with a certificate for each device [@dcx-handbook-6-3] [@dcx-nist-sp-800-88r2]. The exit closed only when the last maintenance contract and licence had ended [@dcx-handbook-6-6].
 
 ## A wave that waited for the network {#sec-v11}
 

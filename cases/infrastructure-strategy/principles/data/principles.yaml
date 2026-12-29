@@ -37,7 +37,7 @@
   name: "Recoverable by design"
   domain: "technology"
   statement: "Every workload has a tested recovery path that matches the tier of the business service it supports."
-  rationale: "The operational resilience regulation asks each important business service to recover within its impact tolerance, proved by test."
+  rationale: "NIS2 asks for business continuity and disaster recovery; the board set an impact tolerance for each important business service, proved by test."
   implications: "Recovery tests are part of acceptance; tier 1 workloads fail over to the second EU region; tier 0 services are recovered first."
   status: "Approved"
 
@@ -46,7 +46,7 @@
   domain: "technology"
   statement: "Access to infrastructure goes through the central identity service; there are no shared accounts and no long-lived keys for people."
   rationale: "Standing administrators and long-lived keys are the easiest path into an estate that is moving between places."
-  implications: "Administration is just in time; new places, such as a colocation hub or a regional provider, join the central identity before they host anything."
+  implications: "Administration is just in time; new places, such as a colocation hub or a European provider, join the central identity before they host anything."
   status: "Approved"
 
 - id: "IP-07"
