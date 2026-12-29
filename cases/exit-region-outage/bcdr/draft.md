@@ -111,8 +111,9 @@ The 7 tier 1 providers are the primary and second clouds, two colocation operato
 
 | Test | Date | Target | Result |
 | :--- | :--- | :--- | :--- |
+| Regional failover of the order platform | February 2027 | 4 hours | 5 hours 40 minutes: three manual steps and an expired certificate |
 | Order data restore at the regional provider | March 2027 | 24 hours | 31 hours |
-| Regional failover of the order platform | September 2027 | 4 hours | 5 hours 40 minutes: three manual steps and an expired certificate |
+| Regional failover of the order platform | August 2027 | 4 hours | 1 hour 50 minutes from the decision, after the runbook steps were automated |
 | Order platform rebuild at the regional provider, first attempt | September 2027 | Smoke tests | Failed on day one: secrets read from the primary provider's secrets service |
 | Order platform rebuild, second attempt | October 2027 | Smoke tests | Four days, with a portable secrets store |
 | Order data restore at the regional provider | October 2027 | 24 hours | 22 hours |
