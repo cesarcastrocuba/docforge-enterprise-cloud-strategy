@@ -1,0 +1,4 @@
+- {id: SO-1, objective: Lower the effective cost of the primary cloud for the forecast bill, measure: Discount on spend under the agreement against paying as used, target: "At least 15%", by: 2029-01-31}
+- {id: SO-2, objective: Lose no money if the migration plan slips, measure: Commitment unused after carry-over with a six-month delay of one wave, target: "Nil", by: 2029-01-31}
+- {id: SO-3, objective: Keep the exit plans of important services usable, measure: Partial release and exit assistance terms in the agreement, target: "Signed", by: 2025-12-08}
+- {id: SO-4, objective: Bring the agreement up to the required clauses, measure: Required clauses for contracts above EUR 500000 a year, target: "11 of 11", by: 2025-12-08}

@@ -15,7 +15,7 @@ assumptions:
     why: "The handbook gives seven typical principles, the edge principle and the precedence of exit over convenience for important services, not the retailer's exact text."
     status: proposed
   - id: remaining-exceptions
-    value: "the five exceptions left after the edge principle: legacy ERP and two warehouse systems in colocation until the ERP is retired, the three pharmacy prescription workloads, the order database cluster on dedicated hosts, the call centre virtual desktops; their owners and expiry dates"
+    value: "the five exceptions left after the edge principle: legacy ERP and two warehouse systems in colocation until the ERP is retired, the three pharmacy prescription workloads, the merchandising database cluster on dedicated hosts, the call centre virtual desktops; their owners and expiry dates"
     used_in: [principles, adr]
     why: "The handbook gives the count (14 exceptions, nine for store systems, five after the edge principle), not the list."
     status: proposed

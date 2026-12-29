@@ -145,3 +145,102 @@ sources:
     title: "An infrastructure strategy on four pages and a place for 150 applications: illustrative assumptions (cases/infrastructure-strategy/assumptions.yaml)"
     publisher: "DocForge enterprise cloud strategy examples"
     date: "2026-12-29"
+  - id: pc-handbook-1-6
+    title: "Enterprise Cloud Strategy Handbook, Section 1.6: Worked Example — Writing the Retailer's Infrastructure Strategy on Four Pages"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch01-cloud-and-infrastructure-strategy-foundations.qmd"
+  - id: pc-handbook-3-1
+    title: "Enterprise Cloud Strategy Handbook, Section 3.1: The Market: Hyperscalers, Regional and Sovereign Clouds"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-3-2
+    title: "Enterprise Cloud Strategy Handbook, Section 3.2: Private Cloud, Colocation and Managed Services"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-3-3
+    title: "Enterprise Cloud Strategy Handbook, Section 3.3: Primary Provider, Multi-Provider and Best of Breed"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-3-4
+    title: "Enterprise Cloud Strategy Handbook, Section 3.4: Selection Criteria and Due Diligence"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-3-5
+    title: "Enterprise Cloud Strategy Handbook, Section 3.5: Running a Provider Selection"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-3-6
+    title: "Enterprise Cloud Strategy Handbook, Section 3.6: Worked Example — Choosing the Primary Provider Again after Five Years"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch03-sourcing-models-and-provider-selection.qmd"
+  - id: pc-handbook-4-2
+    title: "Enterprise Cloud Strategy Handbook, Section 4.2: Commitments, Discounts and Marketplaces"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: pc-handbook-4-3
+    title: "Enterprise Cloud Strategy Handbook, Section 4.3: Contract Terms That Matter"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: pc-handbook-4-4
+    title: "Enterprise Cloud Strategy Handbook, Section 4.4: Software Licensing in the Cloud"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: pc-handbook-4-5
+    title: "Enterprise Cloud Strategy Handbook, Section 4.5: Contracts with AI Model Providers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: pc-handbook-4-6
+    title: "Enterprise Cloud Strategy Handbook, Section 4.6: Worked Example — A Three-Year Commitment without Lock-In"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: pc-handbook-9-1
+    title: "Enterprise Cloud Strategy Handbook, Section 9.1: Dispositions: the Seven Rs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: pc-handbook-9-6
+    title: "Enterprise Cloud Strategy Handbook, Section 9.6: Worked Example — Planning Waves Two to Four"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: pc-handbook-15-5
+    title: "Enterprise Cloud Strategy Handbook, Section 15.5: Decision Rights for Infrastructure"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch15-cloud-operating-model-and-organization.qmd"
+  - id: pc-handbook-18-1
+    title: "Enterprise Cloud Strategy Handbook, Section 18.1: Concentration Risk"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd"
+  - id: pc-assumptions
+    title: "Choosing the primary provider again and a three-year commitment without lock-in: illustrative assumptions (cases/provider-commitment/assumptions.yaml)"
+    publisher: "DocForge enterprise cloud strategy examples"
+    date: "2026-12-29"
+  - id: pc-handbook-2-4
+    title: "Enterprise Cloud Strategy Handbook, Section 2.4: Age, Support and Technical Debt"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch02-knowing-the-infrastructure-estate.qmd"
+  - id: pc-handbook-5-1
+    title: "Enterprise Cloud Strategy Handbook, Section 5.1: Placement Criteria"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch05-workload-placement-strategy.qmd"
+  - id: pc-handbook-20-1
+    title: "Enterprise Cloud Strategy Handbook, Section 20.1: The Infrastructure Standards Catalogue"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch20-infrastructure-standards-and-lifecycle.qmd"

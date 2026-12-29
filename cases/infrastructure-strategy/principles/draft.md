@@ -135,7 +135,7 @@ Principles are implemented by verifiable standards in the standards catalogue, o
 | EX-01 | IP-01 | Legacy ERP | Moves to colocation in wave 4 and stays there until its retirement | 2028-06-30 | ERP programme lead |
 | EX-02 | IP-01 | Warehouse management, two systems | Bound to the ERP; colocation until the ERP is retired | 2028-06-30 | Supply chain architect |
 | EX-03 | IP-01 | Pharmacy prescription services, three workloads | National health data rules ask for certified hosting in each country | 2027-01-31 | Pharmacy concessions lead |
-| EX-04 | IP-03 | Order database cluster | Dedicated hosts with existing licences until its replatforming is planned | 2027-12-31 | Database platform lead |
+| EX-04 | IP-03 | Merchandising database cluster | Dedicated hosts with existing licences, decided before the commitment was signed | 2027-12-31 | Database platform lead |
 | EX-05 | IP-08 | Virtual desktops for the call centre | Hosted in the primary data centre until their move; no charge-back possible | 2027-06-30 | Workplace lead |
 
 : The five exceptions left after IP-02 (illustrative) {#tbl-exception-examples}
