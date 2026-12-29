@@ -34,7 +34,7 @@ document_control:
 
 # Business Drivers {#sec-business_drivers}
 
-The six important business services have impact tolerances from 2 to 24 hours, and the board keeps them [@xro-handbook-19-1] [@xro-handbook-19-6]. Nineteen of the 23 important-service applications depend on the primary provider [@xro-handbook-18-1]. These scenarios turn the continuity plan and the lessons of the region outage into measurable targets, each with a check that keeps it true.
+The six important business services have impact tolerances from 2 to 72 hours, and the board keeps them [@xro-handbook-19-1] [@xro-handbook-19-6]. Nineteen of the 23 important-service applications depend on the primary provider [@xro-handbook-18-1]. These scenarios turn the continuity plan and the lessons of the region outage into measurable targets, each with a check that keeps it true.
 
 <!-- standards -->
 

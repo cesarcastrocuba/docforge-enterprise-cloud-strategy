@@ -44,7 +44,7 @@ This plan covers two ways of losing the primary cloud. A **regional failure** is
 
 # Business Impact Analysis {#sec-business_impact_analysis}
 
-The six important business services have impact tolerances from 2 to 24 hours; the 23 important-service applications are tier 1, and identity, the transit hubs, DNS and key management are tier 0 [@xro-handbook-19-1]. Rows are listed in recovery order: nothing in tier 1 recovers before tier 0. The maximum tolerable period of disruption is the business service's tolerance [@xro-assumptions].
+The six important business services have impact tolerances from 2 to 72 hours; the 23 important-service applications are tier 1, and identity, the transit hubs, DNS and key management are tier 0 [@xro-handbook-19-1]. Rows are listed in recovery order: nothing in tier 1 recovers before tier 0. The maximum tolerable period of disruption is the business service's tolerance [@xro-assumptions].
 
 <!-- bcdr-bia -->
 
