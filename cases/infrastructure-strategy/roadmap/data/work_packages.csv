@@ -1,0 +1,17 @@
+id,name,plateau,start,end,depends_on,owner
+WP-01,Provider selection and a three-year commitment,T1 Foundations and first exits,2025-Q3,2025-Q4,,Head of cloud platform
+WP-02,Placement of the 150 applications and the placement policy,T1 Foundations and first exits,2025-Q4,2026-Q1,,Chief architect
+WP-03,Colocation estate to one hyperconverged cluster on another hypervisor,T1 Foundations and first exits,2026-Q2,2026-Q3,,Head of infrastructure
+WP-04,Hall C: test and development systems to the cloud; hall shut,T1 Foundations and first exits,2026-Q1,2027-Q1,WP-02,Head of infrastructure
+WP-05,Migration wave 2: test and development and internal applications,T1 Foundations and first exits,2026-Q2,2026-Q4,WP-02,Migration programme lead
+WP-06,Landing zone rebuilt in code as a product,T1 Foundations and first exits,2026-Q1,2026-Q4,,Cloud foundation lead
+WP-07,Store kit pilot in 12 stores,T1 Foundations and first exits,2026-Q1,2026-Q4,WP-02,Store technology lead
+WP-08,Acquired stores onto the new store WAN,T1 Foundations and first exits,2026-Q2,2026-Q4,,Network lead
+WP-09,Migration wave 3: customer-facing services and data platform,T2 Network and core moved,2026-Q3,2027-Q2,WP-02,Migration programme lead
+WP-10,SaaS replacements track,T2 Network and core moved,2026-Q1,2027-Q4,WP-02,Migration programme lead
+WP-11,All stores on the new store WAN before the old contract ends,T2 Network and core moved,2027-Q1,2027-Q4,WP-08,Network lead
+WP-12,Network hubs in two colocation metros; interconnects to the primary cloud,T2 Network and core moved,2026-Q1,2027-Q4,,Network lead
+WP-13,Exit plans and a yearly restore test for important services,T2 Network and core moved,2026-Q3,2027-Q4,WP-01,Head of cloud platform
+WP-14,Migration wave 4: store back ends and shared services; ERP to colocation,T3 No owned data centre,2027-Q2,2028-Q1,WP-09,Migration programme lead
+WP-15,Store kit rollout to all stores,T3 No owned data centre,2027-Q1,2028-Q2,WP-07,Store technology lead
+WP-16,Hall A: shared services and network hub out; building handed over,T3 No owned data centre,2027-Q2,2028-Q2,WP-09,Head of infrastructure
