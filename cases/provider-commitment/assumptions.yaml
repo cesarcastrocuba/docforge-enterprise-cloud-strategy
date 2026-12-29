@@ -20,7 +20,7 @@ assumptions:
     why: "The handbook gives the totals of 47 and 38 million, the minimums, the two-point difference, the 3.5 million unused after a six-month delay and the year-1 figures, not the bands or the probability."
     status: proposed
   - id: clusters
-    value: "the two largest clusters are the merchandising cluster (vendor supports only the commercial engine; dedicated hosts from July 2026) and the customer cluster (built in house; replatformed with the second part of wave 3, planned summer 2027); the review two weeks before signature"
+    value: "the two largest clusters are the merchandising cluster (vendor supports only the commercial engine; dedicated hosts from October 2026, first part of wave 3) and the customer cluster (built in house; replatformed with the second part of wave 3, planned summer 2027); the review two weeks before signature"
     used_in: [adr, business-case]
     why: "The handbook says one cluster went to dedicated hosts with existing licences and the other was replatformed in wave 3, not which applications they serve."
     status: proposed

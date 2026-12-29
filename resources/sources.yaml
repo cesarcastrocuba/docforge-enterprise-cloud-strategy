@@ -244,3 +244,102 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-29"
     url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch20-infrastructure-standards-and-lifecycle.qmd"
+  - id: dcx-handbook-6-6
+    title: "Enterprise Cloud Strategy Handbook, Section 6.6: Worked Example — Closing the Primary Data Centre"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch06-data-centre-strategy.qmd"
+  - id: dcx-handbook-7-1
+    title: "Enterprise Cloud Strategy Handbook, Section 7.1: Virtualization after the Market Changes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: dcx-handbook-7-2
+    title: "Enterprise Cloud Strategy Handbook, Section 7.2: Private Cloud Platforms"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: dcx-handbook-7-3
+    title: "Enterprise Cloud Strategy Handbook, Section 7.3: Hyperconverged and Converged Infrastructure"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: dcx-handbook-7-5
+    title: "Enterprise Cloud Strategy Handbook, Section 7.5: Operating One Estate across Places"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: dcx-handbook-7-6
+    title: "Enterprise Cloud Strategy Handbook, Section 7.6: Worked Example — Leaving a Virtualization Contract"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch07-private-and-hybrid-cloud.qmd"
+  - id: dcx-assumptions
+    title: "Closing the primary data centre and leaving a virtualization contract: illustrative assumptions (cases/datacentre-exit/assumptions.yaml)"
+    publisher: "DocForge enterprise cloud strategy examples"
+    date: "2026-12-29"
+  - id: dcx-handbook-2-3
+    title: "Enterprise Cloud Strategy Handbook, Section 2.3: Dependencies and Data Flows"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch02-knowing-the-infrastructure-estate.qmd"
+  - id: dcx-handbook-4-4
+    title: "Enterprise Cloud Strategy Handbook, Section 4.4: Software Licensing in the Cloud"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: dcx-handbook-4-6
+    title: "Enterprise Cloud Strategy Handbook, Section 4.6: Worked Example — A Three-Year Commitment without Lock-In"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch04-business-cases-contracts-and-licensing.qmd"
+  - id: dcx-handbook-5-6
+    title: "Enterprise Cloud Strategy Handbook, Section 5.6: Worked Example — Placing 150 Applications"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch05-workload-placement-strategy.qmd"
+  - id: dcx-handbook-6-3
+    title: "Enterprise Cloud Strategy Handbook, Section 6.3: Consolidation and Exit Programmes"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch06-data-centre-strategy.qmd"
+  - id: dcx-handbook-6-5
+    title: "Enterprise Cloud Strategy Handbook, Section 6.5: Running the Last Years of a Data Centre"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch06-data-centre-strategy.qmd"
+  - id: dcx-handbook-9-1
+    title: "Enterprise Cloud Strategy Handbook, Section 9.1: Dispositions: the Seven Rs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-9-2
+    title: "Enterprise Cloud Strategy Handbook, Section 9.2: Waves and Sequencing"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-9-3
+    title: "Enterprise Cloud Strategy Handbook, Section 9.3: Mainframe and Large Legacy Platforms"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-9-4
+    title: "Enterprise Cloud Strategy Handbook, Section 9.4: Migration Factories and Partners"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-9-5
+    title: "Enterprise Cloud Strategy Handbook, Section 9.5: Measuring Migration Progress"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-9-6
+    title: "Enterprise Cloud Strategy Handbook, Section 9.6: Worked Example — Planning Waves Two to Four"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch09-migration-and-modernization-portfolio.qmd"
+  - id: dcx-handbook-19-3
+    title: "Enterprise Cloud Strategy Handbook, Section 19.3: Ransomware and Isolated Recovery"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"

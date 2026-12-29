@@ -1,0 +1,136 @@
+---
+title: "Incident Postmortem: The Store Backups in Hall A"
+subtitle: "A shared service classed by where it ran, found in month 26 of a thirty-month exit"
+doc_type: "postmortem"
+incident_id: "INF-2028-07"
+service: "Backup of store servers and store kit nodes"
+severity: "sev3"
+status: "final"
+authors:
+  - "Head of infrastructure"
+  - "Store technology lead"
+  - "Migration programme lead"
+date: "2028-07-07"
+started: "2028-02-12T22:00:00+01:00"
+detected: "2028-02-13T07:40:00+01:00"
+mitigated: "2028-02-13T10:30:00+01:00"
+resolved: "2028-04-14T18:00:00+02:00"
+language: "en"
+diagram_style: classic
+data:
+  timeline: "data/timeline.csv"
+  actions: "data/actions.csv"
+document_control:
+  version: "1.0.0"
+  status: "Final"
+  owner: "Head of infrastructure"
+  reviewers:
+    - "Head of cloud platform"
+    - "Managed service provider for stores"
+    - "Deputy chief information security officer"
+  approvers:
+    - "CIO"
+---
+
+# Summary {#sec-summary}
+
+On Saturday night, 12 February 2028, month 26 of the data centre exit, a rehearsal powered down a rack row in hall A. The next night's backups of all **220 stores** failed. The row held the media servers of the backup system for store servers and store kit nodes. The exit inventory listed that system among the 34 network and shared services of hall A, as a data centre backup with no owner, due to be switched off with the hall [@dcx-handbook-6-6] [@dcx-assumptions].
+
+The row was powered back the same morning, the backups reran and no store had needed a restore. Moving the system required a new design: store backups went to an immutable vault in the cloud. The work took two months and used the whole buffer of the exit [@dcx-handbook-6-6]. The building was still handed over in month 30.
+
+<!-- postmortem-metrics -->
+
+Mitigation is recorded when the backups reran, resolution when every store backed up to the vault.
+
+<!-- standards -->
+
+This review names roles and never people.
+
+# Impact {#sec-impact}
+
+- **One night without store backups.** The 220 stores missed one nightly backup. No store server or kit node failed that night, so no data was lost [@dcx-assumptions].
+- **The exit date at risk.** Without the find, the system would have been switched off with hall A. Stores would have run without backups from June 2028, with nobody alerted, until the first store needed a restore [@dcx-handbook-6-6].
+- **The buffer gone.** The two months of the new design were the programme's last two months of slack. Any other surprise in hall A would have moved the handover [@dcx-handbook-6-6].
+
+# Contributing Factors {#sec-contributing_factors}
+
+| Factor | What the plan assumed | What was true |
+| :--- | :--- | :--- |
+| Classification | A system running in the data centre serves the data centre | It served the stores; it had been classed as a data centre system, not a store system [@dcx-handbook-6-6] |
+| Ownership | Every shared service has an owner by month 0 | The backup system had none in the inventory [@dcx-handbook-6-6] |
+| Discovery | 60 days of flows show every dependency | Flows were collected in the two halls of virtual machines, B and C; the shared services of hall A were not in scope [@dcx-handbook-2-3] [@dcx-assumptions] |
+| Store kit | New kit nodes have their own backup design | The provider pointed them at the old system, as it had done for store servers [@dcx-assumptions] |
+| Known difficulty | The backup system for stores is hard to move | The exit plan named it among the hardest shared services, but its target still read "switched off with the hall" [@dcx-handbook-6-3] [@dcx-assumptions] |
+
+: Factors and the information available {#tbl-factors}
+
+```diagram
+type: dataflow
+id: fig-backups
+orientation: portrait
+title: "Store backups before and after month 26"
+alt: "Before: store servers and store kit nodes send nightly backups over the WAN to the backup system in hall A, listed as a data centre system without an owner. After: they send backups to an immutable vault in the cloud, owned by store technology, with a quarterly restore test."
+elements:
+  - {id: stores, kind: external, label: "220 stores: servers, kit", at: [0, 1]}
+  - {id: old, kind: store, label: "D1 Backup system, hall A", at: [1, 0]}
+  - {id: job, kind: process, label: "1. Nightly backup", at: [1, 1]}
+  - {id: vault, kind: store, label: "D2 Immutable cloud vault", at: [1, 2]}
+  - {id: test, kind: process, label: "2. Quarterly restore test", at: [2, 2]}
+  - {id: owner, kind: external, label: "Store technology", at: [2, 1]}
+relations:
+  - {from: stores, to: job, label: "Local data"}
+  - {from: job, to: old, label: "Until April 2028"}
+  - {from: job, to: vault, label: "From April 2028"}
+  - {from: vault, to: test, label: "Sample of stores"}
+  - {from: test, to: owner, label: "Test report"}
+```
+
+# Root Causes {#sec-root_causes}
+
+**Systems were classed by place, not by service.** The inventory asked where a system ran. A system in hall A was a hall A system, and the plan for hall A was to empty it. Nobody asked which sites the system served [@dcx-handbook-6-6].
+
+**An owner was missing where it mattered most.** Applications had owners who asked when they moved. The backup system had none, so nobody asked about it until a rehearsal switched it off [@dcx-handbook-6-6].
+
+**Discovery stopped at the halls of applications.** The 60 days of flows that found 214 hidden dependencies were collected where the virtual machines ran. Hall A's shared services and network hub were treated as known [@dcx-handbook-2-3] [@dcx-assumptions].
+
+# Trigger {#sec-trigger}
+
+A planned rehearsal powered down the rack row of the backup media servers on Saturday night, 12 February 2028, as part of emptying hall A [@dcx-assumptions].
+
+# Resolution {#sec-resolution}
+
+The duty engineer powered the row back at 09:15 on Sunday, and the backups of all stores reran by 10:30 [@dcx-assumptions]. On 15 February the design authority chose an immutable vault in the cloud for store backups, beside the recovery vault that already held the important services' copies [@dcx-handbook-19-3]. The first 12 stores backed up to it on 10 March; all 220 did by 14 April, month 28, when the old system was switched off [@dcx-handbook-6-6] [@dcx-assumptions].
+
+# Detection {#sec-detection}
+
+The managed service provider's morning report found the failed backups, about six hours after they failed. There was no alert on a store missing its nightly backup; the report was read at the start of the working day [@dcx-assumptions]. A failure in June, after the hall closed, would have produced no report at all, because the system reporting it would have been gone.
+
+# Action Items {#sec-action_items}
+
+<!-- postmortem-actions -->
+
+# Lessons Learned {#sec-lessons_learned}
+
+## What went well {#sec-went_well}
+
+- The rehearsal programme existed. A power-down months before the handover is how the dependency showed while there was still time.
+- The store technology lead and the hall A duty engineer had the system back within three hours.
+- The vault for important services was already in place, so the new design reused its controls [@dcx-handbook-19-3].
+
+## What went wrong {#sec-went_wrong}
+
+- A shared service known to be hard to move kept a target of "switched off with the hall" [@dcx-handbook-6-3].
+- The store kit was designed without its own backup path, and nobody noticed that it used the old one [@dcx-assumptions].
+
+## Where we got lucky {#sec-got_lucky}
+
+- No store needed a restore that night.
+- The rehearsal fell in month 26 and not in month 29.
+
+# Timeline {#sec-timeline}
+
+<!-- postmortem-timeline -->
+
+# Supporting Information {#sec-supporting_information}
+
+The closing report of the exit recommends inventorying shared services in the first month of any future exit, with their owners and the sites they serve [@dcx-handbook-6-6]. Facility costs of about 6.8 million euros a year stopped at the handover, against about 0.9 million euros more for colocation [@dcx-handbook-6-6].

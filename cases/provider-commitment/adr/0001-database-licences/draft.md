@@ -112,4 +112,4 @@ relations:
 
 The review happened late, two weeks before signature, because the first commitment model came from instance counts and nobody had asked how the licences would count in the cloud [@pc-assumptions]. The rule that every migration design includes a licence review comes from this decision [@pc-handbook-4-4].
 
-**Note of 26 February 2027.** The merchandising cluster ran on dedicated hosts from July 2026. The customer cluster's replatforming moved with the second part of wave 3, which waited five months for the store network; it is planned for the summer of 2027 [@pc-handbook-9-6] [@pc-assumptions]. The licence increase did not appear in either year of the commitment.
+**Note of 26 February 2027.** The merchandising cluster ran on dedicated hosts from October 2026, in the first part of wave 3. The customer cluster's replatforming moved with the second part of wave 3, which waited five months for the store network; it is planned for the summer of 2027 [@pc-handbook-9-6] [@pc-assumptions]. The licence increase did not appear in either year of the commitment.

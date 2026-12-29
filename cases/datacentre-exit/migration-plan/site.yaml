@@ -1,0 +1,6 @@
+summary: "Waves two to four of the data centre exit and the three halls: nineteen dependency groups, one hard group per wave, a wave split when the store network came late, and a decommissioning record to the last server in month 29."
+section: "6.3, 6.6, 9.2, 9.4, 9.5, 9.6"
+shows:
+  - "Dependency groups, one difficult group in each wave"
+  - "A hall-by-hall exit that follows the waves"
+  - "Decommissioning, not migration, as the headline measure"
