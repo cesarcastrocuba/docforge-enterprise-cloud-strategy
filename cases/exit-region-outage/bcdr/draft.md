@@ -63,9 +63,9 @@ Store sales has the shortest tolerance and the shortest design. Stores do not wa
 
 # Continuity Strategies {#sec-continuity_strategies}
 
-- **Tier 0, multi-site.** Identity, DNS, the transit hubs and key management run in both regions; the external key manager of the five most sensitive workloads runs in the two colocation sites [@xro-handbook-19-1] [@xro-assumptions].
+- **Tier 0, multi-site.** Identity, DNS, the transit hubs and key management run in both regions; the external key manager of the five most sensitive workloads runs in the retailer's own sites [@xro-handbook-19-1] [@xro-assumptions].
 - **Tier 1, warm standby.** Order platform, stock service and payment reconciliation run in three zones of the primary region, with a warm standby in the second region [@xro-handbook-19-2].
-- **Stores, offline.** Printed cards and handhelds carry the offline procedures; prices are cached for the day [@xro-handbook-19-4] [@xro-handbook-8-6].
+- **Stores, offline.** Printed cards and handhelds carry the offline procedures; scheduled prices are held 72 hours ahead [@xro-handbook-19-4] [@xro-handbook-8-6].
 - **Exit, portable core.** Order, stock and payment-related services run on Kubernetes and an open-source relational engine, and their data is exported daily in open formats to storage at a regional provider, with separate credentials [@xro-handbook-18-3] [@xro-handbook-18-4] [@xro-handbook-18-6].
 
 ## The exit plan {#sec-exit}

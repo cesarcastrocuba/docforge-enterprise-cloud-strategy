@@ -7,7 +7,7 @@ horizon_years: 3
 scenarios:
   - "Renew for three years"
   - "Renew one year, then move the remainder"
-  - "Move everything to another hypervisor now"
+  - "Move colocation estate now, data centre by exit"
   - "One-year renewal for data centre hosts; colocation moved now"
 language: en
 date: "2026-07-31"
@@ -41,7 +41,7 @@ The virtualization vendor's renewal offer raises Quillmere Retail Group's cost a
 
 The recommendation is to cut the data centre hosts to the minimum and renew them for one year only, at about **1.2 million euros**, and to move the colocation estate to a hyperconverged cluster with another hypervisor in 2026. Licences over three years come to about **1.8 million euros** instead of 5.7 [@dcx-handbook-7-6].
 
-It is not the cheapest total. Converting every virtual machine now would cost about 0.7 million euros less on paper, but it converts 980 data centre machines that leave within thirty months anyway, in the middle of waves 2 and 3.
+It is not the cheapest total. Moving the colocation estate now without any renewal would cost about 0.7 million euros less on paper, but with no licence after July 2026 every data centre machine still in the building then must be converted too: most of the 980, which leave within thirty months anyway, in the middle of waves 2 and 3 [@dcx-handbook-7-6] [@dcx-assumptions].
 
 <!-- standards -->
 
@@ -73,7 +73,7 @@ Costs fall in three categories: licences of the current platform and of the othe
 | :--- | :--- | :--- | :--- |
 | Renew for three years | About 5.7 million euros | None | Paying for a shrinking estate |
 | Renew one year, then move the remainder | About 1.9 + 0.3 million euros | Moderate, in 2027 | Tight timing: the move falls in wave 4 |
-| Move everything to another hypervisor now | About 0.6 million euros | High, in 2026 | Tool replacement under pressure; 980 conversions for machines about to leave |
+| Move colocation estate now, data centre by exit | About 0.6 million euros | High, in 2026 | Tool replacement under pressure; data centre machines still in place in July 2026 converted before they leave |
 | One-year renewal for data centre hosts; colocation moved now | About 1.2 + 0.6 million euros | Moderate, in 2026, 140 machines | Hosts cut to the minimum must carry the data centre for a year |
 
 : Scenarios [@dcx-handbook-7-6] [@dcx-assumptions] {#tbl-scenarios}
@@ -91,7 +91,7 @@ No private cloud is built. Fewer than 60 workloads stay on premises, and simple 
 - **The waves slip.** If data centre workloads are still in the building when the one-year renewal ends in July 2027, the few left move to the new cluster first, then on with wave 4 [@dcx-handbook-7-6].
 - **Supporting tools.** Backup, monitoring and security agents must support the new hypervisor before any machine moves; a gap there would leave machines without application-consistent backups.
 - **The vendor refuses a one-year term.** The fallback is the second scenario, about 0.45 million euros more.
-- **Converting everything now.** It saves about 0.7 million euros on paper and spends it in risk: 980 conversions during waves 2 and 3, by the same engineers, for machines that leave within thirty months.
+- **No renewal at all.** It saves about 0.7 million euros on paper and spends it in risk: conversions of most of the 980 data centre machines during waves 2 and 3, by the same engineers, for machines that leave within thirty months.
 
 # Recommendation {#sec-recommendation}
 

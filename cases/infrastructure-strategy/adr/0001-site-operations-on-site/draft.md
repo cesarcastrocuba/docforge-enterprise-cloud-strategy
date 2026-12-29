@@ -26,7 +26,7 @@ diagram_style: classic
 
 # Context and Problem Statement {#sec-context}
 
-Quillmere Retail Group's draft infrastructure strategy of November 2025 set seven principles, the first of which is "cloud by default". Applied to the 150 applications, it produced 14 exception requests. Nine came from store systems that must keep running without the network [@is-handbook-1-3] [@is-handbook-5-5] [@is-assumptions].
+Quillmere Retail Group's draft infrastructure strategy of November 2025 set seven principles, the first of which is "cloud by default". Applied to the 150 applications, it produced 14 exception requests. Nine came from store systems that must keep running without the network [@is-handbook-1-6] [@is-assumptions].
 
 Stores must keep selling for two hours without the network; that is the impact tolerance of store sales [@is-handbook-8-1]. The 220 stores ran tills with offline mode, one or two back-office servers, scanners and label printers, on 260 servers of seven hardware models bought over nine years [@is-handbook-8-1] [@is-handbook-8-2]. The design authority's review on 25 November 2025 found that cloud by default would push those systems into a region that a store cannot reach when its circuit fails [@is-handbook-1-6] [@is-assumptions].
 
@@ -80,7 +80,7 @@ relations:
 
 ## Consequences {#sec-consequences}
 
-- Good, because the nine store exceptions disappear and five exceptions remain in the whole estate [@is-handbook-1-3].
+- Good, because the nine store exceptions disappear and five exceptions remain in the whole estate [@is-handbook-1-6] [@is-assumptions].
 - Good, because the store estate moves to one platform that is updated centrally, not visited [@is-handbook-8-6].
 - Neutral, because the edge becomes a place the platform teams run, with its own team and lifecycle [@is-handbook-5-2].
 - Bad, because a function that is wrongly answered in the test lands in the wrong place; the answer depends on the owner's view of the whole application.
@@ -112,6 +112,8 @@ relations:
 - Bad, because it ties 220 stores to the primary provider's hardware, against the exit posture of the strategy.
 
 # More Information {#sec-more}
+
+*The decision above stands as accepted on 2 December 2025. The note below was appended on 14 July 2026, when the principles and the placement policy changed; nothing above it was edited.*
 
 **Note of 14 July 2026.** On Thursday 18 June 2026 a pilot store lost its WAN circuit during a price change. Label printing stopped, and staff could not relabel promotions for three hours [@is-handbook-5-6] [@is-assumptions].
 

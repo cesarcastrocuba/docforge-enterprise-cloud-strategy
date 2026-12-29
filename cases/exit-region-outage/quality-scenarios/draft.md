@@ -84,7 +84,7 @@ The exit times come from the tests of 2027: 22 hours for the order data restore,
 
 : Conflicts decided before they arise {#tbl-tradeoffs}
 
-The failover trigger is a **sensitivity point**. At 30 minutes, the stores' 4-hour offline design leaves about 3 hours 30 minutes for the regional failover, against an objective of 4 hours from the first alert [@xro-assumptions].
+The failover trigger is a **sensitivity point**. Counted from the first alert, a decision at 30 minutes and a 4-hour offline design leave 3 hours 30 minutes for tier 1 and the stores' central systems to come back; in November they took 2 hours 35 minutes from the decision [@xro-handbook-19-6] [@xro-assumptions].
 
 # Review and Ownership {#sec-review}
 

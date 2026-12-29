@@ -1,4 +1,4 @@
-summary: "A rehearsal power-down in hall A stopped the nightly backups of all 220 stores and revealed, in month 26, that the store backup system ran in the last hall without an owner; the new immutable vault in the cloud took two months and the whole buffer."
+summary: "A rehearsal power-down in hall A stopped the nightly backups of the 130 stores still on old store servers and revealed, in month 26, that the store backup system ran in the last hall without an owner; the move into the recovery vault took two months and the whole buffer."
 section: "2.3, 6.3, 6.6, 19.3"
 shows:
   - "A shared service classed by where it ran, not by whom it served"

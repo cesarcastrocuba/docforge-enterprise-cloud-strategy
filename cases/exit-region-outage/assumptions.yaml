@@ -20,7 +20,7 @@ assumptions:
     why: "The handbook gives tiers, tolerances, the 4-hour regional recovery and the 2-hour offline design, not each service's objectives."
     status: proposed
   - id: outage-clock
-    value: "first alert at 10:12 local time, so 0:18 is 10:30, 0:45 is 10:57, 1:10 is 11:22, 2:50 is 13:02, 3:20 is 13:32 and 7:05 is 17:17; tills offline from about 10:20; card limits raised at 12:15; replenishment complete at 18:20; failback from 23:00 on Tuesday 28 November to 02:30 on 29 November; the external key manager not affected; sev1"
+    value: "first alert at 10:12 local time, so 0:18 is 10:30, 0:45 is 10:57, 1:10 is 11:22, 2:50 is 13:02, 3:20 is 13:32 and 7:05 is 17:17; tills offline from 10:12; card limits raised at 12:15; replenishment complete at 18:20; failback from 23:00 on Tuesday 28 November to 02:30 on 29 November; the external key manager not affected; sev1"
     used_in: [postmortem, quality-scenarios]
     why: "The handbook gives the times from the first alert, not the clock times or the failback window."
     status: proposed

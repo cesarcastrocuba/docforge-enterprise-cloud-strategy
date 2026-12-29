@@ -560,3 +560,8 @@ sources:
     title: "An exit plan the auditors accepted, and a region outage on a Saturday: illustrative assumptions (cases/exit-region-outage/assumptions.yaml)"
     publisher: "DocForge enterprise cloud strategy examples"
     date: "2026-12-29"
+  - id: dcx-handbook-8-6
+    title: "Enterprise Cloud Strategy Handbook, Section 8.6: Worked Example — A Standard Kit for 220 Stores"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch08-edge-stores-and-workplace-infrastructure.qmd"

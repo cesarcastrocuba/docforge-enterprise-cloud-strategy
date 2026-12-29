@@ -2,5 +2,5 @@ id,action,type,priority,owner,due,status,ticket
 BK-01,"Classify every system by the sites and services it serves as well as by where it runs; verified by a review of the inventory's shared services",process,p1,Head of infrastructure,2028-05-31,done,INF-881
 BK-02,"Store backups run to the immutable vault in the cloud with a quarterly restore test of a sample of stores; verified by the first quarterly report",prevent,p0,Store technology lead,2028-04-14,done,ST-412
 BK-03,"Before any power-down, check 60 days of network flows of the equipment concerned for consumers outside the building; verified by the remaining hall A rehearsals",detect,p0,Head of infrastructure,2028-02-20,done,INF-874
-BK-04,"Changes the managed service provider makes to store kit backups are recorded in the network and site source of truth; verified by a monthly reconciliation",process,p2,Network lead,2028-06-30,done,NET-233
-BK-05,"Any future exit inventories shared services with owners and consumers in its first month; verified by the closing report's checklist",process,p2,Chief architect,2028-07-31,done,ARC-58
+BK-04,"Changes the managed service provider makes to store server backups are recorded in the network and site source of truth; verified by a monthly reconciliation",process,p2,Network lead,2028-06-30,done,NET-233
+BK-05,"Any future exit inventories shared services with owners and consumers in its first month; verified by the closing report's checklist",process,p2,Chief architect,2028-07-31,open,ARC-58

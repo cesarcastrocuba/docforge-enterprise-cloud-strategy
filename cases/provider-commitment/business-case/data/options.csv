@@ -1,5 +1,5 @@
 id,name,kind,description,meets,shortlisted,reason,optimism_bias
 O-1,No commitment,bau,Pay as used under the new agreement's rates; no yearly minimum,,yes,,0
-O-2,One-year commitment then a new selection,do-minimum,Commit the current spend for one year and compete again in 2026,CSF-3;CSF-5,yes,,10
+O-2,One-year commitment then a new selection,do-minimum,"Commit the current spend for one year and compete again for the second year, with the selection and its transition paid in year 2",CSF-3;CSF-5,yes,,10
 O-3,Confident minimum of about 38 million euros,preferred,Commit about 80% of the forecast over three years with yearly minimums of 10; 13 and 15 million; carry-over once; marketplace up to a fifth; partial release on service retirement or a change of data location terms,CSF-1;CSF-2;CSF-3;CSF-4;CSF-5,yes,,10
 O-4,Full forecast of about 47 million euros,other,Commit the whole migration forecast over three years for the highest discount band; same clauses as O-3,CSF-1;CSF-3;CSF-5,no,Fails value for money and affordability: a six-month delay of one wave leaves about 3.5 million euros unused and a first-year minimum of about 12 million,25

@@ -50,22 +50,22 @@ Chosen option: "External key manager held by the retailer for the five most sens
 
 - **The five.** Customer identity, the loyalty programme, customer service records, staff records and the customer zone of the data platform [@lzs-assumptions].
 - **How it works.** The provider's storage and database services call out to the key manager for each key operation they need; the key never leaves the retailer's control [@lzs-handbook-17-6].
-- **Where it runs.** In the retailer's two colocation sites, each able to serve alone [@lzs-assumptions].
+- **Where it runs.** In the retailer's colocation site, with a second instance in the owned data centre until the second colocation facility opens; each instance can serve alone [@lzs-assumptions].
 - **The other fourteen.** Customer-managed keys in the provider's key service, as first designed [@lzs-handbook-17-6].
 
 ```diagram
 type: deployment
 id: fig-keys
 title: "Where the keys of level 1 workloads are held"
-alt: "In the primary cloud, the five most sensitive workloads use storage and database services that call out to an external key manager held by the retailer in its two colocation sites. The other fourteen level 1 workloads use customer-managed keys in the provider's key service."
+alt: "In the primary cloud, the five most sensitive workloads use storage and database services that call out to an external key manager held by the retailer in its own sites. The other fourteen level 1 workloads use customer-managed keys in the provider's key service."
 nodes:
   - id: cloud
     label: Primary cloud
     technology: EU regions
     contains: [five, other, kms]
   - id: colo
-    label: Retailer colocation
-    technology: Two sites
+    label: Retailer sites
+    technology: Colocation and data centre
     contains: [ekm]
 elements:
   - id: five
@@ -114,7 +114,7 @@ relations:
 ## Confirmation {#sec-confirmation}
 
 - Each of the five passes a test in which the key manager refuses a request and the data stays unreadable.
-- The runbook is tested every quarter, failing one site over to the other.
+- The runbook is tested every quarter, failing one instance over to the other.
 - The yearly sovereignty review in January checks which workloads hold level 1 keys and where.
 
 # Pros and Cons of the Options {#sec-pros-cons}

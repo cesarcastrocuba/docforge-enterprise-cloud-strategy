@@ -5,7 +5,7 @@
 case: datacentre-exit
 assumptions:
   - id: calendar
-    value: "exit decision December 2025 (month 0); month N is N months after December 2025: lease notice December 2026 (12), hall C shut February 2027 (14), hall B December 2027 (24), backup system found February 2028 (26), all stores on the vault April 2028 (28), last server May 2028 (29), handover June 2028 (30); waves 2 April to October 2026, 3 September 2026 to June 2027, 4 April 2027 to February 2028, SaaS track March 2026 to December 2027; plan 1.0 on 20 March 2026, 1.1 on 27 November 2026, 1.2 on 14 July 2028; cooling refresh due 2027"
+    value: "exit decision December 2025 (month 0); month N is N months after December 2025: lease notice December 2026 (12), hall C shut February 2027 (14), hall B December 2027 (24), backup system found February 2028 (26), all remaining store servers on the vault April 2028 (28), last server May 2028 (29), handover June 2028 (30); waves 2 April to October 2026, 3 September 2026 to June 2027, 4 April 2027 to February 2028, SaaS track March 2026 to December 2027; plan 1.0 on 20 March 2026, 1.1 on 27 November 2026, 1.2 on 14 July 2028; cooling refresh due 2027"
     used_in: [case, migration-plan, tco, postmortem]
     why: "The handbook counts months from the decision in year 0; the calendar agreed for the cloud cases puts month 30 in June 2028, the exit date of the enterprise architecture cases."
     status: proposed
@@ -20,7 +20,7 @@ assumptions:
     why: "The handbook gives the 2.7 times renewal, about 1.9 million a year, the three options' licence costs (5.7, 1.9 + 0.3, 0.6 million), the 1.2 million one-year renewal and the 1.8 million paid, not hardware or effort."
     status: proposed
   - id: backup-discovery
-    value: "a rehearsal power-down on Saturday 12 February 2028; failed backups of 220 stores found in the provider's morning report at 07:40; row back at 09:15 and jobs rerun by 10:30; no restore needed; store kit nodes pointed at the old system by the managed service provider from March 2027; flows collected only in halls B and C; vault for the first 12 stores on 10 March and all stores on 14 April 2028"
+    value: "a rehearsal power-down on Saturday 12 February 2028; failed backups of the 130 stores still on old store servers (the rest already on the kit, which keeps no local backups) found in the provider's morning report at 07:40; row back at 09:15 and jobs rerun by 10:30; no restore needed; flows collected only in halls B and C; vault for the first 12 stores on 10 March and all 130 on 14 April 2028"
     used_in: [postmortem, migration-plan]
     why: "The handbook gives the find in month 26, the missing owner, the wrong class, the immutable cloud vault and the two months of buffer, not how it was found."
     status: proposed

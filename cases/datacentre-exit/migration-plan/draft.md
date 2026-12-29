@@ -41,7 +41,7 @@ document_control:
 
 # Context and Scope {#sec-context_and_scope}
 
-Quillmere Retail Group decided in December 2025 to leave its owned primary data centre. The strategy set the end date at month 30 from the decision, June 2028, so the lease notice of 18 months went out in month 12, December 2026 [@dcx-handbook-6-6] [@dcx-assumptions]. Wave 1, which moved seven important-service applications from April to October 2025, is covered by the enterprise architecture cases [@dcx-handbook-9-1].
+Quillmere Retail Group decided in December 2025 to leave its owned primary data centre. The strategy set the end date at month 30 from the decision, June 2028, so the lease notice of 18 months went out in month 12, December 2026 [@dcx-handbook-6-6] [@dcx-assumptions]. Wave 1, which moved seven applications from April to October 2025, is covered by the enterprise architecture cases [@dcx-handbook-9-1].
 
 This plan covers the rest: waves 2 to 4, a parallel track for SaaS replacements and the exit of the three halls. The placement plan gives each application its target; this plan decides the order and the way [@dcx-handbook-5-6].
 
@@ -131,7 +131,7 @@ Two dependencies outside the building shaped the plan. Wave 3 moves store-facing
 
 # Data Migration {#sec-data_migration}
 
-Databases moved with their group. The two largest clusters followed the licence decision of the commitment: the merchandising cluster to dedicated hosts with its licences, the customer cluster to a managed open-source database [@dcx-handbook-4-4]. Data of retired applications was archived read-only with an owner and a retention date before the servers were switched off [@dcx-assumptions].
+Databases moved with their group. The two largest clusters followed the licence decision of the commitment: the merchandising cluster to dedicated hosts with its licences, the customer cluster to a managed open-source database [@dcx-handbook-4-4] [@dcx-assumptions]. Data of retired applications was archived read-only with an owner and a retention date before the servers were switched off [@dcx-assumptions].
 
 # Cutover {#sec-cutover}
 

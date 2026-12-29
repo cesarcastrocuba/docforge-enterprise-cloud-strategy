@@ -1,13 +1,13 @@
 time,event,source
 2026-01-15T12:00:00+01:00,Exit inventory baseline: the backup system is listed among the 34 network and shared services of hall A as a data centre backup with no owner; target: switched off with the hall,Exit inventory
-2027-03-01T09:00:00+01:00,Store kit rollout starts; the managed service provider points the kit nodes' local backups at the same backup system as the old store servers,Change record of the managed service provider
+2027-03-01T09:00:00+01:00,Store kit rollout starts; kit nodes keep no local backups and restore from the centre; stores not yet converted keep their old servers, backed up by the hall A system,Change record of the managed service provider
 2028-02-05T16:00:00+01:00,Decommissioning ticket approved: power down the rack row holding the backup media servers in a hall A rehearsal on Saturday night,Change record
 2028-02-12T22:00:00+01:00,Rack row powered down for the rehearsal,Facilities log
-2028-02-13T02:00:00+01:00,Nightly backup jobs of 220 stores fail to reach their media servers,Backup system log
-2028-02-13T07:40:00+01:00,The managed service provider's morning report shows failed backups in every store; the store technology lead calls the hall A duty engineer,Service desk
-2028-02-13T09:15:00+01:00,The row is identified and powered back; the system is found to back up every store server and store kit node,Incident record
+2028-02-13T02:00:00+01:00,Nightly backup jobs of 130 stores fail to reach their media servers,Backup system log
+2028-02-13T07:40:00+01:00,The managed service provider's morning report shows failed backups in every store still on old servers; the store technology lead calls the hall A duty engineer,Service desk
+2028-02-13T09:15:00+01:00,The row is identified and powered back; the system is found to back up every store server not yet replaced by the kit,Incident record
 2028-02-13T10:30:00+01:00,Backup jobs rerun for all stores and complete; no store had needed a restore overnight,Backup system log
 2028-02-15T10:00:00+01:00,Design authority: store backups move to an immutable vault in the cloud; the rehearsal programme pauses for a flow check of hall A,Design authority minutes
 2028-03-10T18:00:00+01:00,First 12 stores back up to the vault; restore test per store passed,Store technology report
-2028-04-14T18:00:00+02:00,All 220 stores back up to the vault; the old backup system is switched off,Change record
+2028-04-14T18:00:00+02:00,All 130 stores still on old servers back up to the vault; the old backup system is switched off,Change record
 2028-06-30T17:00:00+02:00,Building handed over in month 30,Facilities

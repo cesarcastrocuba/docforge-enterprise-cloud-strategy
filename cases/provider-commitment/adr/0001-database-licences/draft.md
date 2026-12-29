@@ -27,7 +27,7 @@ diagram_style: classic
 
 Quillmere Retail Group is about to sign a three-year commitment to its primary cloud provider. The commitment model, built by finance and the cloud platform team from the migration forecast, assumed that the two largest database clusters in the primary data centre would move to standard cloud instances [@pc-handbook-4-6].
 
-Both clusters run a commercial relational database under licences counted per processor core on the retailer's own hosts. The software asset manager's review found that a one-to-one move to standard instances would count licences under the vendor's cloud rules and double the licence cost of the two clusters: about **900,000 euros a year more** [@pc-handbook-4-4]. That amount was in no line of the commitment model.
+Both clusters run a commercial relational database under licences counted per processor core on the retailer's own hosts. The software asset manager's review found that a one-to-one move to standard instances would count licences under the vendor's cloud rules and double the licence cost of the two clusters: about **900,000 euros a year more** [@pc-handbook-4-4] [@pc-handbook-4-6]. That amount was in no line of the commitment model.
 
 The estate uses nine database products in 23 versions; the standards catalogue aims at six products and eleven versions within three years [@pc-handbook-2-4] [@pc-handbook-20-1]. How should each cluster move, before the commitment is signed on 8 December 2025 [@pc-assumptions]?
 
@@ -79,7 +79,7 @@ relations:
 
 ## Consequences {#sec-consequences}
 
-- Good, because neither cluster's licence cost doubles; the 900,000 euros a year never enter the commitment [@pc-handbook-4-4].
+- Good, because neither cluster's licence cost doubles; the 900,000 euros a year never enter the commitment [@pc-handbook-4-6].
 - Good, because one commercial database product leaves the customer estate, toward the catalogue's six products [@pc-handbook-20-1].
 - Neutral, because dedicated hosts are capacity the retailer sizes and pays for whether used or not; the cluster's steady load suits them [@pc-handbook-5-1].
 - Bad, because the merchandising cluster stays an exception to "managed before self-run" and is patched by the database platform team [@pc-assumptions].
@@ -96,7 +96,7 @@ relations:
 ## Both clusters to standard cloud instances with new licences {#sec-option-standard}
 
 - Good, because it is the simplest move and needs no host planning.
-- Bad, because it doubles the licence cost of both clusters, about 900,000 euros a year more [@pc-handbook-4-4].
+- Bad, because it doubles the licence cost of both clusters, about 900,000 euros a year more [@pc-handbook-4-6].
 
 ## Both clusters to dedicated hosts with the licences already owned {#sec-option-dedicated}
 
@@ -112,4 +112,6 @@ relations:
 
 The review happened late, two weeks before signature, because the first commitment model came from instance counts and nobody had asked how the licences would count in the cloud [@pc-assumptions]. The rule that every migration design includes a licence review comes from this decision [@pc-handbook-4-4].
 
-**Note of 26 February 2027.** The merchandising cluster ran on dedicated hosts from October 2026, in the first part of wave 3. The customer cluster's replatforming moved with the second part of wave 3, which waited five months for the store network; it is planned for the summer of 2027 [@pc-handbook-9-6] [@pc-assumptions]. The licence increase did not appear in either year of the commitment.
+*The decision above stands as accepted on 25 November 2025. The note below was appended on 26 February 2027, at the review of the first commitment year; nothing above it was edited.*
+
+**Note of 26 February 2027.** The merchandising cluster ran on dedicated hosts from October 2026, in the first part of wave 3. The customer cluster's replatforming moved with the second part of wave 3, which waited five months for the store network; it is planned for the summer of 2027 [@pc-handbook-9-6] [@pc-assumptions]. The licence increase did not appear in the first year of the commitment.

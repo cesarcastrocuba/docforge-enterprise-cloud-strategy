@@ -73,7 +73,7 @@ Two lessons of the old agreement shape this one. It was sized for a web shop at 
 
 <!-- options-longlist -->
 
-**How benefits and costs are counted.** Paying as used under the new agreement's rates is the baseline, with no cost or benefit of its own; the selection's rate reduction of about 22% applies to every option and is not counted here [@pc-handbook-3-6]. The benefits of a commitment are its discount band on the forecast spend: about 16% for the confident minimum and about 8% for a one-year commitment [@pc-assumptions]. Each carries about 60,000 euros a year of commitment management; the one-year option also carries a second selection in 2026, about 380,000 euros, and no discount after its first year, because its later terms are unknown [@pc-handbook-3-6] [@pc-assumptions].
+**How benefits and costs are counted.** Paying as used under the new agreement's rates is the baseline, with no cost or benefit of its own; the selection's rate reduction of about 22% applies to every option and is not counted here [@pc-handbook-3-6]. The benefits of a commitment are its discount band on the forecast spend: about 16% for the confident minimum and about 8% for a one-year commitment [@pc-assumptions]. Each carries about 60,000 euros a year of commitment management; the one-year option also carries a second selection and its transition, about 380,000 euros counted in its second year, and no discount after its first year, because its later terms are unknown [@pc-handbook-3-6] [@pc-assumptions].
 
 <!-- economic-appraisal -->
 

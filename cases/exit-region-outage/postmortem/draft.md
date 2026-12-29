@@ -67,7 +67,7 @@ This review names roles and never people.
 | Offline design | Most outages end within 2 hours | A regional failover takes up to 4; stores waited for it [@xro-handbook-19-6] |
 | Card limits | Set for short outages | The afternoon needed more, decided under pressure [@xro-handbook-19-6] |
 | Decision | Wait for the provider's estimate | No estimate came; 45 minutes passed before the decision [@xro-handbook-19-6] |
-| Prices | Cached for the day | Held: the afternoon's prices were in the stores [@xro-handbook-19-6] |
+| Prices | Scheduled prices held 72 hours ahead | Held: the afternoon's prices were in the stores [@xro-handbook-8-6] [@xro-handbook-19-6] |
 
 : Factors and the information available {#tbl-factors}
 

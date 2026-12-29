@@ -5,12 +5,12 @@
 case: landing-zone-sovereignty
 assumptions:
   - id: calendar
-    value: "year 0 = 2025 (wave 1 April to October 2025, 42 accounts at its end); year 1 = 2026 (landing zone rebuilt in code; board question in March 2026; assessment April to mid-May; decision record 6 May; board answer and register 1.0 on 2 June 2026); year 2 = 2027 (register 1.1 on 28 January 2027; release 2027.2 on 11 May 2027; analytics move); year 3 = 2028 (120 accounts)"
+    value: "year 0 = 2025 (wave 1 April to October 2025, 42 accounts at its end); year 1 = 2026 (landing zone rebuilt in code; board question in March 2026; assessment April to mid-May; decision record 6 May; board answer and register 1.0 on 2 June 2026); year 2 = 2027 (register 1.1 on 28 January 2027; release 2027.2 on 11 May 2027; postmortem on 11 June 2027; analytics move); year 3 = 2028 (120 accounts)"
     used_in: [case, risk-register, adr, postmortem]
     why: "The handbook counts years from wave 1; the calendar agreed for the cloud cases puts year 0 in 2025."
     status: proposed
   - id: five-workloads
-    value: "customer identity, the loyalty programme, customer service records, staff records and the customer zone of the data platform; the key manager in the two colocation sites, each able to serve alone"
+    value: "customer identity, the loyalty programme, customer service records, staff records and the customer zone of the data platform; the key manager in the colocation site and the owned data centre until the second colocation facility opens in December 2027, then in both colocation sites"
     used_in: [adr, risk-register]
     why: "The handbook says the five most sensitive workloads moved to an external key manager, not which five or where it runs."
     status: proposed

@@ -125,7 +125,7 @@ The store manager called the service desk ten minutes after opening, when every 
 ## Where we got lucky {#sec-got_lucky}
 
 - The first store was a small one, on a Tuesday morning in October.
-- The old gateway address was free in the new range, so the temporary address could be added at once.
+- The old gateway address did not clash with the new range, so the temporary address could be added at once.
 
 # Timeline {#sec-timeline}
 

@@ -24,7 +24,7 @@ colocation secondary site, about 35% of its workloads in one public cloud, and o
 with a second provider. The 220 stores had their own small racks, linked by private circuits
 *(handbook 1.6; year assumed)*. The enterprise architecture programme had already decided to leave the
 owned data centre within three years, and wave 1 of that exit ran from April to October 2025, as the
-enterprise architecture cases record *(handbook 1.6)*.
+enterprise architecture cases record *(handbook 1.6; months assumed)*.
 
 In September 2025 the CIO asked the chief architect and the head of cloud platform for an
 infrastructure strategy within ten weeks, before the budget cycle *(handbook 1.6; month assumed)*.

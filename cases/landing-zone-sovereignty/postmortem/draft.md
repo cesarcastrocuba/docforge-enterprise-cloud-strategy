@@ -9,7 +9,7 @@ status: "final"
 authors:
   - "Cloud foundation lead"
   - "Supply chain platform lead"
-date: "2027-05-28"
+date: "2027-06-11"
 started: "2027-05-12T01:15:00+02:00"
 detected: "2027-05-12T05:10:00+02:00"
 mitigated: "2027-05-12T06:20:00+02:00"
@@ -127,4 +127,4 @@ Nothing alerted on the failed jobs. The supply chain platform's on-call engineer
 
 # Supporting Information {#sec-supporting_information}
 
-The landing zone is run as a product, rebuilt in code in 2026 and released quarterly; account versions are recorded so that the share of accounts on the current release is measured [@lzs-handbook-16-5] [@lzs-handbook-16-6]. Release 2027.3 is the first staged one.
+The landing zone is run as a product, rebuilt in code in 2026 and released quarterly; account versions are recorded so that the share of accounts on the current release is measured [@lzs-handbook-16-5] [@lzs-handbook-16-6]. Release 2027.3, due in August, will be the first staged one.

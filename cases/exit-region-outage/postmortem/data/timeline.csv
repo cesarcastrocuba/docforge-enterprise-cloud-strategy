@@ -1,6 +1,6 @@
 time,event,source
 2028-11-25T10:12:00+01:00,Alerts on order platform latency and storage errors in the primary region,Monitoring
-2028-11-25T10:20:00+01:00,Stores lose central systems; tills switch to offline mode,Store systems
+2028-11-25T10:12:00+01:00,Stores lose central systems; tills switch to offline mode,Store systems
 2028-11-25T10:30:00+01:00,Major incident declared by the on-call platform engineer; incident commander appointed,Incident record
 2028-11-25T10:41:00+01:00,Provider status page reports degraded storage and compute in the region with no recovery estimate,Provider status page
 2028-11-25T10:57:00+01:00,Incident commander decides to fail over tier 1 services to the second EU region,Incident record

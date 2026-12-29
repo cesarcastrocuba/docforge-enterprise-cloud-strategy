@@ -16,7 +16,7 @@ come from the section of the *Enterprise Cloud Strategy Handbook* named in brack
 
 Quillmere Retail Group owns a primary data centre built in 2009, with three halls on separate
 cooling, and runs a secondary site in colocation *(handbook 6.1, 6.6)*. In December 2025, after wave 1
-moved its seven important-service applications to the cloud, it decided to leave the owned building
+moved seven applications to the cloud, it decided to leave the owned building
 *(handbook 6.6, 9.1; month assumed)*. The enterprise architecture cases follow wave 1 and the
 retirement of the legacy ERP; this case follows the rest of the exit, from month 0 in December 2025
 to the handover in month 30, June 2028 *(assumed)*.

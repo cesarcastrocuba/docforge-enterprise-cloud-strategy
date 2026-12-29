@@ -40,7 +40,7 @@ These are the infrastructure principles of Quillmere Retail Group. They apply to
 
 They sit below the enterprise principles of the group and make them concrete for infrastructure. The enterprise principle on resilience by site, for example, becomes IP-05 here, with the second EU region as the place a tier 1 workload recovers to. The infrastructure strategy, approved by the board on 29 January 2026, quotes them; the placement policy applies them; the design authority cites them in every decision and exception [@is-handbook-1-6] [@is-assumptions].
 
-The first draft of the strategy, a year earlier, ran to 60 pages and listed preferred instance types. Nobody outside the infrastructure department read it. Product choices now live in the standards catalogue; this document keeps only rules that settle recurring choices and that someone could reasonably disagree with [@is-handbook-1-1] [@is-handbook-1-3].
+An earlier draft of the strategy ran to 60 pages and listed preferred instance types. Nobody outside the infrastructure department read it. Product choices now live in the standards catalogue; this document keeps only rules that settle recurring choices and that someone could reasonably disagree with [@is-handbook-1-1] [@is-handbook-1-3].
 
 <!-- standards -->
 
@@ -101,9 +101,9 @@ relations:
 
 ## How the principles were used {#sec-usage}
 
-The seven principles of the November 2025 draft met the placement of the 150 applications at once. Architects applied them to every application in six weeks, and each owner answered the four tests [@is-handbook-5-6]. Cloud by default produced 14 exception requests, nine of them for store systems that had to run without the network [@is-handbook-1-3] [@is-handbook-5-5].
+The seven principles of the November 2025 draft met the placement of the 150 applications at once. Architects applied them to every application in six weeks, and each owner answered the four tests [@is-handbook-5-6]. Cloud by default produced 14 exception requests, nine of them for store systems that had to run without the network [@is-handbook-1-6] [@is-assumptions].
 
-Nine exceptions to one principle meant that the principle was wrong for stores, not that nine owners were. The design authority's review on 25 November 2025 found the same gap from the other side: stores had to keep selling for two hours without the network, and "cloud by default" would have pushed their systems into a region they could not reach [@is-handbook-1-6] [@is-assumptions]. IP-02 was added, and the store exceptions disappeared. Five exceptions remained [@is-handbook-1-3].
+Nine exceptions to one principle meant that the principle was wrong for stores, not that nine owners were. The design authority's review on 25 November 2025 found the same gap from the other side: stores had to keep selling for two hours without the network, and "cloud by default" would have pushed their systems into a region they could not reach [@is-handbook-1-6] [@is-assumptions]. IP-02 was added, and the store exceptions disappeared [@is-handbook-1-6]. Five exceptions remained [@is-assumptions].
 
 **The change of July 2026.** IP-02 first let each application owner answer the autonomy question for the application as a whole. The owner of the price-label application answered that price changes are planned centrally, and the application was placed in the cloud. On 18 June 2026 a WAN outage in a pilot store stopped label printing during a price change, and staff could not relabel promotions for three hours [@is-handbook-5-6] [@is-assumptions]. Version 1.1 states that autonomy is tested per function. Label printing now runs on the store kit, and price planning stays in the cloud.
 
@@ -132,8 +132,8 @@ Principles are implemented by verifiable standards in the standards catalogue, o
 
 | Exception | Principle | Workload | Reason | Expires | Owner |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| EX-01 | IP-01 | Legacy ERP | Moves to colocation in wave 4 and stays there until its retirement | 2028-06-30 | ERP programme lead |
-| EX-02 | IP-01 | Warehouse management, two systems | Bound to the ERP; colocation until the ERP is retired | 2028-06-30 | Supply chain architect |
+| EX-01 | IP-01 | Legacy ERP | Moves to colocation in wave 4 and stays there until its retirement | 2028-12-31 | ERP programme lead |
+| EX-02 | IP-01 | Warehouse management, two systems | Bound to the ERP; colocation until the ERP is retired | 2028-12-31 | Supply chain architect |
 | EX-03 | IP-01 | Pharmacy prescription services, three workloads | National health data rules ask for certified hosting in each country | 2027-01-31 | Pharmacy concessions lead |
 | EX-04 | IP-03 | Merchandising database cluster | Dedicated hosts with existing licences, decided before the commitment was signed | 2027-12-31 | Database platform lead |
 | EX-05 | IP-08 | Virtual desktops for the call centre | Hosted in the primary data centre until their move; no charge-back possible | 2027-06-30 | Workplace lead |

@@ -1,6 +1,6 @@
 ---
 title: An exit plan the auditors accepted, and a region outage on a Saturday
-summary: The retailer writes exit plans for the 19 important-service applications on its primary provider, finds that its first restore elsewhere takes 31 hours and its first rebuild trips on a secrets service, and a year later loses most of its primary region on the busiest Saturday before the holidays; online ordering recovers within tolerance, while stores sell offline beyond their two-hour design.
+summary: The retailer writes exit plans for the 19 important-service applications on its primary provider, finds that its first restore elsewhere takes 31 hours and its first rebuild trips on a secrets service, and a year later loses part of its primary region on the busiest Saturday before the holidays; online ordering recovers within tolerance, while stores sell offline beyond their two-hour design.
 source:
   title: Enterprise Cloud Strategy Handbook
   url: https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch18-concentration-exit-and-provider-risk.qmd
