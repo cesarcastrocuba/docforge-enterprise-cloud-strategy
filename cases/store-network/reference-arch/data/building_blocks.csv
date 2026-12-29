@@ -1,0 +1,20 @@
+id,name,kind,domain,realises,description,standard,lifecycle,owner
+ABB-01,Store transport,abb,technology,,Two independent paths from every store: a fixed internet line and a cellular backup on another medium; two fixed lines in the largest stores,,current,Network lead
+ABB-02,Overlay and policy,abb,technology,,An overlay that steers each application over the best path and applies one policy written by the retailer for all sites,,current,Network lead
+ABB-03,Local breakout with inspection,abb,technology,,Web and SaaS traffic leaves each store locally and is inspected in a cloud security service; payment traffic follows defined paths to the processors,PCI DSS 4.0.1,current,Deputy chief information security officer
+ABB-04,Network hubs,abb,technology,,Hubs that join the store WAN; the clouds; the partners and the internet; in two metros so that one hub can fail,,current,Network lead
+ABB-05,Cloud interconnects,abb,technology,,Dedicated encrypted links from each hub to two provider locations of the primary cloud,,current,Network lead
+ABB-06,Site template,abb,technology,,The seven segments every store and site uses; payment terminals in their own segment,,current,Network architect
+ABB-07,Offline operation,abb,technology,,What a store does when both paths fail: tills sell offline within card limits set per country; network equipment on battery,,current,Head of store operations
+ABB-08,Remote access,abb,technology,,Zero trust access for users and partners through the central identity; privileged access for administrators,,current,Deputy chief information security officer
+ABB-09,Source of truth,abb,technology,,The intended state of every site and device with its address; changes are made from it and drift is reported,,current,Network architect
+SBB-01,Fibre or broadband with 5G backup,sbb,technology,ABB-01,"100 to 500 Mbit/s fixed access from an aggregator in six countries and a national carrier in three; a SIM from an aggregator that roams two networks; external antenna where the signal survey asks for it",,current,Network lead
+SBB-02,Co-managed SD-WAN,sbb,technology,"ABB-02,ABB-04",SD-WAN devices in all stores; warehouses and offices; the managed service provider runs the platform and the retailer's network team owns the policies,,current,Managed service provider for stores
+SBB-03,Security service edge from a second vendor,sbb,technology,ABB-03,Cloud inspection of web and SaaS traffic from every site; kept with a different vendor from the SD-WAN,,current,Deputy chief information security officer
+SBB-04,Two colocation hubs,sbb,technology,"ABB-04,ABB-05",SD-WAN hubs in the existing colocation site and a second facility in another metro; gateways in the two cloud regions; an exchange for partners and the second cloud,,current,Network lead
+SBB-05,Two 10 Gbit/s links per hub,sbb,technology,ABB-05,Two links from each hub to two provider locations; encrypted at the network layer,,current,Network lead
+SBB-06,Store network equipment on UPS,sbb,technology,ABB-07,Router; switches and access points on battery for the two-hour offline design,,current,Store technology lead
+SBB-07,Open-source source of truth,sbb,technology,"ABB-06,ABB-09",Sites; devices; segments and addresses loaded from discovery and the template; feeds the address management tool and the SD-WAN policy,,current,Network architect
+SBB-08,Private circuits per country,sbb,technology,ABB-01,One 20 Mbit/s circuit per store without backup; nine carriers,,retired,Network lead
+SBB-09,VPN concentrators in the data centre,sbb,technology,ABB-08,VPN for remote users and partners; kept for 40 administrators until month 28,,retired,Network lead
+SBB-10,Zero trust access through the central identity,sbb,technology,ABB-08,Per-application access for remote users and partners after sign-in to the central identity; administrators through privileged access,,current,Deputy chief information security officer

@@ -1,0 +1,6 @@
+id,action,type,priority,owner,due,status,ticket
+TA-01,"Payment terminals and every site device reach services by DNS name; verified by an audit of terminal configurations before each store's move",prevent,p0,Store technology lead,2026-11-02,done,ST-288
+TA-02,"The migration test plan checks a card payment authorised online before the window closes, from every terminal model in the store; verified in the next five moves",detect,p0,Network lead,2026-11-02,done,NET-171
+TA-03,"Device configurations held by vendors are recorded in the source of truth with the addresses and names they use; verified by a monthly reconciliation",process,p1,Network architect,2027-01-31,open,NET-175
+TA-04,"The site technology standard adds a rule: no device configuration holds a service address; verified at the next standards review",process,p1,Network lead,2026-12-18,open,NET-176
+TA-05,"The temporary gateway address is part of the rollback plan of every readdressed store until its terminals have reconnected by name; verified by the change template",mitigate,p2,Network lead,2026-11-02,done,NET-172

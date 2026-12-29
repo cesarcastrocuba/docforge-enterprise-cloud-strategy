@@ -1,0 +1,31 @@
+# Figures the handbook does not give. Each one is illustrative: it was chosen for
+# this case and describes no real organization. `used_in` names the documents that
+# rely on it. `status: proposed` means the author has not confirmed the entry one by
+# one; an entry becomes `approved` when they have.
+case: store-network
+assumptions:
+  - id: calendar
+    value: "year 0 = 2025, year 1 = 2026, year 2 = 2027; data centre decision December 2025, so month 22 is October 2027, month 24 December 2027, month 27 March 2028, month 28 April 2028 and month 30 June 2028; network strategy late 2025; rollout planned from May 2026 and started five months late, with the first acquired store on the night of 5 October 2026; acquired stores done before the end of 2026; 60 stores early for wave 3 in 2027; the rest from September to December 2027"
+    used_in: [case, reference-arch, tech-standards, postmortem]
+    why: "The handbook counts years and months from the decision; the calendar agreed for the cloud cases puts year 0 in 2025 and month 30 in June 2028. The handbook says the rollout ran five months late, not when it was planned."
+    status: proposed
+  - id: document-versions
+    value: "reference architecture 1.0 on 24 April 2026 after the carrier tender, 1.1 on 18 December 2026 after the first 40 stores, 1.2 on 28 January 2028; technology standards 1.0 on 31 March 2026, 1.1 on 18 December 2026, 1.2 on 28 January 2028"
+    used_in: [reference-arch, tech-standards]
+    why: "The handbook gives the content of the standards and the outcome, not when the documents were issued."
+    status: proposed
+  - id: building-blocks
+    value: "the nine architecture building blocks and ten solution building blocks, their owners and lifecycle; the open-source source of truth feeding the address tool and the SD-WAN policy; zero trust access through the central identity for users, partners and administrators"
+    used_in: [reference-arch]
+    why: "The handbook gives the store standard, the hub roles and the sourcing, not a building block catalogue."
+    status: proposed
+  - id: standards-catalogue
+    value: "the 17 entries NET-01 to NET-17, their owners, review dates and statuses; the blocks of the address plan; the 10.0.0.0/8 space for the plan; forwarding between country zones and cloud resolvers"
+    used_in: [tech-standards]
+    why: "The handbook gives the address plan's blocks, the /22 per store, IPv6 adoption, the registrars, the template and the source of truth, not a numbered catalogue."
+    status: proposed
+  - id: first-store
+    value: "migration window 22:00 on 5 October to 01:30 on 6 October 2026; store opening at 08:00; call to the service desk at 08:10; cause found at 09:20; temporary second address on the gateway approved at 10:15 and live at 11:05; readdressing paused on 7 October; vendor configuration by DNS name tested on 20 October and on every terminal of the 40 acquired stores by 2 November; rollout resumed on 3 November 2026; no card payment tested before the window closed; terminal configuration held by the vendor outside the source of truth"
+    used_in: [postmortem, reference-arch]
+    why: "The handbook gives the terminals holding the gateway's address, the three hours on offline card limits, the DNS-name fix pushed by the vendor and the four-week delay, not the hours or the test plan."
+    status: proposed

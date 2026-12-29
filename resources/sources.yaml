@@ -343,3 +343,92 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-29"
     url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: sn-handbook-10-1
+    title: "Enterprise Cloud Strategy Handbook, Section 10.1: The Network as a Capability"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch10-enterprise-network-strategy.qmd"
+  - id: sn-handbook-10-3
+    title: "Enterprise Cloud Strategy Handbook, Section 10.3: Principles and Target State"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch10-enterprise-network-strategy.qmd"
+  - id: sn-handbook-10-4
+    title: "Enterprise Cloud Strategy Handbook, Section 10.4: Network Architecture Governance"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch10-enterprise-network-strategy.qmd"
+  - id: sn-handbook-11-3
+    title: "Enterprise Cloud Strategy Handbook, Section 11.3: Local Internet Breakout"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch11-wide-area-networking.qmd"
+  - id: sn-handbook-11-4
+    title: "Enterprise Cloud Strategy Handbook, Section 11.4: SASE and Security Service Edge as Architecture Choices"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch11-wide-area-networking.qmd"
+  - id: sn-handbook-11-5
+    title: "Enterprise Cloud Strategy Handbook, Section 11.5: Branch Resilience and Offline Operation"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch11-wide-area-networking.qmd"
+  - id: sn-handbook-11-6
+    title: "Enterprise Cloud Strategy Handbook, Section 11.6: Worked Example — Replacing the Store MPLS Network"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch11-wide-area-networking.qmd"
+  - id: sn-handbook-12-3
+    title: "Enterprise Cloud Strategy Handbook, Section 12.3: Transit Hubs and Network Landing Zones"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch12-connecting-sites-and-clouds.qmd"
+  - id: sn-handbook-12-6
+    title: "Enterprise Cloud Strategy Handbook, Section 12.6: Worked Example — One Network Hub for Two Clouds and a Data Centre"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch12-connecting-sites-and-clouds.qmd"
+  - id: sn-handbook-13-4
+    title: "Enterprise Cloud Strategy Handbook, Section 13.4: Network Standards and Reference Designs"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch13-addressing-naming-and-network-standards.qmd"
+  - id: sn-handbook-13-5
+    title: "Enterprise Cloud Strategy Handbook, Section 13.5: Source of Truth for the Network"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch13-addressing-naming-and-network-standards.qmd"
+  - id: sn-handbook-13-6
+    title: "Enterprise Cloud Strategy Handbook, Section 13.6: Worked Example — Untangling Overlapping Addresses after the Acquisition"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch13-addressing-naming-and-network-standards.qmd"
+  - id: sn-handbook-14-2
+    title: "Enterprise Cloud Strategy Handbook, Section 14.2: Managed Network Services and Network as a Service"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch14-network-sourcing-and-wireless.qmd"
+  - id: sn-handbook-14-4
+    title: "Enterprise Cloud Strategy Handbook, Section 14.4: Private Cellular Networks"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch14-network-sourcing-and-wireless.qmd"
+  - id: sn-handbook-14-5
+    title: "Enterprise Cloud Strategy Handbook, Section 14.5: Measuring Network Suppliers"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch14-network-sourcing-and-wireless.qmd"
+  - id: sn-handbook-14-6
+    title: "Enterprise Cloud Strategy Handbook, Section 14.6: Worked Example — Choosing Carriers for 220 Stores"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch14-network-sourcing-and-wireless.qmd"
+  - id: sn-assumptions
+    title: "A new WAN for 220 stores, two colocation hubs and addresses that no longer overlap: illustrative assumptions (cases/store-network/assumptions.yaml)"
+    publisher: "DocForge enterprise cloud strategy examples"
+    date: "2026-12-29"
+  - id: sn-handbook-13-1
+    title: "Enterprise Cloud Strategy Handbook, Section 13.1: IP Address Planning and Management"
+    publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
+    date: "2026-12-29"
+    url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch13-addressing-naming-and-network-standards.qmd"

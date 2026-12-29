@@ -1,0 +1,6 @@
+summary: "The standard every store, warehouse and hub follows after the WAN change: internet transport with cellular backup, co-managed SD-WAN, local breakout through security service edge, two colocation hubs and interconnects, and the offline design that keeps stores selling."
+section: "11.2, 11.5, 11.6, 12.3, 12.6"
+shows:
+  - "One store standard instead of nine carriers' circuits"
+  - "Hubs moved out of a data centre two months before it closed"
+  - "A standard changed by its first forty stores"
