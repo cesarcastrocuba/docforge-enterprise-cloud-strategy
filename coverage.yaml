@@ -1,0 +1,59 @@
+# Document types of the architecture pack, diagram types, styles and icon packs these cases do not
+# use yet. `docforge site coverage .` fails when an item is neither covered by a document nor
+# listed here, and when a covered item stays listed; each entry leaves this list when a case
+# uses it.
+#
+# Items that no case needs stay here: a document or a diagram is made because a case needs it.
+pending:
+  document_types:
+    - adr
+    - api-guidelines
+    - app-portfolio
+    - arch-contract
+    - arch-review
+    - arch-vision
+    - bcdr
+    - business-case
+    - capability-map
+    - data-architecture
+    - domain-model
+    - gap-analysis
+    - interface-spec
+    - lld
+    - migration-plan
+    - operating-model
+    - postmortem
+    - principles
+    - quality-scenarios
+    - readiness
+    - reference-arch
+    - rfc
+    - risk-register
+    - roadmap
+    - sad
+    - tco
+    - tech-debt-register
+    - tech-eval
+    - tech-standards
+    - value-stream
+  diagram_types:
+    - c4-component
+    - c4-container
+    - c4-context
+    - capability-map
+    - class-diagram
+    - context-map
+    - dataflow
+    - deployment
+    - er-diagram
+    - infra-model
+    - layered-view
+    - mindmap
+    - module-dependencies
+    - sequence
+    - state-machine
+    - swimlane
+    - units
+    - value-stream
+  styles: [classic, outline, cloud]
+  icon_packs: [aws, azure, gcp, k8s, concepts]
