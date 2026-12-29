@@ -36,7 +36,7 @@ document_control:
 
 This roadmap is the third appendix of Quillmere Retail Group's infrastructure strategy, beside the inventory summary and the standards catalogue. The strategy itself fits on four pages and one target diagram; the roadmap turns its five core decisions into programmes with dates and owners [@is-handbook-1-4] [@is-handbook-1-6].
 
-The drivers are the business goals and three contract dates. The business wants online sales doubled, delivery reliability and stock availability, and IT cost per order cut by a fifth; the operational resilience regulation adds recovery within impact tolerances [@is-handbook-1-2]. The dates are harder: the cloud commitment renews in 2026, the store circuits contract ends at the end of 2027, and the data centre handover is due in June 2028, month 30 after the exit decision of December 2025 [@is-handbook-1-6] [@is-handbook-6-6] [@is-assumptions].
+The drivers are the business goals and three contract dates. The business wants online sales doubled, delivery reliability and stock availability, and IT cost per order cut by a fifth. NIS2 adds business continuity and disaster recovery; the board set an impact tolerance for each important business service [@is-handbook-1-2]. The dates are harder: the cloud commitment renews in 2026, the store circuits contract ends at the end of 2027, and the data centre handover is due in June 2028, month 30 after the exit decision of December 2025 [@is-handbook-1-6] [@is-handbook-6-6] [@is-assumptions].
 
 The roadmap has three anchors, as the network roadmap does: the end of the store WAN contract, the data centre exit in month 30 and the store kit rollout [@is-handbook-10-5].
 
@@ -162,7 +162,7 @@ The critical path runs through the network, not through the servers. Wave 3 move
 
 # Governance {#sec-governance}
 
-The infrastructure design authority updates the roadmap each quarter; the CIO approves changes to the plateaus; the whole strategy, with this appendix, is reviewed every January before the budget cycle [@is-handbook-1-4] [@is-handbook-1-5]. The scorecard of the strategy's six objectives, first reported a year after approval, measures whether the roadmap delivers [@is-handbook-1-6].
+The infrastructure design authority updates the roadmap each quarter; the CIO approves changes to the plateaus; the whole strategy, with this appendix, is reviewed every January before the budget cycle [@is-handbook-1-4] [@is-handbook-1-5]. The scorecard of the strategy's six objectives, reported each quarter and to the board each year from 2026, measures whether the roadmap delivers [@is-handbook-1-6].
 
 # Related Documents {#sec-references}
 

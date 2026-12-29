@@ -34,7 +34,7 @@ document_control:
 
 # Summary {#sec-summary}
 
-On Saturday night, 12 February 2028, month 26 of the data centre exit, a rehearsal powered down a rack row in hall A. The next night's backups of the **130 stores** still running their old store servers failed. The row held the media servers of the backup system for store servers. The exit inventory listed that system among the 34 network and shared services of hall A, as a data centre backup with no owner, due to be switched off with the hall [@dcx-handbook-6-6] [@dcx-assumptions].
+On Saturday night, 12 February 2028, month 26 of the data centre exit, a rehearsal powered down a rack row in hall A. That night's backups, due at 02:00, failed for **about 60 stores** still running their old store servers. The row held the media servers of the backup system for store servers. The exit inventory listed that system among the facility's 34 network and shared services, located in hall A. It was classed as a data centre backup with no owner, due to be switched off with the hall [@dcx-handbook-6-6] [@dcx-assumptions].
 
 The row was powered back the same morning, the backups reran and no store had needed a restore. Moving the system required a new design: store backups went to an immutable vault in the cloud. The work took two months and used the whole buffer of the exit [@dcx-handbook-6-6]. The building was still handed over in month 30.
 
@@ -48,8 +48,8 @@ This review names roles and never people.
 
 # Impact {#sec-impact}
 
-- **One night without store backups.** The 130 stores missed one nightly backup. No store server failed that night, so no data was lost [@dcx-assumptions].
-- **The exit date at risk.** Without the find, the system would have been switched off with hall A. Stores would have run without backups from June 2028, with nobody alerted, until the first store needed a restore [@dcx-handbook-6-6].
+- **One night without store backups.** About 60 stores missed one nightly backup. No store server failed that night, so no data was lost [@dcx-assumptions].
+- **The exit date at risk.** Without the find, the system would have been switched off with hall A. Stores not yet on the kit would have lost their backups in May 2028, with nobody alerted, until the first store needed a restore [@dcx-handbook-6-6].
 - **The buffer gone.** The two months of the new design were the programme's last two months of slack. Any other surprise in hall A would have moved the handover [@dcx-handbook-6-6].
 
 # Contributing Factors {#sec-contributing_factors}
@@ -59,7 +59,7 @@ This review names roles and never people.
 | Classification | A system running in the data centre serves the data centre | It served the stores; it had been classed as a data centre system, not a store system [@dcx-handbook-6-6] |
 | Ownership | Every shared service has an owner by month 0 | The backup system had none in the inventory [@dcx-handbook-6-6] |
 | Discovery | 60 days of flows show every dependency | Flows were collected in the two halls of virtual machines, B and C; the shared services of hall A were not in scope [@dcx-handbook-2-3] [@dcx-assumptions] |
-| Store kit | The kit rollout retires the old store servers, and their backups with them | The kit keeps no local backups and restores from the centre; 130 stores still ran old servers in month 26, and nobody owned their backups for the months in between [@dcx-handbook-8-6] [@dcx-assumptions] |
+| Store kit | The kit rollout retires the old store servers, and their backups with them | The kit keeps no local backups and restores from the centre; about 60 stores still ran old servers in month 26, and nobody owned their backups for the months in between [@dcx-handbook-8-6] [@dcx-assumptions] |
 | Known difficulty | The backup system for stores is hard to move | The exit plan named it among the hardest shared services, but its target still read "switched off with the hall" [@dcx-handbook-6-3] [@dcx-assumptions] |
 
 : Factors and the information available {#tbl-factors}
@@ -71,7 +71,7 @@ orientation: portrait
 title: "Store backups before and after month 26"
 alt: "Before: store servers not yet replaced by the kit send nightly backups over the WAN to the backup system in hall A, listed as a data centre system without an owner. After: they send backups to the immutable recovery vault in the cloud, owned by store technology, with a quarterly restore test."
 elements:
-  - {id: stores, kind: external, label: "130 stores: old servers", at: [0, 1]}
+  - {id: stores, kind: external, label: "About 60 stores: old servers", at: [0, 1]}
   - {id: old, kind: store, label: "D1 Backup system, hall A", at: [1, 0]}
   - {id: job, kind: process, label: "1. Nightly backup", at: [1, 1]}
   - {id: vault, kind: store, label: "D2 Recovery vault", at: [1, 2]}
@@ -99,11 +99,11 @@ A planned rehearsal powered down the rack row of the backup media servers on Sat
 
 # Resolution {#sec-resolution}
 
-The duty engineer powered the row back at 09:15 on Sunday, and the backups of those stores reran by 10:30 [@dcx-assumptions]. On 15 February the design authority moved store backups into the immutable recovery vault, which already held the important services' copies in a separate cloud organization [@dcx-handbook-19-3]. The first 12 stores backed up to it on 10 March; all 130 did by 14 April, month 28, when the old system was switched off [@dcx-handbook-6-6] [@dcx-assumptions].
+The duty engineer powered the row back at 09:15 on Sunday, and the backups of those stores reran by 10:30 [@dcx-assumptions]. On 15 February the design authority moved store backups into the immutable recovery vault, which already held the important services' copies in a separate cloud organization [@dcx-handbook-19-3]. The first 12 stores backed up to it on 10 March; all of them did by 14 April, month 28, when the old system was switched off [@dcx-handbook-6-6] [@dcx-assumptions].
 
 # Detection {#sec-detection}
 
-The managed service provider's morning report found the failed backups, about six hours after they failed. There was no alert on a store missing its nightly backup; the report was read at the start of the working day [@dcx-assumptions]. A failure in June, after the hall closed, would have produced no report at all, because the system reporting it would have been gone.
+The managed service provider's morning report found the failed backups, about six hours after they failed. There was no alert on a store missing its nightly backup; the report was read at the start of the working day [@dcx-assumptions]. A failure in May, after the switch-off, would have produced no report at all, because the system reporting it would have been gone.
 
 # Action Items {#sec-action_items}
 

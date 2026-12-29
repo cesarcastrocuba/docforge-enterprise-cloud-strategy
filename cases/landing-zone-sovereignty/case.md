@@ -1,6 +1,6 @@
 ---
 title: A landing zone that grows from 42 to 120 accounts, and a two-page answer on sovereignty
-summary: The retailer rebuilds its landing zone in code as a product, vends accounts in an hour, learns from one policy release that broke batch jobs in 14 accounts to stage every release, and answers its board's question on foreign access and continuity with levels per workload, keys it holds itself for five workloads, and a risk it accepts knowingly.
+summary: The retailer rebuilds its landing zone in code as a product, vends non-production accounts in under an hour, learns from one policy release that broke batch jobs in 14 accounts to stage every release, and answers its board's question on foreign access and continuity with levels per workload, keys it holds itself for five workloads, and a risk it accepts knowingly.
 source:
   title: Enterprise Cloud Strategy Handbook
   url: https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch16-landing-zones-identity-and-guardrails.qmd
@@ -16,8 +16,8 @@ brackets; figures marked *(assumed)* are illustrative and listed in `assumptions
 
 Quillmere Retail Group runs 220 stores, 3 warehouses and an online shop in nine countries. About 75 %
 of its workloads are heading to one hyperscaler, its primary provider *(handbook 3.6, 17.6)*. At the
-end of migration wave 1, in October 2025, it had 42 accounts in that cloud, including the 31 that
-had been built by hand and since cleaned up *(handbook 16.6; date assumed)*. The migration waves
+end of migration wave 1, in October 2025, it had 42 accounts in that cloud: the 31 built by hand, imported into code in years 1 and 2,
+and 11 new ones built in code *(handbook 16.6; date assumed)*. The migration waves
 would add workloads from about 100 more applications, and the second provider's analytics platform
 would join the primary provider in 2027 *(handbook 16.6; year assumed)*.
 

@@ -58,13 +58,13 @@ recovery time.
 | --- | --- | --- |
 | Exit plans | Important-service applications with a plan and an owner | 19 of 19 *(handbook 18.6)* |
 | Stressed exit | Order, stock and payment running elsewhere | 4 weeks *(handbook 18.6)* |
-| Data elsewhere | Order data restored at the regional provider | Within 24 hours *(handbook 18.5)* |
+| Data elsewhere | Order data restored at the European provider | Within 24 hours *(handbook 18.5)* |
 | Regional recovery | Tier 1 services in the second region | Within 4 hours *(handbook 19.2)* |
 | Tolerances | Important business services within tolerance during an outage | All *(handbook 19.6)* |
 
 ## 6. Scope
 
-**In scope:** exit strategy and plans for the primary provider, the regional provider as target, data
+**In scope:** exit strategy and plans for the primary provider, the European provider as target, data
 exports and restore tests, regional failover, the response to the outage of November 2028 and the
 resilience scenarios after it.
 
@@ -91,7 +91,7 @@ case), the stores' network (the store network case).
 
 ## 9. Constraints
 
-- The regional provider holds a minimal standing environment and storage, not a copy of the estate
+- The European provider holds a minimal standing environment and storage, not a copy of the estate
   *(handbook 18.6)*.
 - Daily exports in open formats use separate credentials from the primary provider *(handbook 18.6)*.
 - The 2-hour tolerance for store sales stays *(handbook 19.6)*.
@@ -117,7 +117,7 @@ checks are illustrative; `assumptions.yaml` lists them.
 
 ## Trade-offs accepted
 
-- A standing environment at the regional provider is minimal: a stressed exit takes four weeks, not
+- A standing environment at the European provider is minimal: a stressed exit takes four weeks, not
   hours *(handbook 18.6)*.
 - Offline card limits raised during an outage accept some fraud risk *(handbook 19.6)*.
 - A failover decision after 30 minutes without a provider estimate will sometimes fail over for an
@@ -125,7 +125,7 @@ checks are illustrative; `assumptions.yaml` lists them.
 
 ## What happened
 
-- **Secrets are a dependency.** The first rebuild of the order platform at the regional provider
+- **Secrets are a dependency.** The first rebuild of the order platform at the European provider
   failed on its first day: it read secrets from the primary provider's secrets service. A portable
   secrets store took the second attempt to smoke tests in four days *(handbook 18.6)*.
 - **Measured times.** 22 hours for the order data restore and four days for the rebuild; the auditors

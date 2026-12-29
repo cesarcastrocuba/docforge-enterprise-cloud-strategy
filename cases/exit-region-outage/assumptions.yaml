@@ -10,7 +10,7 @@ assumptions:
     why: "The handbook counts years from wave 1 and says a November Saturday in year 3; the calendar agreed for the cloud cases puts it on 25 November 2028."
     status: proposed
   - id: tests
-    value: "order data restore at the regional provider: 31 hours in March 2027, 22 hours in October 2027; regional failover of the order platform: 5 hours 40 minutes in February 2027 and 1 hour 50 minutes from the decision in August 2027 (dates as in the cloud and network architecture cases), tier 1 in 3 hours 35 minutes in November 2027; rebuild first attempt September 2027, second October 2027; click and collect partial because stores could not see collection orders until store systems reconnected"
+    value: "order data restore at the European provider: 31 hours in March 2027, 22 hours in October 2027; regional failover of the order platform: 5 hours 40 minutes in February 2027 and 1 hour 50 minutes from the decision in August 2027 (dates as in the cloud and network architecture cases), tier 1 in 3 hours 35 minutes in November 2027; rebuild first attempt September 2027, second October 2027; click and collect partial because stores could not see collection orders until store systems reconnected"
     used_in: [bcdr, quality-scenarios]
     why: "The handbook gives the measured times and causes, not the months or the retest time."
     status: proposed

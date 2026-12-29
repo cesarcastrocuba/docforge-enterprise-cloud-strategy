@@ -15,9 +15,10 @@ come from the section of the *Enterprise Cloud Strategy Handbook* named in brack
 ## 1. Enterprise and background
 
 Quillmere Retail Group owns a primary data centre built in 2009, with three halls on separate
-cooling, and runs a secondary site in colocation *(handbook 6.1, 6.6)*. In December 2025, after wave 1
-moved seven applications to the cloud, it decided to leave the owned building
-*(handbook 6.6, 9.1; month assumed)*. The enterprise architecture cases follow wave 1 and the
+cooling, and runs a secondary site in colocation *(handbook 6.1, 6.6)*. The exit plan of February 2025
+started wave 1. In December 2025, after wave 1 moved seven applications to the cloud, the board
+confirmed leaving the owned building and set month 0 *(handbook 6.6, 9.1; months assumed)*. The
+enterprise architecture cases follow wave 1 and the
 retirement of the legacy ERP; this case follows the rest of the exit, from month 0 in December 2025
 to the handover in month 30, June 2028 *(assumed)*.
 
@@ -32,7 +33,7 @@ and keeps colocation only for systems with a retirement date *(handbook 1.6)*.
   million *(handbook 6.1; year assumed)*.
 - **Inefficiency.** Power usage effectiveness was 1.9 when first measured in 2025: about 620 kW drawn
   for about 330 kW of IT load *(handbook 6.2, 6.4)*.
-- **A renewal that tripled.** The virtualization renewal raised costs about 2.7 times, to about EUR
+- **A renewal that nearly tripled.** The virtualization renewal raised costs about 2.7 times, to about EUR
   1.9 million a year, with a three-year minimum term *(handbook 7.6)*.
 - **Hidden costs.** About EUR 2.1 million a year of power and cooling was paid by facilities and
   never shown in technology budgets *(handbook 4.1)*.
@@ -121,7 +122,8 @@ details of the backup discovery are illustrative; `assumptions.yaml` lists them.
 ## Trade-offs accepted
 
 - A one-year renewal for the data centre hosts at about EUR 1.2 million, instead of three years at
-  about 5.7 million, with the risk of tight timing *(handbook 7.6)*.
+  about 5.7 million, with the risk of tight timing *(handbook 7.6)*. The hosts still needed after
+  July 2027 are renewed in short steps until the last server stops in month 29 *(assumed)*.
 - The cooling refresh cancelled; two rented cooling units cover hall A in its last year
   *(handbook 6.6)*.
 - No private cloud: fewer than 60 workloads stay on premises after 2028 *(handbook 7.2)*.
@@ -132,6 +134,8 @@ details of the backup discovery are illustrative; `assumptions.yaml` lists them.
   4, waited three months because the backup tool did not support the new hypervisor's snapshots
   *(handbook 7.6)*.
 - **A late network.** The store WAN came five months late, and wave 3 was split *(handbook 9.6)*.
+- **Short renewals.** Data centre hosts were renewed in short steps from August 2027 until the last
+  server stopped in month 29, May 2028 *(assumed)*.
 - **The store backups in hall A.** In month 26, February 2028, the team found that the backup system
   for store servers ran in hall A, without an owner in the inventory. Store backups moved to an
   immutable vault in the cloud in two months, using the whole buffer *(handbook 6.6)*.

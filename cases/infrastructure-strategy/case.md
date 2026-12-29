@@ -33,9 +33,9 @@ infrastructure strategy within ten weeks, before the budget cycle *(handbook 1.6
 
 - **Three business goals.** Double online sales, compete on delivery reliability and stock
   availability, and cut IT cost per order by a fifth *(handbook 1.2)*.
-- **A regulation.** The operational resilience regulation requires each important business service to
-  recover within its impact tolerance: 4 hours for online ordering, 2 hours for store sales
-  *(handbook 1.6, 5.6)*.
+- **A regulation.** As an important entity under NIS2, through its food distribution, the retailer
+  needs business continuity and disaster recovery. The board set an impact tolerance for each
+  important business service: 4 hours for online ordering, 2 hours for store sales *(handbook 1.6, 5.6)*.
 - **Contract dates.** The primary data centre lease needs 18 months' notice and ends in 2028; the
   cloud commitment renews in 2026; the store circuits contract ends at the end of 2027 *(handbook 1.6,
   2.2; years assumed)*.

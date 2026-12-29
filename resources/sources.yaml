@@ -343,6 +343,11 @@ sources:
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
     date: "2026-12-29"
     url: "https://github.com/cesarcastrocuba/handbook-enterprise-cloud-strategy/blob/main/manuscript/chapters/ch19-infrastructure-resilience-strategy.qmd"
+  - id: dcx-nist-sp-800-88r2
+    title: "NIST SP 800-88 Rev. 2: Guidelines for Media Sanitization"
+    publisher: "National Institute of Standards and Technology"
+    date: "2025-09"
+    url: "https://csrc.nist.gov/pubs/sp/800/88/r2/final"
   - id: sn-handbook-10-1
     title: "Enterprise Cloud Strategy Handbook, Section 10.1: The Network as a Capability"
     publisher: "Franz César Castro Cuba (CC BY-SA 4.0)"
