@@ -54,7 +54,7 @@ It is not the cheapest total. Moving the colocation estate now without any renew
 | Current term | Ends 31 July 2026 [@dcx-assumptions] |
 | Data centre | Closed in month 30, June 2028; workloads leave through waves 2 to 4 [@dcx-handbook-6-6] |
 | After 2028 | Fewer than 60 workloads on premises, mostly warehouse systems in colocation; the ERP there is retired in 2028 [@dcx-handbook-7-2] [@dcx-assumptions] |
-| Other hypervisor | Licensed by a three-year subscription per band of hosts: 200,000 euros a year for a band covering both estates, 46 + 6 hosts; 150,000 euros a year for the colocation band of up to eight hosts [@dcx-assumptions] |
+| Other hypervisor | Licensed by a three-year subscription per band of hosts: 200,000 euros a year for a band covering both estates, 46 + 6 hosts; 150,000 euros a year for the colocation band of up to eight hosts; the subscription starts with the first licence year in August 2026, and the move in July falls under the vendor's evaluation term [@dcx-assumptions] |
 | Short renewals | Data centre hosts still needed after July 2027: about 60 host-months to May 2028, from 12 hosts down to 2, at the year-1 price of about 3,000 euros per host-month [@dcx-assumptions] |
 | Colocation storage | Three-tier storage arrays at end of support in 2026; a scenario that keeps them for another year pays extended support [@dcx-handbook-7-3] [@dcx-assumptions] |
 | Horizon | Three licence years, August 2026 to July 2029 [@dcx-assumptions] |
@@ -74,7 +74,7 @@ Costs fall in three categories: licences of the current platform and of the othe
 | Scenario | Licences over three years | Migration effort | Risk |
 | :--- | :--- | :--- | :--- |
 | Renew for three years | About 5.7 million euros | None | Paying for a shrinking estate |
-| Renew one year, then move the remainder | About 1.9 + 0.3 million euros | Moderate, in 2027 | Tight timing: the move falls in wave 4 |
+| Renew one year, then move the remainder | About 1.9 + 0.3 + 0.18 million euros | Moderate, in 2027 | Tight timing: the move falls in wave 4 |
 | Move colocation estate now, data centre by exit | About 0.6 million euros | High, in 2026 | Tool replacement under pressure; data centre machines still in place in July 2026 converted before they leave |
 | One-year renewal for data centre hosts; colocation moved now | About 1.2 + 0.18 + 0.45 million euros | Moderate, in 2026, 140 machines | Hosts cut to the minimum must carry the data centre for a year; short renewals priced by the vendor |
 
@@ -84,7 +84,7 @@ The fourth scenario was not in the vendor's offer. It came from cutting the data
 
 # Benefits and ROI {#sec-benefits_and_roi}
 
-Against the renewal as offered, the recommended scenario saves about 3.75 million euros over three years. It also replaces the colocation storage arrays, which reached end of support, with a cluster sized for what stays [@dcx-handbook-7-3]. Once the last data centre host stops in month 29, the retailer runs one hypervisor on premises instead of three. Kubernetes runs in the cloud and at the edge [@dcx-handbook-7-5]. The two smaller hypervisors, one on the store servers of the acquired chain, hold no machine in this model; they leave with the waves and the store kit [@dcx-assumptions].
+Against the renewal as offered, the recommended scenario saves about 3.75 million euros in total cost over three years (6.3 against 2.55 million), about 3.9 million of it in licences. It also replaces the colocation storage arrays, which reached end of support, with a cluster sized for what stays [@dcx-handbook-7-3]. Once the last data centre host stops in month 29, the retailer runs one hypervisor on premises instead of three. Kubernetes runs in the cloud and at the edge [@dcx-handbook-7-5]. The two smaller hypervisors, one on the store servers of the acquired chain, hold no machine in this model; they leave with the waves and the store kit [@dcx-assumptions].
 
 No private cloud is built. Fewer than 60 workloads stay on premises, and simple virtualization with automation serves them [@dcx-handbook-7-2].
 
@@ -92,7 +92,7 @@ No private cloud is built. Fewer than 60 workloads stay on premises, and simple 
 
 - **The hall plan outlasts the renewal.** By plan, hall B empties in month 24 and hall A in month 30. Many data centre machines are still in the building when the one-year renewal ends in July 2027. Their hosts are renewed in short steps, about 60 host-months to May 2028. If the waves slip, the steps last longer [@dcx-handbook-6-6] [@dcx-assumptions].
 - **Supporting tools.** Backup, monitoring and security agents must support the new hypervisor before any machine moves; a gap there would leave machines without application-consistent backups.
-- **The vendor refuses a one-year term or short renewals.** The fallback is the second scenario, about 0.5 million euros more.
+- **The vendor refuses a one-year term or short renewals.** The fallback is the second scenario, about 0.7 million euros more, counting the same licences for the data centre hosts still needed after July 2027.
 - **No renewal at all.** It saves about 0.7 million euros on paper and spends it in risk: conversions of most of the 980 data centre machines during waves 2 and 3, by the same engineers, for machines that leave within thirty months.
 
 # Recommendation {#sec-recommendation}
