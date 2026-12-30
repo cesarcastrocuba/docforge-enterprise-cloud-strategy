@@ -36,7 +36,7 @@ document_control:
 
 # Purpose and Scope {#sec-purpose}
 
-These are the infrastructure principles of Quillmere Retail Group. They apply to every place a workload can run: the owned primary data centre until it closes, the colocation site, the primary and second public clouds, the 220 store back offices and the three warehouses. They bind the platform teams that build those places and the product teams that place workloads in them [@is-handbook-1-3] [@is-handbook-1-5].
+These are the infrastructure principles of Quillmere Retail Group. They apply to every place a workload can run: the owned primary data centre until it closes, the colocation site, the primary and second public clouds, the 220 store back offices and the four warehouses. They bind the platform teams that build those places and the product teams that place workloads in them [@is-handbook-1-3] [@is-handbook-1-5].
 
 They sit below the enterprise principles of the group and make them concrete for infrastructure. The enterprise principle on resilience by site, for example, becomes IP-05 here, with the second EU region as the place a tier 1 workload recovers to. The infrastructure strategy, approved by the board on 29 January 2026, quotes them; the placement policy applies them; the design authority cites them in every decision and exception [@is-handbook-1-6] [@is-assumptions].
 

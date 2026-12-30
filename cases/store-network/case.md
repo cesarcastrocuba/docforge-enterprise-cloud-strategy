@@ -14,7 +14,7 @@ illustrative and listed in `assumptions.yaml`.
 
 ## 1. Enterprise and background
 
-Quillmere Retail Group's network serves 220 stores, 3 warehouses, a headquarters, 9 country offices
+Quillmere Retail Group's network serves 220 stores, 4 warehouses, a headquarters, 9 country offices
 and a call centre in nine countries. Network and telecom cost about EUR 9 million a year, of which
 the store WAN is about 4.1 million *(handbook 10.1)*. In 2025 every hub role sat in the owned primary
 data centre, which closes in June 2028 *(handbook 12.6; dates assumed)*.
