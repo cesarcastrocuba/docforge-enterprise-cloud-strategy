@@ -138,7 +138,8 @@ details of the backup discovery are illustrative; `assumptions.yaml` lists them.
   server stopped in month 29, May 2028 *(assumed)*.
 - **The store backups in hall A.** In month 26, February 2028, the team found that the backup system
   for store servers ran in hall A, without an owner in the inventory. Store backups moved to an
-  immutable vault in the cloud in two months, using the whole buffer *(handbook 6.6)*.
+  immutable vault in the cloud in two months, using the whole buffer *(handbook 6.6)*. About 60 of
+  the 220 stores still ran old store servers, backed up by that system *(assumed)*.
 - **Handed over.** The building was returned in month 30. About EUR 6.8 million a year of facility
   costs stopped, against about 0.9 million more for colocation *(handbook 6.6)*.
 
@@ -152,7 +153,7 @@ The facts come from Sections 1.6, 2.4, 4.1, 5.6, 6.1 to 6.6, 7.1 to 7.6, 9.1 to 
 These cases of other handbooks take up a related subject.
 
 - *Enterprise architecture cases*: [Retiring the ERP and leaving the data centre](https://cesarcastrocuba.github.io/docforge-enterprise-architecture/site/erp-datacentre-exit/index.html)
-- *Security architecture cases*: [Security guardrails for the first cloud migration wave](https://cesarcastrocuba.github.io/docforge-security-architecture/site/cloud-wave-guardrails/index.html)
+- *Security architecture cases*: [Security guardrails for the second cloud migration wave](https://cesarcastrocuba.github.io/docforge-security-architecture/site/cloud-wave-guardrails/index.html)
 - *Data architecture cases*: [One lakehouse instead of three platforms](https://cesarcastrocuba.github.io/docforge-data-architecture/site/one-lakehouse/index.html)
 - *Cloud and network architecture cases*: [Six clusters for 180 services, five compute platforms, and a report that evicted checkout](https://cesarcastrocuba.github.io/docforge-cloud-network-architecture/site/shared-clusters/index.html)
 - *Infrastructure engineering cases*: [Forty-eight engineers as product teams, 7,400 resources brought into code, and two accounts vended into one range](https://cesarcastrocuba.github.io/docforge-infrastructure-engineering/site/infrastructure-as-code/index.html)

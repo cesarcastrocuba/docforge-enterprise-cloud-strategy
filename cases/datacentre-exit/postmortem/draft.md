@@ -87,7 +87,7 @@ relations:
 
 # Root Causes {#sec-root_causes}
 
-**Systems were classed by place, not by service.** The inventory asked where a system ran. A system in hall A was a hall A system, and the plan for hall A was to empty it. Nobody asked which sites the system served [@dcx-handbook-6-6].
+**A known difficulty never reached the target.** The inventory's list of hard shared services named the store backup system, but its target column was filled by hall: a system in hall A was "switched off with the hall". No review compared the two columns, and nobody asked which sites the system served [@dcx-handbook-6-3] [@dcx-handbook-6-6].
 
 **An owner was missing where it mattered most.** Applications had owners who asked when they moved. The backup system had none, so nobody asked about it until a rehearsal switched it off [@dcx-handbook-6-6].
 

@@ -12,7 +12,7 @@ SBB-01,Fibre or broadband with 5G backup,sbb,technology,ABB-01,"100 to 500 Mbit/
 SBB-02,Co-managed SD-WAN,sbb,technology,"ABB-02,ABB-04",SD-WAN devices in all stores; warehouses and offices; the managed service provider runs the platform and the retailer's network team owns the policies,,current,Managed service provider for stores
 SBB-03,Security service edge from a second vendor,sbb,technology,ABB-03,Cloud inspection of web and SaaS traffic from every site; kept with a different vendor from the SD-WAN,,current,Deputy chief information security officer
 SBB-04,Two colocation hubs,sbb,technology,"ABB-04,ABB-05",SD-WAN hubs in the existing colocation site and a second facility in another metro; gateways in the two cloud regions; an exchange for partners and the second cloud,,current,Network lead
-SBB-05,Two 10 Gbit/s links per hub,sbb,technology,ABB-05,Two links from each hub to two provider locations; encrypted at the network layer,,current,Network lead
+SBB-05,Two 10 Gbit/s links per hub,sbb,technology,ABB-05,Two links from each hub to two provider locations; link-layer encryption on the dedicated ports,,current,Network lead
 SBB-06,Store network equipment on UPS,sbb,technology,ABB-07,Router; switches and access points on battery for the two-hour offline design,,current,Store technology lead
 SBB-07,Open-source source of truth,sbb,technology,"ABB-06,ABB-09",Sites; devices; segments and addresses loaded from discovery and the template; feeds the address management tool and the SD-WAN policy,,current,Network architect
 SBB-08,Private circuits per country,sbb,technology,ABB-01,One 20 Mbit/s circuit per store without backup; nine carriers,,retired,Network lead

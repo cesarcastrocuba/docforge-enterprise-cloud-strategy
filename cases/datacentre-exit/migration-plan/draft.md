@@ -77,14 +77,14 @@ Every rehosted application gets a modernization review date within 18 months, so
 
 | Wave | Months | Dates | Actual months | Applications | Content |
 | :--- | :--- | :--- | :--- | ---: | :--- |
-| 2 | 4-10 | April to October 2026 | 4-10 | 38 | Test and development systems, internal applications, first SaaS cut-overs; hall C closes |
+| 2 | 4-10 | April to October 2026 | 4-10 | 31 | Test and development systems, internal applications, first SaaS cut-overs; hall C closes |
 | 3 | 9-18 | September 2026 to June 2027 | 9-23; second part after the new WAN | 46 | Customer-facing services, data platform, replenishment and supplier payment group |
-| 4 | 16-26 | April 2027 to February 2028 | 16-26 | 39 | Remaining internal systems, store back ends, shared services, ERP to colocation |
+| 4 | 16-26 | April 2027 to February 2028 | 16-26 | 46 | Remaining internal systems, store back ends, shared services, ERP to colocation |
 | SaaS track | 3-24 | March 2026 to December 2027 | 3-24 | 13 | Replacements not cut over in waves 2 to 4 |
 
 : Waves [@dcx-handbook-9-6] [@dcx-assumptions] {#tbl-waves}
 
-Each wave holds one difficult group, marked high in the inventory: the hall C systems in wave 2, replenishment in wave 3 and the shared services of the building in wave 4. Wave 3 holds the replenishment group, the hardest in dependencies, so that its problems show in the middle of the programme and not at its end [@dcx-handbook-9-6].
+Seven internal tools moved from wave 2 to wave 4, beside the remaining internal systems, so wave 2 holds 31 applications [@dcx-handbook-9-6]. Each wave holds one difficult group, marked high in the inventory: the hall C systems in wave 2, replenishment in wave 3 and the shared services of the building in wave 4. Wave 3 holds the replenishment group, the hardest in dependencies, so that its problems show in the middle of the programme and not at its end [@dcx-handbook-9-6].
 
 <!-- migration-waves -->
 
@@ -157,9 +157,10 @@ After wave 1 the dashboard showed seven applications migrated but only 31 of 64 
 | Hall B shut | Month 24, December 2027 | Month 24 |
 | Applications of waves 2 to 4 moved | Month 26 | 123 by month 26 |
 | SaaS replacements | Month 24 | 13 by month 24 |
-| Last server in hall A switched off | Month 30 | Month 29, May 2028 |
+| Last server in hall A switched off | Month 29, May 2028 | Month 29, May 2028 |
 | Storage media destroyed by certified methods, certificates filed | Month 29 | Month 29, May 2028 |
 | Maintenance contracts and licences ended, inventory and configuration database updated | Month 30 | Month 30, June 2028 |
+| Servers and shared services out of the building | 1,190 servers and 34 shared services | All 1,190 switched off after their workloads moved, were rebuilt or retired; the 34 shared services rebuilt in the cloud, moved to the colocation hubs or retired; recorded in the configuration database |
 | Building handed over | Month 30 | Month 30, June 2028 |
 
 : Decommissioning record [@dcx-handbook-6-3] [@dcx-handbook-6-6] [@dcx-handbook-9-6] {#tbl-decommissioning}
