@@ -41,7 +41,7 @@ document_control:
 
 # Purpose and Scope {#sec-purpose_and_scope}
 
-This reference architecture describes what every Quillmere Retail Group store, warehouse and office site is made of on the new WAN, and the hubs that join them to the clouds, the partners and the internet. It applies to the 220 stores, the 3 warehouses, the headquarters, the 9 country offices and the call centre [@sn-handbook-10-1] [@sn-handbook-11-6].
+This reference architecture describes what every Quillmere Retail Group store, warehouse and office site is made of on the new WAN, and the hubs that join them to the clouds, the partners and the internet. It applies to the 220 stores, the 4 warehouses, the headquarters, the 9 country offices and the call centre [@sn-handbook-10-1] [@sn-handbook-11-6].
 
 It replaces the private circuits from one carrier per country, at 20 Mbit/s and without backup, and the hub roles that sat in the primary data centre [@sn-handbook-11-6] [@sn-handbook-12-6].
 

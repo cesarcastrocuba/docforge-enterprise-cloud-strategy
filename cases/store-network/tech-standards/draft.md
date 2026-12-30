@@ -2,7 +2,7 @@
 title: "Technology Standards: Addressing, Naming and Site Design"
 doc_type: "tech-standards"
 subtitle: "One address plan, names instead of addresses, and seven segments for every site"
-scope: "Addresses, names and site templates of the 220 stores, the 3 warehouses, the offices, the hubs and every cloud account of Quillmere Retail Group"
+scope: "Addresses, names and site templates of the 220 stores, the 4 warehouses, the offices, the hubs and every cloud account of Quillmere Retail Group"
 version: "1.2.0"
 status: "Approved"
 owner: "Network lead"

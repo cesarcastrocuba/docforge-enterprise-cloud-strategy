@@ -33,7 +33,7 @@ infrastructure strategy within ten weeks, before the budget cycle *(handbook 1.6
 
 - **Three business goals.** Double online sales, compete on delivery reliability and stock
   availability, and cut IT cost per order by a fifth *(handbook 1.2)*.
-- **A regulation.** As an important entity under NIS2, through its food distribution, the retailer
+- **A regulation.** As an important entity under NIS2, as the operator of an online marketplace, the retailer
   needs business continuity and disaster recovery. The board set an impact tolerance for each
   important business service: 4 hours for online ordering, 2 hours for store sales *(handbook 1.6, 5.6)*.
 - **Contract dates.** The primary data centre lease needs 18 months' notice and ends in 2028; the

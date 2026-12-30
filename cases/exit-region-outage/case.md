@@ -14,7 +14,7 @@ brackets; figures marked *(assumed)* are illustrative and listed in `assumptions
 
 ## 1. Enterprise and background
 
-Quillmere Retail Group runs 220 stores, 3 warehouses and an online shop in nine countries. Its six
+Quillmere Retail Group runs 220 stores, 4 warehouses and an online shop in nine countries. Its six
 important business services have impact tolerances from 2 hours (store sales) to 72 hours (supplier payment). Its 23 important-service
 applications are tier 1, and identity, the transit hubs, DNS and key management are tier 0
 *(handbook 19.1)*. After the data centre exit, 19 of the 23 depend on the primary provider, and the

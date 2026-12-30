@@ -14,14 +14,14 @@ brackets; figures marked *(assumed)* are illustrative and listed in `assumptions
 
 ## 1. Enterprise and background
 
-Quillmere Retail Group runs 220 stores, 3 warehouses and an online shop in nine countries. About 75 %
+Quillmere Retail Group runs 220 stores, 4 warehouses and an online shop in nine countries. About 75 %
 of its workloads are heading to one hyperscaler, its primary provider *(handbook 3.6, 17.6)*. At the
 end of migration wave 1, in October 2025, it had 42 accounts in that cloud: the 31 built by hand, imported into code in years 1 and 2,
 and 11 new ones built in code *(handbook 16.6; date assumed)*. The migration waves
 would add workloads from about 100 more applications, and the second provider's analytics platform
 would join the primary provider in 2027 *(handbook 16.6; year assumed)*.
 
-The retailer is an important entity under NIS2 through its food distribution activities. It is not a
+The retailer is an important entity under NIS2 as the operator of an online marketplace. It is not a
 financial entity, but its auditors use DORA practices as a reference for exit strategies *(handbook
 17.2)*. Its pharmacy concessions in two countries hold prescription data under national health data
 rules *(handbook 17.3)*.

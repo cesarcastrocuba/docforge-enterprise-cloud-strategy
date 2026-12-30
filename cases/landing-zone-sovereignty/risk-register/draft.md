@@ -38,7 +38,7 @@ document_control:
 
 In March 2026, after press reports on foreign access to cloud data, the board asked: "Is our data safe from foreign governments, and could a foreign decision stop our business?" [@lzs-handbook-17-6] [@lzs-assumptions]. The chief architect, the data protection officer and the general counsel ran the assessment in six weeks. They split the question in two: who can reach the data, and what keeps the business running [@lzs-handbook-17-6].
 
-This register holds the risks behind that answer for the 150 workloads, about 75 % of them heading to one hyperscaler [@lzs-handbook-3-6] [@lzs-handbook-17-6]. The workloads hold mostly customer, order, stock and supplier data; there is no classified data and no defence customer [@lzs-handbook-17-1]. The retailer is an important entity under NIS2 through food distribution, and its auditors use DORA practices as a reference [@lzs-handbook-17-2].
+This register holds the risks behind that answer for the 150 workloads, about 75 % of them heading to one hyperscaler [@lzs-handbook-3-6] [@lzs-handbook-17-6]. The workloads hold mostly customer, order, stock and supplier data; there is no classified data and no defence customer [@lzs-handbook-17-1]. The retailer is an important entity under NIS2 as the operator of an online marketplace, and its auditors use DORA practices as a reference [@lzs-handbook-17-2].
 
 <!-- standards -->
 
