@@ -120,13 +120,15 @@ elements:
   - {id: np, kind: external, label: "Non-production accounts", at: [2, 0]}
   - {id: prod, kind: external, label: "Production accounts", at: [2, 1]}
   - {id: colo, kind: external, label: "Colocation, 12 racks", at: [2, 2]}
+  - {id: hubs, kind: external, label: "Colocation network hubs", at: [2, 3]}
 relations:
   - {from: hc, to: mig, label: "Test and development"}
   - {from: hb, to: mig, label: "Applications"}
-  - {from: ha, to: mig, label: "Shared services, ERP"}
+  - {from: ha, to: mig, label: "Shared services, network hub, ERP"}
   - {from: mig, to: np, label: "Month 14"}
-  - {from: mig, to: prod, label: "Months 4 to 26"}
-  - {from: mig, to: colo, label: "ERP, network hub"}
+  - {from: mig, to: prod, label: "Months 4 to 26; shared services rebuilt"}
+  - {from: mig, to: colo, label: "ERP and two warehouse systems"}
+  - {from: mig, to: hubs, label: "Network hub"}
 ```
 
 Two dependencies outside the building shaped the plan. Wave 3 moves store-facing services whose traffic must come from stores over the new WAN; the data centre's internet links lack the capacity to carry it [@dcx-handbook-9-6]. And the ERP move to colocation was designed in month 3, although it moved in wave 4, because the systems that left in waves 2 and 3 needed new APIs to reach it [@dcx-handbook-9-6] [@dcx-handbook-9-3].
