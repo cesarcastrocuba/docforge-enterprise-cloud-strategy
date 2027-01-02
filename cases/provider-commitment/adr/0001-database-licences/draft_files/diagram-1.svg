@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660.0 407.0" width="660.0pt" height="407.0pt" role="img">
+<title>Diagram</title>
+<desc>The migration design of each cluster goes to the licence review. For the merchandising cluster the review leads to dedicated hosts with owned licences; for the customer cluster to a managed open-source database in wave 3. Both results update the commitment model before signature.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="180.0" y1="70.0" x2="270.0" y2="70.0" stroke="#707070" stroke-width="1"/>
+<polygon points="270.0,70.0 262.0,74.0 262.0,66.0" fill="#707070"/>
+<line x1="282.7" y1="100.8" x2="126.1" y2="203.0" stroke="#707070" stroke-width="1"/>
+<polygon points="126.1,203.0 130.6,195.3 135.0,202.0" fill="#707070"/>
+<line x1="377.3" y1="100.8" x2="533.9" y2="203.0" stroke="#707070" stroke-width="1"/>
+<polygon points="533.9,203.0 525.0,202.0 529.4,195.3" fill="#707070"/>
+<line x1="180.0" y1="220.0" x2="270.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="270.0,220.0 262.0,224.0 262.0,216.0" fill="#707070"/>
+<line x1="480.0" y1="220.0" x2="390.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="390.0,220.0 398.0,216.0 398.0,224.0" fill="#707070"/>
+<line x1="330.0" y1="270.0" x2="330.0" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,353.0 326.0,345.0 334.0,345.0" fill="#707070"/>
+<rect x="20.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Migration design</text>
+<ellipse cx="330.0" cy="70.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1. Licence</text>
+<text x="330.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">review</text>
+<rect x="20.0" y="203.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Dedicated hosts</text>
+<rect x="480.0" y="203.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="560.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Managed open-source DB</text>
+<ellipse cx="330.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2. Update</text>
+<text x="330.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">forecast</text>
+<path d="M 410.0,353.0 L 250.0,353.0 L 250.0,387.0 L 410.0,387.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Commitment model</text>
+<text x="225.0" y="64.0" font-size="8.0" text-anchor="middle" fill="#444444">Two clusters</text>
+<text x="190.9" y="134.2" font-size="8.0" text-anchor="middle" fill="#444444">Merchandising</text>
+<text x="465.8" y="139.2" font-size="8.0" text-anchor="middle" fill="#444444">Customer</text>
+<text x="225.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">Host cost</text>
+<text x="435.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">Service cost</text>
+<text x="370.2" y="314.5" font-size="8.0" text-anchor="middle" fill="#444444">Before signature</text>
+</g>
+</svg>

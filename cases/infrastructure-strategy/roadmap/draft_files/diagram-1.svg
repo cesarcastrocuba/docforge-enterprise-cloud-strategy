@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 954.0 328.0" width="954.0pt" height="328.0pt" role="img">
+<title>Diagram</title>
+<desc>Swimlane with three lanes: network, data centre and stores. In the network lane, the acquired stores move to the new WAN in 2026, all stores by the end of 2027, and the hubs leave the data centre by month 24. In the data centre lane, hall C shuts in month 14, hall B in month 24, and hall A is handed over in month 30 after wave 4. In the stores lane, the kit pilot in 12 stores in 2026 leads to the rollout to all stores by mid-2028. The new WAN is needed before wave 3 moves store-facing services and before the hubs leave the data centre.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="914.0" height="96.0" fill="#F5F7FA" stroke="#444444" stroke-width="1"/>
+<line x1="110.0" y1="20.0" x2="110.0" y2="116.0" stroke="#444444" stroke-width="1"/>
+<rect x="20.0" y="116.0" width="914.0" height="96.0" fill="#FFFFFF" stroke="#444444" stroke-width="1"/>
+<line x1="110.0" y1="116.0" x2="110.0" y2="212.0" stroke="#444444" stroke-width="1"/>
+<rect x="20.0" y="212.0" width="914.0" height="96.0" fill="#F5F7FA" stroke="#444444" stroke-width="1"/>
+<line x1="110.0" y1="212.0" x2="110.0" y2="308.0" stroke="#444444" stroke-width="1"/>
+<line x1="242.0" y1="68.0" x2="442.0" y2="68.0" stroke="#707070" stroke-width="1"/>
+<polygon points="442.0,68.0 434.0,72.0 434.0,64.0" fill="#707070"/>
+<polyline points="562.0,68.0 502.0,68.0 502.0,136.0" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="502.0,136.0 498.0,128.0 506.0,128.0" fill="#707070"/>
+<line x1="562.0" y1="68.0" x2="602.0" y2="68.0" stroke="#707070" stroke-width="1"/>
+<polygon points="602.0,68.0 594.0,72.0 594.0,64.0" fill="#707070"/>
+<line x1="402.0" y1="164.0" x2="442.0" y2="164.0" stroke="#707070" stroke-width="1"/>
+<polygon points="442.0,164.0 434.0,168.0 434.0,160.0" fill="#707070"/>
+<polyline points="722.0,68.0 822.0,68.0 822.0,136.0" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="822.0,136.0 818.0,128.0 826.0,128.0" fill="#707070"/>
+<line x1="562.0" y1="164.0" x2="762.0" y2="164.0" stroke="#707070" stroke-width="1"/>
+<polygon points="762.0,164.0 754.0,168.0 754.0,160.0" fill="#707070"/>
+<line x1="242.0" y1="260.0" x2="762.0" y2="260.0" stroke="#707070" stroke-width="1"/>
+<polygon points="762.0,260.0 754.0,264.0 754.0,256.0" fill="#707070"/>
+<rect x="122.0" y="40.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="182.0" y="65.5" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Acquired stores on</text>
+<text x="182.0" y="78.0" font-size="10.0" text-anchor="middle" fill="#FFFFFF">new WAN, 2026</text>
+<rect x="442.0" y="40.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="502.0" y="65.5" font-size="10.0" text-anchor="middle" fill="#FFFFFF">All stores on new</text>
+<text x="502.0" y="78.0" font-size="10.0" text-anchor="middle" fill="#FFFFFF">WAN, end 2027</text>
+<rect x="602.0" y="40.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="662.0" y="65.5" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Hubs out of data</text>
+<text x="662.0" y="78.0" font-size="10.0" text-anchor="middle" fill="#FFFFFF">centre, month 24</text>
+<rect x="282.0" y="136.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="342.0" y="161.5" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Hall C shut, month</text>
+<text x="342.0" y="174.0" font-size="10.0" text-anchor="middle" fill="#FFFFFF">14</text>
+<rect x="442.0" y="136.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="502.0" y="161.5" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Wave 3, store-facing</text>
+<text x="502.0" y="174.0" font-size="10.0" text-anchor="middle" fill="#FFFFFF">services</text>
+<rect x="762.0" y="136.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="822.0" y="161.5" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Hall A handed over,</text>
+<text x="822.0" y="174.0" font-size="10.0" text-anchor="middle" fill="#FFFFFF">month 30</text>
+<rect x="122.0" y="232.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="182.0" y="257.5" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Kit pilot, 12</text>
+<text x="182.0" y="270.0" font-size="10.0" text-anchor="middle" fill="#FFFFFF">stores, 2026</text>
+<rect x="762.0" y="232.0" width="120.0" height="56.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="822.0" y="257.5" font-size="10.0" text-anchor="middle" fill="#FFFFFF">Kit in every store,</text>
+<text x="822.0" y="270.0" font-size="10.0" text-anchor="middle" fill="#FFFFFF">mid-2028</text>
+<rect x="471.4" y="96.0" width="61.2" height="12.0" fill="#FFFFFF"/>
+<text x="502.0" y="105.0" font-size="8.0" text-anchor="middle" fill="#444444">needs new WAN</text>
+<rect x="22.0" y="61.4" width="38.7" height="13.2" fill="#F5F7FA"/>
+<text x="24.0" y="71.4" font-size="9.0" text-anchor="start" fill="#444444">Network</text>
+<rect x="22.0" y="157.4" width="58.5" height="13.2" fill="#FFFFFF"/>
+<text x="24.0" y="167.4" font-size="9.0" text-anchor="start" fill="#444444">Data centre</text>
+<rect x="22.0" y="253.4" width="33.7" height="13.2" fill="#F5F7FA"/>
+<text x="24.0" y="263.4" font-size="9.0" text-anchor="start" fill="#444444">Stores</text>
+</g>
+</svg>

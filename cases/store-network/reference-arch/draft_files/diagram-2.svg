@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 781.6 237.2" width="781.6pt" height="237.2pt" role="img">
+<title>Diagram</title>
+<desc>A store holds an SD-WAN router with a fibre line and a 5G backup. It reaches two colocation hubs in two metros, each with an SD-WAN hub and two 10 Gbit/s encrypted interconnects to the primary cloud, and the cloud regions host SD-WAN gateways.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<rect x="20.0" y="20.0" width="196.0" height="157.2" fill="none" stroke="#444444" stroke-width="1"/>
+<rect x="284.4" y="20.0" width="196.0" height="157.2" fill="none" stroke="#444444" stroke-width="1"/>
+<rect x="565.6" y="20.0" width="196.0" height="157.2" fill="none" stroke="#444444" stroke-width="1"/>
+<line x1="198.0" y1="109.2" x2="302.4" y2="109.2" stroke="#707070" stroke-width="1"/>
+<polygon points="302.4,109.2 294.4,113.2 294.4,105.2" fill="#707070"/>
+<line x1="462.4" y1="109.2" x2="583.6" y2="109.2" stroke="#707070" stroke-width="1"/>
+<polygon points="583.6,109.2 575.6,113.2 575.6,105.2" fill="#707070"/>
+<polyline points="198.0,134.2 276.4,134.2 276.4,185.2 557.6,185.2 557.6,134.2 583.6,134.2" fill="none" stroke="#707070" stroke-width="1"/>
+<polygon points="583.6,134.2 575.6,138.2 575.6,130.2" fill="#707070"/>
+<rect x="38.0" y="59.2" width="160.0" height="100.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="118.0" y="90.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">SD-WAN router</text>
+<text x="118.0" y="102.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Fibre plus 5G</text>
+<text x="118.0" y="113.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">backup]</text>
+<text x="118.0" y="125.1" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Steers each application over</text>
+<text x="118.0" y="136.4" font-size="9.0" text-anchor="middle" fill="#FFFFFF">the best path</text>
+<rect x="302.4" y="59.2" width="160.0" height="100.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="382.4" y="90.9" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">SD-WAN hub</text>
+<text x="382.4" y="102.6" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Exchange and</text>
+<text x="382.4" y="113.9" font-size="9.0" text-anchor="middle" fill="#FFFFFF">interconnects]</text>
+<text x="382.4" y="125.1" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Joins stores, clouds and</text>
+<text x="382.4" y="136.4" font-size="9.0" text-anchor="middle" fill="#FFFFFF">partners</text>
+<rect x="583.6" y="59.2" width="160.0" height="100.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="663.6" y="96.5" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">SD-WAN gateways</text>
+<text x="663.6" y="108.2" font-size="9.0" text-anchor="middle" fill="#FFFFFF">[Container: Transit hub per</text>
+<text x="663.6" y="119.5" font-size="9.0" text-anchor="middle" fill="#FFFFFF">region]</text>
+<text x="663.6" y="130.8" font-size="9.0" text-anchor="middle" fill="#FFFFFF">Stores reach cloud services</text>
+<text x="250.2" y="95.2" font-size="8.0" text-anchor="middle" fill="#444444">Tunnels</text>
+<text x="250.2" y="103.7" font-size="6.4" text-anchor="middle" fill="#444444">[Encrypted]</text>
+<text x="523.0" y="95.2" font-size="8.0" text-anchor="middle" fill="#444444">2 x 10 Gbit/s</text>
+<text x="523.0" y="103.7" font-size="6.4" text-anchor="middle" fill="#444444">[Encrypted]</text>
+<text x="515.4" y="171.2" font-size="8.0" text-anchor="middle" fill="#444444">To gateways</text>
+<text x="515.4" y="179.7" font-size="6.4" text-anchor="middle" fill="#444444">[Encrypted]</text>
+<rect x="24.0" y="25.0" width="162.4" height="33.2" fill="none"/>
+<text x="26.0" y="35.0" font-size="9.0" text-anchor="start" fill="#444444">Store</text>
+<text x="26.0" y="45.2" font-size="8.0" text-anchor="start" fill="#444444">[Deployment Node: Seven-segment site</text>
+<text x="26.0" y="55.2" font-size="8.0" text-anchor="start" fill="#444444">template]</text>
+<rect x="288.4" y="25.0" width="131.6" height="23.2" fill="none"/>
+<text x="290.4" y="35.0" font-size="9.0" text-anchor="start" fill="#444444">Colocation hubs</text>
+<text x="290.4" y="45.2" font-size="8.0" text-anchor="start" fill="#444444">[Deployment Node: Two metros]</text>
+<rect x="569.6" y="25.0" width="149.2" height="23.2" fill="none"/>
+<text x="571.6" y="35.0" font-size="9.0" text-anchor="start" fill="#444444">Primary cloud</text>
+<text x="571.6" y="45.2" font-size="8.0" text-anchor="start" fill="#444444">[Deployment Node: Two EU regions]</text>
+<g class="diagram-legend">
+<rect x="20.0" y="203.2" width="26.0" height="14.0" rx="6" ry="6" fill="#438DD5" stroke="#438DD5" stroke-width="1"/>
+<text x="51.0" y="213.2" font-size="8.0" text-anchor="start" fill="#444444">Container</text>
+<rect x="106.6" y="204.2" width="26.0" height="12.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="137.6" y="213.2" font-size="8.0" text-anchor="start" fill="#444444">Deployment node</text>
+<line x1="219.6" y1="210.2" x2="245.6" y2="210.2" stroke="#707070" stroke-width="1"/>
+<polygon points="245.6,210.2 237.6,214.2 237.6,206.2" fill="#707070"/>
+<text x="250.6" y="213.2" font-size="8.0" text-anchor="start" fill="#444444">Relationship</text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890.0 407.0" width="890.0pt" height="407.0pt" role="img">
+<title>Diagram</title>
+<desc>Hall C's test and development systems go to non-production cloud accounts. Hall B's applications go to production cloud accounts in waves 2 and 3. Hall A's shared services are rebuilt as cloud services, its network hub moves to the colocation hubs, and the ERP with two warehouse systems moves to about 12 racks in colocation.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="126.1" y1="87.0" x2="282.7" y2="189.2" stroke="#707070" stroke-width="1"/>
+<polygon points="282.7,189.2 273.9,188.2 278.2,181.5" fill="#707070"/>
+<line x1="330.0" y1="87.0" x2="330.0" y2="170.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,170.0 326.0,162.0 334.0,162.0" fill="#707070"/>
+<line x1="533.9" y1="87.0" x2="377.3" y2="189.2" stroke="#707070" stroke-width="1"/>
+<polygon points="377.3,189.2 381.8,181.5 386.1,188.2" fill="#707070"/>
+<line x1="282.7" y1="250.8" x2="126.1" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="126.1,353.0 130.6,345.3 135.0,352.0" fill="#707070"/>
+<line x1="330.0" y1="270.0" x2="330.0" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,353.0 326.0,345.0 334.0,345.0" fill="#707070"/>
+<line x1="377.3" y1="250.8" x2="533.9" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="533.9,353.0 525.0,352.0 529.4,345.3" fill="#707070"/>
+<line x1="385.9" y1="238.2" x2="737.9" y2="353.0" stroke="#707070" stroke-width="1"/>
+<polygon points="737.9,353.0 729.0,354.3 731.5,346.7" fill="#707070"/>
+<path d="M 180.0,53.0 L 20.0,53.0 L 20.0,87.0 L 180.0,87.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="100.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Hall C</text>
+<path d="M 410.0,53.0 L 250.0,53.0 L 250.0,87.0 L 410.0,87.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="330.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D2 Hall B</text>
+<path d="M 640.0,53.0 L 480.0,53.0 L 480.0,87.0 L 640.0,87.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="560.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D3 Hall A</text>
+<ellipse cx="330.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1. Waves 2 to</text>
+<text x="330.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+<rect x="20.0" y="353.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="100.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Non-production accounts</text>
+<rect x="250.0" y="353.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="330.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Production accounts</text>
+<rect x="480.0" y="353.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="560.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Colocation, 12 racks</text>
+<rect x="710.0" y="353.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="790.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Colocation network hubs</text>
+<text x="218.9" y="113.9" font-size="8.0" text-anchor="middle" fill="#444444">Test and</text>
+<text x="218.9" y="123.9" font-size="8.0" text-anchor="middle" fill="#444444">development</text>
+<text x="361.4" y="131.5" font-size="8.0" text-anchor="middle" fill="#444444">Applications</text>
+<text x="440.1" y="107.4" font-size="8.0" text-anchor="middle" fill="#444444">Shared</text>
+<text x="440.1" y="117.4" font-size="8.0" text-anchor="middle" fill="#444444">services,</text>
+<text x="440.1" y="127.4" font-size="8.0" text-anchor="middle" fill="#444444">hub, ERP</text>
+<text x="194.2" y="289.2" font-size="8.0" text-anchor="middle" fill="#444444">Month 14</text>
+<text x="383.4" y="309.5" font-size="8.0" text-anchor="middle" fill="#444444">Months 4 to 26; shared</text>
+<text x="383.4" y="319.5" font-size="8.0" text-anchor="middle" fill="#444444">services rebuilt</text>
+<rect x="429.4" y="285.9" width="52.4" height="32.0" fill="#FFFFFF"/>
+<text x="455.6" y="294.9" font-size="8.0" text-anchor="middle" fill="#444444">ERP and two</text>
+<text x="455.6" y="304.9" font-size="8.0" text-anchor="middle" fill="#444444">warehouse</text>
+<text x="455.6" y="314.9" font-size="8.0" text-anchor="middle" fill="#444444">systems</text>
+<text x="567.1" y="282.6" font-size="8.0" text-anchor="middle" fill="#444444">Network hub</text>
+</g>
+</svg>

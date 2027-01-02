@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660.0 290.0" width="660.0pt" height="290.0pt" role="img">
+<title>Diagram</title>
+<desc>A terminal authorises online while it reaches the store payment gateway. When the gateway does not answer, it authorises offline within the country's limit and declines payments above it. When the gateway answers again, it forwards the offline payments and returns to online. On 6 October the gateway answered at its new address, but the terminals looked for the old one until a temporary address was added.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="110.0" y1="70.0" x2="255.0" y2="70.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="247.0,74.0 255.0,70.0 247.0,66.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="330.0" y1="97.0" x2="330.0" y2="199.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="326.0,191.0 330.0,199.0 334.0,191.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="405.0" y1="230.0" x2="485.0" y2="230.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="477.0,234.0 485.0,230.0 477.0,226.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="485.0" y1="210.0" x2="405.0" y2="210.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="413.0,206.0 405.0,210.0 413.0,214.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="255.0" y1="220.0" x2="175.0" y2="220.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="183.0,216.0 175.0,220.0 183.0,224.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<line x1="132.2" y1="199.0" x2="288.6" y2="97.0" stroke="#2D3748" stroke-width="1"/>
+<polyline points="284.1,104.7 288.6,97.0 279.7,98.0" fill="none" stroke="#2D3748" stroke-width="1"/>
+<ellipse cx="100.0" cy="70.0" rx="10.0" ry="10.0" fill="#2D3748" stroke="#2D3748" stroke-width="1"/>
+<rect x="255.0" y="43.0" width="150.0" height="54.0" rx="6" ry="6" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<text x="330.0" y="59.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">Online</text>
+<line x1="255.0" y1="64.0" x2="405.0" y2="64.0" stroke="#2D3748" stroke-width="1"/>
+<text x="261.0" y="75.5" font-size="8.5" text-anchor="start" fill="#4A5568">entry / authorise with</text>
+<text x="261.0" y="87.5" font-size="8.5" text-anchor="start" fill="#4A5568">processor</text>
+<rect x="255.0" y="199.0" width="150.0" height="42.0" rx="6" ry="6" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<text x="330.0" y="215.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">Offline</text>
+<line x1="255.0" y1="220.0" x2="405.0" y2="220.0" stroke="#2D3748" stroke-width="1"/>
+<text x="261.0" y="231.5" font-size="8.5" text-anchor="start" fill="#4A5568">entry / store payment</text>
+<rect x="485.0" y="200.0" width="150.0" height="40.0" rx="6" ry="6" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<text x="560.0" y="224.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">Declined</text>
+<rect x="25.0" y="199.0" width="150.0" height="42.0" rx="6" ry="6" fill="#F7FAFC" stroke="#2D3748" stroke-width="1"/>
+<text x="100.0" y="215.0" font-size="10.0" font-weight="bold" text-anchor="middle" fill="#2D3748">Forwarding</text>
+<line x1="25.0" y1="220.0" x2="175.0" y2="220.0" stroke="#2D3748" stroke-width="1"/>
+<text x="31.0" y="231.5" font-size="8.5" text-anchor="start" fill="#4A5568">entry / send stored payments</text>
+<text x="376.8" y="151.0" font-size="8.0" text-anchor="middle" fill="#444444">gateway not reached</text>
+<text x="445.0" y="240.0" font-size="8.0" text-anchor="middle" fill="#444444">payment</text>
+<text x="445.0" y="250.0" font-size="8.0" text-anchor="middle" fill="#444444">[above limit]</text>
+<text x="445.0" y="206.0" font-size="8.0" text-anchor="middle" fill="#444444">next payment</text>
+<text x="215.0" y="204.0" font-size="8.0" text-anchor="middle" fill="#444444">gateway</text>
+<text x="215.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">reached</text>
+<text x="196.9" y="130.3" font-size="8.0" text-anchor="middle" fill="#444444">all forwarded</text>
+</g>
+</svg>

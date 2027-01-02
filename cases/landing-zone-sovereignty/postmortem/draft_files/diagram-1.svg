@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410.0 440.0" width="410.0pt" height="440.0pt" role="img">
+<title>Diagram</title>
+<desc>Before: a release went from the pipeline to all accounts at once. After: a release goes to sandbox and non-production first, new preventive policies run in detective mode and send their findings to account owners, and production follows a week later.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="180.0" y1="70.0" x2="270.0" y2="70.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="270.0,70.0 262.0,74.0 262.0,66.0" fill="#424242"/>
+<line x1="330.0" y1="120.0" x2="330.0" y2="170.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="330.0,170.0 326.0,162.0 334.0,162.0" fill="#424242"/>
+<line x1="270.0" y1="220.0" x2="180.0" y2="220.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="180.0,220.0 188.0,216.0 188.0,224.0" fill="#424242"/>
+<line x1="126.1" y1="237.0" x2="282.7" y2="339.2" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="282.7,339.2 273.9,338.2 278.2,331.5" fill="#424242"/>
+<line x1="270.0" y1="370.0" x2="180.0" y2="370.0" stroke="#424242" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="180.0,370.0 188.0,366.0 188.0,374.0" fill="#424242"/>
+<rect x="20.0" y="53.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#B71C1C" stroke-width="2"/>
+<text x="100.0" y="74.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#B71C1C">Cloud foundation</text>
+<ellipse cx="330.0" cy="70.0" rx="60.0" ry="50.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="330.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">1. Sandbox, n</text>
+<text x="330.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">on-production</text>
+<ellipse cx="330.0" cy="220.0" rx="60.0" ry="50.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="330.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">2. Detective</text>
+<text x="330.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">mode</text>
+<rect x="20.0" y="203.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#B71C1C" stroke-width="2"/>
+<text x="100.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#B71C1C">Account owners</text>
+<ellipse cx="330.0" cy="370.0" rx="60.0" ry="50.0" fill="#FFFFFF" stroke="#1565C0" stroke-width="2"/>
+<text x="330.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">3.</text>
+<text x="330.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">Production, a</text>
+<path d="M 180.0,353.0 L 20.0,353.0 L 20.0,387.0 L 180.0,387.0" fill="none" stroke="#1565C0" stroke-width="2"/>
+<text x="100.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#1565C0">D1 Account versions</text>
+<text x="225.0" y="64.0" font-size="8.0" text-anchor="middle" fill="#444444">Release</text>
+<text x="361.4" y="148.0" font-size="8.0" text-anchor="middle" fill="#444444">New policies</text>
+<text x="225.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">Findings</text>
+<text x="212.7" y="278.4" font-size="8.0" text-anchor="middle" fill="#444444">Fixes</text>
+<text x="225.0" y="354.0" font-size="8.0" text-anchor="middle" fill="#444444">Version per</text>
+<text x="225.0" y="364.0" font-size="8.0" text-anchor="middle" fill="#444444">account</text>
+</g>
+</svg>

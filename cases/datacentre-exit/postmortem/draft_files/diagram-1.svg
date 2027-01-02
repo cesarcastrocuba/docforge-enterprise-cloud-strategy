@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660.0 440.0" width="660.0pt" height="440.0pt" role="img">
+<title>Diagram</title>
+<desc>Before: store servers not yet replaced by the kit send nightly backups over the WAN to the backup system in hall A, listed as a data centre system without an owner. After: they send backups to the immutable recovery vault in the cloud, owned by store technology, with a quarterly restore test.</desc>
+<g font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<line x1="330.0" y1="91.8" x2="330.0" y2="170.0" stroke="#707070" stroke-width="1"/>
+<polygon points="330.0,170.0 326.0,162.0 334.0,162.0" fill="#707070"/>
+<line x1="270.0" y1="220.0" x2="180.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="180.0,220.0 188.0,216.0 188.0,224.0" fill="#707070"/>
+<line x1="390.0" y1="220.0" x2="480.0" y2="220.0" stroke="#707070" stroke-width="1"/>
+<polygon points="480.0,220.0 472.0,224.0 472.0,216.0" fill="#707070"/>
+<line x1="560.0" y1="237.0" x2="560.0" y2="320.0" stroke="#707070" stroke-width="1"/>
+<polygon points="560.0,320.0 556.0,312.0 564.0,312.0" fill="#707070"/>
+<line x1="500.0" y1="370.0" x2="410.0" y2="370.0" stroke="#707070" stroke-width="1"/>
+<polygon points="410.0,370.0 418.0,366.0 418.0,374.0" fill="#707070"/>
+<rect x="250.0" y="48.2" width="160.0" height="43.5" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="330.0" y="67.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">About 60 stores: old</text>
+<text x="330.0" y="81.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">servers</text>
+<path d="M 180.0,203.0 L 20.0,203.0 L 20.0,237.0 L 180.0,237.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="100.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D1 Backup system, hall A</text>
+<ellipse cx="330.0" cy="220.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="330.0" y="217.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1. Nightly</text>
+<text x="330.0" y="231.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">backup</text>
+<path d="M 640.0,203.0 L 480.0,203.0 L 480.0,237.0 L 640.0,237.0" fill="none" stroke="#444444" stroke-width="1"/>
+<text x="560.0" y="224.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">D2 Recovery vault</text>
+<ellipse cx="560.0" cy="370.0" rx="60.0" ry="50.0" fill="#438DD5" stroke="#1168BD" stroke-width="1"/>
+<text x="560.0" y="367.2" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2. Quarterly</text>
+<text x="560.0" y="381.0" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#FFFFFF">restore test</text>
+<rect x="250.0" y="353.0" width="160.0" height="34.0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="330.0" y="374.1" font-size="11.0" font-weight="bold" text-anchor="middle" fill="#333333">Store technology</text>
+<text x="357.0" y="133.9" font-size="8.0" text-anchor="middle" fill="#444444">Local data</text>
+<text x="225.0" y="204.0" font-size="8.0" text-anchor="middle" fill="#444444">Until April</text>
+<text x="225.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">2028</text>
+<text x="435.0" y="204.0" font-size="8.0" text-anchor="middle" fill="#444444">From April</text>
+<text x="435.0" y="214.0" font-size="8.0" text-anchor="middle" fill="#444444">2028</text>
+<text x="600.2" y="281.5" font-size="8.0" text-anchor="middle" fill="#444444">Sample of stores</text>
+<text x="455.0" y="364.0" font-size="8.0" text-anchor="middle" fill="#444444">Test report</text>
+</g>
+</svg>
