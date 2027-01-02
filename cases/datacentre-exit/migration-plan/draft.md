@@ -124,7 +124,7 @@ elements:
 relations:
   - {from: hc, to: mig, label: "Test and development"}
   - {from: hb, to: mig, label: "Applications"}
-  - {from: ha, to: mig, label: "Shared services, network hub, ERP"}
+  - {from: ha, to: mig, label: "Shared services, hub, ERP"}
   - {from: mig, to: np, label: "Month 14"}
   - {from: mig, to: prod, label: "Months 4 to 26; shared services rebuilt"}
   - {from: mig, to: colo, label: "ERP and two warehouse systems"}
